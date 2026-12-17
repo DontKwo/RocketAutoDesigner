@@ -10,7 +10,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -28,7 +28,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -46,7 +46,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -64,7 +64,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -82,7 +82,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -100,7 +100,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -118,7 +118,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -136,7 +136,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -154,7 +154,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -162,7 +162,7 @@
     "notes": null
   },
   "thrust_sl_n": {
-    "value": 25800.0,
+    "value": 25800,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -172,7 +172,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -180,7 +180,7 @@
     "notes": null
   },
   "thrust_vac_n": {
-    "value": 29000.0,
+    "value": 29000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -190,7 +190,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -198,7 +198,7 @@
     "notes": null
   },
   "isp_sl_s": {
-    "value": 311.0,
+    "value": 311,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -208,7 +208,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -216,7 +216,7 @@
     "notes": null
   },
   "isp_vac_s": {
-    "value": 343.0,
+    "value": 343,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -226,7 +226,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -234,7 +234,7 @@
     "notes": null
   },
   "isp_avg_s": {
-    "value": 327.0,
+    "value": 327,
     "canonical_unit": "s",
     "status": "derived",
     "citation": null,
@@ -272,7 +272,7 @@
     "notes": null
   },
   "chamber_pressure_bar": {
-    "value": 95.0,
+    "value": 95,
     "canonical_unit": "bar",
     "status": "record_reference",
     "citation": {
@@ -282,7 +282,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -290,7 +290,7 @@
     "notes": null
   },
   "expansion_ratio": {
-    "value": 12.0,
+    "value": 12,
     "canonical_unit": "ratio",
     "status": "record_reference",
     "citation": {
@@ -300,7 +300,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -308,7 +308,7 @@
     "notes": null
   },
   "min_throttle_pct": {
-    "value": 40.0,
+    "value": 40,
     "canonical_unit": "percent",
     "status": "record_reference",
     "citation": {
@@ -318,7 +318,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -326,7 +326,7 @@
     "notes": null
   },
   "max_throttle_pct": {
-    "value": 100.0,
+    "value": 100,
     "canonical_unit": "percent",
     "status": "record_reference",
     "citation": {
@@ -336,7 +336,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -354,7 +354,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -362,7 +362,7 @@
     "notes": null
   },
   "dry_mass_kg": {
-    "value": 35.0,
+    "value": 35,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -372,7 +372,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -390,7 +390,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -408,7 +408,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -435,7 +435,7 @@
     "notes": null
   },
   "tvc_gimbal_range_deg": {
-    "value": 5.0,
+    "value": 5,
     "canonical_unit": "deg",
     "status": "record_reference",
     "citation": {
@@ -445,7 +445,7 @@
       "publication_year": 2022,
       "page_number": 7,
       "table_or_figure": "Table 1 Vehicle Summary",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
     },
@@ -472,7 +472,7 @@
     "notes": null
   },
   "unit_cost_usd": {
-    "value": 180000.0,
+    "value": 180000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -491,7 +491,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 45000000.0,
+    "value": 45000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,

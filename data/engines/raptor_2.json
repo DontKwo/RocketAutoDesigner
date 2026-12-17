@@ -38,17 +38,17 @@
   "manufacturer": {
     "value": "SpaceX",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Starship Users Guide Rev 1.0",
-      "author": "SpaceX",
-      "publisher": "SpaceX",
-      "publication_year": 2020,
-      "page_number": 3,
-      "table_or_figure": "Starship Architecture",
-      "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-      "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+      "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+      "publisher": "FAA",
+      "publication_year": 2022,
+      "page_number": 24,
+      "table_or_figure": "Section 2.1.2 Launch Vehicle",
+      "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+      "document_id": "faa_starship_pea_2022",
+      "excerpt": "SpaceX production and manufacturing locations in Boca Chica Village, Hawthorne, CA, or McGregor, TX."
     },
     "derivation": null,
     "notes": null
@@ -56,17 +56,17 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Starship Users Guide Rev 1.0",
-      "author": "SpaceX",
-      "publisher": "SpaceX",
-      "publication_year": 2020,
-      "page_number": 3,
-      "table_or_figure": "Starship Architecture",
-      "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-      "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+      "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+      "publisher": "FAA",
+      "publication_year": 2022,
+      "page_number": 24,
+      "table_or_figure": "Section 2.1.2 Launch Vehicle",
+      "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+      "document_id": "faa_starship_pea_2022",
+      "excerpt": "SpaceX facilities in Boca Chica Village, Hawthorne, CA, or McGregor, TX (United States)."
     },
     "derivation": null,
     "notes": null
@@ -92,17 +92,17 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Starship Users Guide Rev 1.0",
-      "author": "SpaceX",
-      "publisher": "SpaceX",
-      "publication_year": 2020,
-      "page_number": 3,
-      "table_or_figure": "Starship Architecture",
-      "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-      "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+      "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+      "publisher": "FAA",
+      "publication_year": 2022,
+      "page_number": 24,
+      "table_or_figure": "Section 2.1.2 Launch Vehicle",
+      "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+      "document_id": "faa_starship_pea_2022",
+      "excerpt": "The Raptor engine is powered by liquid oxygen (LOX) and liquid methane (LCH4) in a 3.6:1 mass ratio, respectively."
     },
     "derivation": null,
     "notes": null
@@ -110,17 +110,17 @@
   "propellant": {
     "value": "lox_ch4",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Starship Users Guide Rev 1.0",
-      "author": "SpaceX",
-      "publisher": "SpaceX",
-      "publication_year": 2020,
-      "page_number": 3,
-      "table_or_figure": "Starship Architecture",
-      "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-      "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+      "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+      "publisher": "FAA",
+      "publication_year": 2022,
+      "page_number": 24,
+      "table_or_figure": "Section 2.1.2 Launch Vehicle",
+      "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+      "document_id": "faa_starship_pea_2022",
+      "excerpt": "The Raptor engine is powered by liquid oxygen (LOX) and liquid methane (LCH4) in a 3.6:1 mass ratio, respectively."
     },
     "derivation": null,
     "notes": null
@@ -146,23 +146,23 @@
   "oxidizer_fuel_ratio": {
     "value": 3.6,
     "canonical_unit": "ratio",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Starship Users Guide Rev 1.0",
-      "author": "SpaceX",
-      "publisher": "SpaceX",
-      "publication_year": 2020,
-      "page_number": 3,
-      "table_or_figure": "Starship Architecture",
-      "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-      "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+      "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+      "publisher": "FAA",
+      "publication_year": 2022,
+      "page_number": 24,
+      "table_or_figure": "Section 2.1.2 Launch Vehicle",
+      "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+      "document_id": "faa_starship_pea_2022",
+      "excerpt": "The Raptor engine is powered by liquid oxygen (LOX) and liquid methane (LCH4) in a 3.6:1 mass ratio, respectively."
     },
     "derivation": null,
     "notes": null
   },
   "thrust_sl_n": {
-    "value": 2256000.0,
+    "value": 2256000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "thrust_vac_n": {
-    "value": 2500000.0,
+    "value": 2500000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "isp_sl_s": {
-    "value": 327.0,
+    "value": 327,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "isp_vac_s": {
-    "value": 350.0,
+    "value": 350,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -272,7 +272,7 @@
     "notes": null
   },
   "chamber_pressure_bar": {
-    "value": 300.0,
+    "value": 300,
     "canonical_unit": "bar",
     "status": "record_reference",
     "citation": {
@@ -290,7 +290,7 @@
     "notes": null
   },
   "expansion_ratio": {
-    "value": 34.0,
+    "value": 34,
     "canonical_unit": "ratio",
     "status": "record_reference",
     "citation": {
@@ -308,7 +308,7 @@
     "notes": null
   },
   "min_throttle_pct": {
-    "value": 25.0,
+    "value": 25,
     "canonical_unit": "percent",
     "status": "record_reference",
     "citation": {
@@ -326,7 +326,7 @@
     "notes": null
   },
   "max_throttle_pct": {
-    "value": 100.0,
+    "value": 100,
     "canonical_unit": "percent",
     "status": "record_reference",
     "citation": {
@@ -362,7 +362,7 @@
     "notes": null
   },
   "dry_mass_kg": {
-    "value": 1600.0,
+    "value": 1600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -435,7 +435,7 @@
     "notes": null
   },
   "tvc_gimbal_range_deg": {
-    "value": 15.0,
+    "value": 15,
     "canonical_unit": "deg",
     "status": "record_reference",
     "citation": {
@@ -472,7 +472,7 @@
     "notes": null
   },
   "unit_cost_usd": {
-    "value": 950000.0,
+    "value": 950000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -491,7 +491,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 1100000000.0,
+    "value": 1100000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
