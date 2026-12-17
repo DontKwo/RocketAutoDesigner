@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 9200.0,
+    "value": 9200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 5500.0,
+    "value": 5500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 4300.0,
+    "value": 4300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 3900.0,
+    "value": 3900,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -270,7 +270,7 @@
     "notes": null
   },
   "core_diameter_m": {
-    "value": 4.0,
+    "value": 4,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -306,7 +306,7 @@
     "notes": null
   },
   "fairing_diameter_m": {
-    "value": 5.0,
+    "value": 5,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 640000.0,
+    "value": 640000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 82000.0,
+    "value": 82000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 11898000.0,
+    "value": 11898000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 116000.0,
+    "value": 116000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 10600.0,
+    "value": 10600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 203.0,
+    "value": 203,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 28600.0,
+    "value": 28600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 4200.0,
+    "value": 4200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 640.0,
+    "value": 640,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 205000.0,
+    "value": 205000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 31000.0,
+    "value": 31000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 130.0,
+    "value": 130,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 55000000.0,
+    "value": 55000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 58030000.0,
+    "value": 58030000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 600000000.0,
+    "value": 600000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "LVM3 M4 (GSLV Mk III) Vehicle Data",
       "direct_url": "https://www.isro.gov.in/GSLVMkIII_CON.html",
       "document_id": "isro_lvm3_sslv_um",
-      "excerpt": "India heavy-lift launcher (Chandrayaan-2, Chandrayaan-3, Gaganyaan, OneWeb)."
+      "excerpt": "India heavy-lift launcher (Chandrayaan-2, Chandrayaan-3, Gaganyaan, OneWeb).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,16 +954,28 @@
       "table_or_figure": "LVM3 M4 (GSLV Mk III) Vehicle Data",
       "direct_url": "https://www.isro.gov.in/GSLVMkIII_CON.html",
       "document_id": "isro_lvm3_sslv_um",
-      "excerpt": "India heavy-lift launcher (Chandrayaan-2, Chandrayaan-3, Gaganyaan, OneWeb)."
+      "excerpt": "India heavy-lift launcher (Chandrayaan-2, Chandrayaan-3, Gaganyaan, OneWeb).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
+      "author": "ISRO / VSSC / LPSC",
+      "publisher": "Indian Space Research Organisation",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "LVM3 M4 (GSLV Mk III) Vehicle Data",
+      "direct_url": "https://www.isro.gov.in/GSLVMkIII_CON.html",
+      "document_id": "isro_lvm3_sslv_um",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

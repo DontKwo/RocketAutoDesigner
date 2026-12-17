@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 45000.0,
+    "value": 45000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 35000.0,
+    "value": 35000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 13600.0,
+    "value": 13600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 7000.0,
+    "value": 7000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 11000.0,
+    "value": 11000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 8500.0,
+    "value": 8500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -252,7 +252,7 @@
     "notes": null
   },
   "total_height_m": {
-    "value": 98.0,
+    "value": 98,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -270,7 +270,7 @@
     "notes": null
   },
   "core_diameter_m": {
-    "value": 7.0,
+    "value": 7,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -288,7 +288,7 @@
     "notes": null
   },
   "max_width_m": {
-    "value": 7.0,
+    "value": 7,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -306,7 +306,7 @@
     "notes": null
   },
   "fairing_diameter_m": {
-    "value": 7.0,
+    "value": 7,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 512.0,
+    "value": 512,
     "canonical_unit": "m^3",
     "status": "derived",
     "citation": null,
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 1450000.0,
+    "value": 1450000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 135000.0,
+    "value": 135000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 17150000.0,
+    "value": 17150000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 1100000.0,
+    "value": 1100000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 105000.0,
+    "value": 105000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 200.0,
+    "value": 200,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 185000.0,
+    "value": 185000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 19000.0,
+    "value": 19000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 720.0,
+    "value": 720,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 68000000.0,
+    "value": 68000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 69690000.0,
+    "value": 69690000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 3500000000.0,
+    "value": 3500000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "New Glenn GS1 Reusable Vehicle Data",
       "direct_url": "https://www.blueorigin.com/new-glenn",
       "document_id": "bo_new_glenn_pug",
-      "excerpt": "Heavy reusable methalox booster with dual-BE-3U hydrolox upper stage."
+      "excerpt": "Heavy reusable methalox booster with dual-BE-3U hydrolox upper stage.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,16 +954,28 @@
       "table_or_figure": "New Glenn GS1 Reusable Vehicle Data",
       "direct_url": "https://www.blueorigin.com/new-glenn",
       "document_id": "bo_new_glenn_pug",
-      "excerpt": "Heavy reusable methalox booster with dual-BE-3U hydrolox upper stage."
+      "excerpt": "Heavy reusable methalox booster with dual-BE-3U hydrolox upper stage.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "New Glenn Payload User's Guide Rev C",
+      "author": "Blue Origin",
+      "publisher": "Blue Origin LLC",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "New Glenn GS1 Reusable Vehicle Data",
+      "direct_url": "https://www.blueorigin.com/new-glenn",
+      "document_id": "bo_new_glenn_pug",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

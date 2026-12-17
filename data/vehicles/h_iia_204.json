@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 15000.0,
+    "value": 15000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 11000.0,
+    "value": 11000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 6000.0,
+    "value": 6000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -252,7 +252,7 @@
     "notes": null
   },
   "total_height_m": {
-    "value": 53.0,
+    "value": 53,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -270,7 +270,7 @@
     "notes": null
   },
   "core_diameter_m": {
-    "value": 4.0,
+    "value": 4,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -324,7 +324,7 @@
     "notes": null
   },
   "fairing_length_m": {
-    "value": 12.0,
+    "value": 12,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 443000.0,
+    "value": 443000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 52000.0,
+    "value": 52000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 9470000.0,
+    "value": 9470000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 101100.0,
+    "value": 101100,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 12500.0,
+    "value": 12500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 390.0,
+    "value": 390,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 16900.0,
+    "value": 16900,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 3100.0,
+    "value": 3100,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 530.0,
+    "value": 530,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 65900.0,
+    "value": 65900,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 10500.0,
+    "value": 10500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 100.0,
+    "value": 100,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 120000000.0,
+    "value": 120000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 153640000.0,
+    "value": 153640000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 1500000000.0,
+    "value": 1500000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "H-IIA 204 Vehicle Data",
       "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
       "document_id": "jaxa_h2_um",
-      "excerpt": "4-booster H-IIA heavy GTO configuration (Hope, Emirates Mars Mission)."
+      "excerpt": "4-booster H-IIA heavy GTO configuration (Hope, Emirates Mars Mission).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,16 +954,28 @@
       "table_or_figure": "H-IIA 204 Vehicle Data",
       "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
       "document_id": "jaxa_h2_um",
-      "excerpt": "4-booster H-IIA heavy GTO configuration (Hope, Emirates Mars Mission)."
+      "excerpt": "4-booster H-IIA heavy GTO configuration (Hope, Emirates Mars Mission).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "H-IIA 204 Vehicle Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

@@ -383,7 +383,7 @@ export function DesignJustificationReport({
             </p>
           </div>
         </div>
-        <div className="overflow-x-auto rounded border border-slate-800">
+        <div tabIndex={0} role="region" aria-label="Subsystem structural mass table" className="overflow-x-auto rounded border border-slate-800">
           <table className="w-full min-w-table-sm border-collapse text-left text-xs">
             <thead>
               <tr className="border-b border-slate-800 bg-slate-950/90 text-micro uppercase text-slate-400">
@@ -472,7 +472,7 @@ export function DesignJustificationReport({
           </h4>
           <p className="mt-1 text-xs leading-relaxed text-slate-300">{report.heritageComparativeProse}</p>
         </div>
-        <div className="overflow-x-auto rounded border border-slate-800">
+        <div tabIndex={0} role="region" aria-label="Peer heritage vehicles comparison table" className="overflow-x-auto rounded border border-slate-800">
           <table className="w-full min-w-table-xl border-collapse text-left text-xs">
             <thead>
               <tr className="border-b border-slate-800 bg-slate-950/90 text-micro uppercase text-slate-400">
@@ -652,7 +652,7 @@ export function DesignJustificationReport({
             Backend validation telemetry unavailable in standalone fallback mode. Run desktop app binary for full fleet validation.
           </div>
         ) : (
-          <div className="max-h-96 overflow-auto rounded border border-slate-800">
+          <div tabIndex={0} role="region" aria-label="Historical fleet validation table" className="max-h-96 overflow-auto rounded border border-slate-800">
             <table className="w-full min-w-table-xl border-collapse text-left text-xs">
               <thead>
                 <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-micro uppercase text-slate-400">

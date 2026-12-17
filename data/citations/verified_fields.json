@@ -1,1 +1,24 @@
-{"vehicles": {}, "engines": {}}
+{
+  "vehicles": {
+    "falcon_9": [
+      "id",
+      "name",
+      "variant",
+      "manufacturer",
+      "total_height_m",
+      "core_diameter_m",
+      "max_width_m",
+      "fairing_diameter_m",
+      "fairing_length_m",
+      "stage_count",
+      "s1_propellant",
+      "s1_engine_id",
+      "s1_engine_count",
+      "s2_propellant",
+      "s2_engine_id",
+      "s2_engine_count",
+      "liftoff_thrust_sl_n"
+    ]
+  },
+  "engines": {}
+}

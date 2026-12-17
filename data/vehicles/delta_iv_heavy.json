@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 28790.0,
+    "value": 28790,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 23560.0,
+    "value": 23560,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 14220.0,
+    "value": 14220,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 6750.0,
+    "value": 6750,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 10000.0,
+    "value": 10000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 8000.0,
+    "value": 8000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -252,7 +252,7 @@
     "notes": null
   },
   "total_height_m": {
-    "value": 72.0,
+    "value": 72,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 225.0,
+    "value": 225,
     "canonical_unit": "m^3",
     "status": "record_reference",
     "citation": {
@@ -360,7 +360,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 733000.0,
+    "value": 733000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -378,7 +378,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 88200.0,
+    "value": 88200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -415,7 +415,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 9411000.0,
+    "value": 9411000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -560,7 +560,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 202000.0,
+    "value": 202000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -578,7 +578,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 26400.0,
+    "value": 26400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -596,7 +596,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 328.0,
+    "value": 328,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -668,7 +668,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 27200.0,
+    "value": 27200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -686,7 +686,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 3490.0,
+    "value": 3490,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -704,7 +704,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 1125.0,
+    "value": 1125,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -776,7 +776,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 202000.0,
+    "value": 202000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -794,7 +794,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 26400.0,
+    "value": 26400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -812,7 +812,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 245.0,
+    "value": 245,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -830,7 +830,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 350000000.0,
+    "value": 350000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -866,7 +866,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 420000000.0,
+    "value": 420000000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -904,7 +904,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 4500000000.0,
+    "value": 4500000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -934,7 +934,8 @@
       "table_or_figure": "Delta IV Heavy Overview",
       "direct_url": "https://www.ulalaunch.com/docs/default-source/rockets/delta-iv-users-guide.pdf",
       "document_id": "delta_iv_lug",
-      "excerpt": "Three RS-68A Common Booster Cores with DCSS RL10B-2 upper stage."
+      "excerpt": "Three RS-68A Common Booster Cores with DCSS RL10B-2 upper stage.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -952,7 +953,8 @@
       "table_or_figure": "Delta IV Heavy Overview",
       "direct_url": "https://www.ulalaunch.com/docs/default-source/rockets/delta-iv-users-guide.pdf",
       "document_id": "delta_iv_lug",
-      "excerpt": "Three RS-68A Common Booster Cores with DCSS RL10B-2 upper stage."
+      "excerpt": "Three RS-68A Common Booster Cores with DCSS RL10B-2 upper stage.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -961,7 +963,18 @@
     "value": 0.9375,
     "canonical_unit": "percent",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Delta IV Launch Services User's Guide",
+      "author": "United Launch Alliance",
+      "publisher": "ULA",
+      "publication_year": 2013,
+      "page_number": 22,
+      "table_or_figure": "Delta IV Heavy Overview",
+      "direct_url": "https://www.ulalaunch.com/docs/default-source/rockets/delta-iv-users-guide.pdf",
+      "document_id": "delta_iv_lug",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "Success_pct = 100 * successful / total",
       "input_parameters": {

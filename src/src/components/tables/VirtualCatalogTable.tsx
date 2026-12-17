@@ -389,6 +389,8 @@ export function VirtualCatalogTable<T>({
         onScroll={handleTopScroll}
         className="w-full overflow-x-scroll rounded border border-slate-800 bg-slate-900/60"
         style={{ height: 16 }}
+        role="region"
+        tabIndex={0}
         aria-label="Horizontal table scroll bar"
       >
         <div style={{ width: scrollWidth, height: 1 }} />

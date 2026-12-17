@@ -160,7 +160,8 @@ fn http_contract_05_validate_heritage_models_entries() {
 fn http_contract_06_unknown_command_keeps_server_alive() {
     let srv = start_server();
     let host = format!("127.0.0.1:{}", srv.port);
-    let (_status, body) = request(srv.port, "POST", "/api/no_such_command", &host, None, "{}");
+    let (status, body) = request(srv.port, "POST", "/api/no_such_command", &host, None, "{}");
+    assert_eq!(status, 404, "expected 404 Not Found, got {status}: {body}");
     assert!(body.contains("__api_error"), "got body: {body}");
     let (next_status, _) = request(srv.port, "GET", "/", &host, None, "");
     assert_eq!(next_status, 200);
@@ -170,7 +171,7 @@ fn http_contract_06_unknown_command_keeps_server_alive() {
 fn http_contract_07_malformed_json_keeps_server_alive() {
     let srv = start_server();
     let host = format!("127.0.0.1:{}", srv.port);
-    let (_status, body) = request(
+    let (status, body) = request(
         srv.port,
         "POST",
         "/api/evaluate_manual_architecture",
@@ -178,6 +179,7 @@ fn http_contract_07_malformed_json_keeps_server_alive() {
         None,
         "not json",
     );
+    assert_eq!(status, 400, "expected 400 Bad Request, got {status}: {body}");
     assert!(body.contains("__api_error"), "got body: {body}");
     let (next_status, _) = request(srv.port, "GET", "/", &host, None, "");
     assert_eq!(next_status, 200);

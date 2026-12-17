@@ -72822,5 +72822,552 @@
     "propellant_mass_kg": null,
     "total_mass_kg": null,
     "burn_time_s": null
+  },
+  {
+    "id": {
+      "value": "aether",
+      "canonical_unit": "text",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Upper-stage engine for Astra Rocket 3.3."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "name": {
+      "value": "Aether",
+      "canonical_unit": "text",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Aether pressure-fed LOX/RP-1 upper-stage engine."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "manufacturer": {
+      "value": "Astra Space",
+      "canonical_unit": "text",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Designed and manufactured in-house by Astra Space."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "country": {
+      "value": "USA",
+      "canonical_unit": "text",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Developed in Alameda, California, USA."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "status": {
+      "value": "retired",
+      "canonical_unit": "text",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Flown on Rocket 3.x series prior to Rocket 4 transition."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "propulsion_type": {
+      "value": "liquid",
+      "canonical_unit": "enum",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Liquid bipropellant upper-stage rocket engine."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "propellant": {
+      "value": "lox_rp1",
+      "canonical_unit": "enum",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Combusts liquid oxygen (LOX) and RP-1 kerosene."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "cycle": {
+      "value": "pressure_fed",
+      "canonical_unit": "enum",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Helium pressure-fed propellant delivery system."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "oxidizer_fuel_ratio": {
+      "value": 2.25,
+      "canonical_unit": "ratio",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "O/F_opt(LOX/RP-1, Pc~14 bar)",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Unpublished; typical pressure-fed LOX/RP-1 mixture ratio."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Unpublished; typical pressure-fed LOX/RP-1 mixture ratio."
+    },
+    "thrust_sl_n": {
+      "value": 0.0,
+      "canonical_unit": "N",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Vacuum upper-stage nozzle",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Vac-only upper stage engine."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Vac-only upper stage engine."
+    },
+    "thrust_vac_n": {
+      "value": 3290.0,
+      "canonical_unit": "N",
+      "status": "record_reference",
+      "citation": {
+        "document_title": "Astra Rocket 3.3 Launch Vehicle & Aether Upper Stage Overview",
+        "author": "Astra Space / Everyday Astronaut",
+        "publisher": "Everyday Astronaut",
+        "publication_year": 2022,
+        "page_number": 1,
+        "table_or_figure": "Rocket 3.3 Aether Engine Specifications",
+        "direct_url": "https://everydayastronaut.com/astra-rocket-3/",
+        "document_id": "astra_aether_spec",
+        "excerpt": "Approximately 740 lbf (3.29 kN) vacuum thrust."
+      },
+      "derivation": null,
+      "notes": null
+    },
+    "isp_sl_s": {
+      "value": 210.0,
+      "canonical_unit": "s",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Sea-level nozzle expansion estimate",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Not published by Astra; estimated sea-level equivalent."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Not published by Astra; estimated sea-level equivalent."
+    },
+    "isp_vac_s": {
+      "value": 305.0,
+      "canonical_unit": "s",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Isp_vac(LOX/RP-1, Pe/Pc~15:1)",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Not publicly released; typical pressure-fed LOX/RP-1 vacuum Isp."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Not publicly released; typical pressure-fed LOX/RP-1 vacuum Isp."
+    },
+    "isp_avg_s": {
+      "value": 305.0,
+      "canonical_unit": "s",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Vac-operated upper stage",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Operates in near-vacuum throughout upper-stage burn."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Operates in near-vacuum throughout upper-stage burn."
+    },
+    "mass_flow_rate_kg_s": {
+      "value": 1.1,
+      "canonical_unit": "kg/s",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "mdot = F_vac / (Isp_vac * g0)",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Derived from 3,290 N thrust and 305 s estimated Isp."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Derived from 3,290 N thrust and 305 s estimated Isp."
+    },
+    "chamber_pressure_bar": {
+      "value": 14.0,
+      "canonical_unit": "bar",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Pressure-fed chamber budget",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Typical pressure-fed LOX/RP-1 chamber pressure."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Typical pressure-fed LOX/RP-1 chamber pressure."
+    },
+    "expansion_ratio": {
+      "value": 15.0,
+      "canonical_unit": "ratio",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Upper stage radiatively cooled nozzle",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Estimated area ratio for upper-stage vacuum envelope."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Estimated area ratio for upper-stage vacuum envelope."
+    },
+    "min_throttle_pct": {
+      "value": 100.0,
+      "canonical_unit": "percent",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Fixed-thrust pressure-fed valve schedule",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Unthrottled single-thrust point operation."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Unthrottled single-thrust point operation."
+    },
+    "max_throttle_pct": {
+      "value": 100.0,
+      "canonical_unit": "percent",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Rated 100% thrust",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Rated nominal chamber pressure operation."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Rated nominal chamber pressure operation."
+    },
+    "restarts_rated": {
+      "value": 1,
+      "canonical_unit": "count",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Single orbit-insertion burn profile",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Rocket 3.3 mission profile uses single upper-stage ignition."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Rocket 3.3 mission profile uses single upper-stage ignition."
+    },
+    "dry_mass_kg": {
+      "value": 18.0,
+      "canonical_unit": "kg",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "m_eng ~ F / (T/W * g0)",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Estimated dry engine mass including gimbal actuators."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Estimated dry engine mass including gimbal actuators."
+    },
+    "height_m": {
+      "value": 0.55,
+      "canonical_unit": "m",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Compact upper stage envelope",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Sized to fit inside 1.32 m Rocket 3.3 interstage."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Sized to fit inside 1.32 m Rocket 3.3 interstage."
+    },
+    "nozzle_diameter_m": {
+      "value": 0.28,
+      "canonical_unit": "m",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Ae = At * eps",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Estimated exit diameter from 15:1 expansion area ratio."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Estimated exit diameter from 15:1 expansion area ratio."
+    },
+    "gimbal_envelope_dia_m": {
+      "value": 0.36,
+      "canonical_unit": "m",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "D_env ~ 1.28 * D_nozzle",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Allowance for +/- 4 deg gimbal articulation."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Allowance for +/- 4 deg gimbal articulation."
+    },
+    "tvc_gimbal_range_deg": {
+      "value": 4.0,
+      "canonical_unit": "deg",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Upper stage pitch/yaw TVC",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Estimated TVC deflection envelope."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Estimated TVC deflection envelope."
+    },
+    "thrust_to_weight_vac": {
+      "value": 18.6,
+      "canonical_unit": "ratio",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "F_vac / (m_eng * g0)",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Derived from 3,290 N thrust and 18 kg estimated mass."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Derived from 3,290 N thrust and 18 kg estimated mass."
+    },
+    "unit_cost_usd": {
+      "value": 85000.0,
+      "canonical_unit": "USD",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Simplified pressure-fed hardware cost",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Order-of-magnitude pressure-fed thruster estimate."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Order-of-magnitude pressure-fed thruster estimate."
+    },
+    "development_cost_usd": {
+      "value": 8000000.0,
+      "canonical_unit": "USD",
+      "status": "estimated",
+      "citation": null,
+      "derivation": {
+        "governing_equation": "Small pressure-fed thruster DDT&E",
+        "input_parameters": {
+          "cycle": "pressure_fed",
+          "propellant": "lox_rp1",
+          "thrust_vac_n": "3290.0"
+        },
+        "assumptions": [
+          "Order-of-magnitude development estimate."
+        ],
+        "solver_method": "parametric_pressure_fed_estimate",
+        "confidence_rating": "medium"
+      },
+      "notes": "Order-of-magnitude development estimate."
+    },
+    "propellant_mass_kg": null,
+    "total_mass_kg": null,
+    "burn_time_s": null
   }
 ]

@@ -1,5 +1,10 @@
 import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { build } from "esbuild";
+
+const cargoToml = readFileSync(new URL("../../src-tauri/Cargo.toml", import.meta.url), "utf8");
+const cargoVersion = cargoToml.match(/^version\s*=\s*"([^"]+)"/m)?.[1] ?? "0.0.0";
+const appVersion = process.env.ROCKETSIZER_VERSION || cargoVersion;
 
 await build({
   entryPoints: ["src/main.tsx"],
@@ -10,6 +15,7 @@ await build({
   define: {
     "import.meta.env.VITE_WASM_DEMO": '"false"',
     "process.env.NODE_ENV": '"production"',
+    "__APP_VERSION__": JSON.stringify(appVersion),
   },
   outfile: "dist/app.js",
 });

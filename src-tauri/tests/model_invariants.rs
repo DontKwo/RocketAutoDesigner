@@ -81,8 +81,6 @@ const OPTIONAL_BOOSTER_FIELDS: [&str; 6] = [
     "required_delta_v_m_s",
 ];
 
-const KNOWN_DATA_ISSUES: [&str; 1] = ["astra_rocket_3"];
-
 fn check_numeric_fields(val: &Value, path: &str) {
     match val {
         Value::Object(map) => {
@@ -216,9 +214,6 @@ fn invariant_4_catalog_integrity_all_records() {
             "duplicate vehicle id: {}",
             veh.id.value
         );
-        if KNOWN_DATA_ISSUES.contains(&veh.id.value.as_str()) {
-            continue;
-        }
         for (field, eid) in [
             ("s1_engine_id", &veh.s1_engine_id.value),
             ("s2_engine_id", &veh.s2_engine_id.value),
@@ -293,4 +288,67 @@ fn invariant_6_circle_packing_geometry() {
             }
         }
     }
+}
+
+#[test]
+fn invariant_7_calibration_terms_toggle_changes_metrics() {
+    let calibrated = rocket_sizer_core::commands::database_commands::validate_heritage_models_with_options(true)
+        .expect("calibrated validation runs");
+    let neutral = rocket_sizer_core::commands::database_commands::validate_heritage_models_with_options(false)
+        .expect("neutral baseline validation runs");
+    assert!(calibrated.calibration_applied);
+    assert!(!neutral.calibration_applied);
+    assert_eq!(calibrated.entries.len(), neutral.entries.len());
+    assert!(neutral.structural_mape_pct.is_finite() && neutral.cost_mape_pct.is_finite());
+    assert!(
+        (calibrated.in_sample_cost_mape_pct - neutral.in_sample_cost_mape_pct).abs() > 1.0,
+        "calibration toggle must alter in-sample cost MAPE (cal={}, neutral={})",
+        calibrated.in_sample_cost_mape_pct,
+        neutral.in_sample_cost_mape_pct
+    );
+    assert!(calibrated.entries.iter().any(|e| e.has_calibration_override));
+    println!(
+        "NEUTRAL_METRICS: struct_mape={:.2} struct_mdape={:.2} cost_mape={:.2} cost_mdape={:.2} ddte_mape={:.2} ddte_mdape={:.2} in_struct={:.2} in_cost={:.2} in_ddte={:.2}",
+        neutral.structural_mape_pct,
+        neutral.structural_mdape_pct,
+        neutral.cost_mape_pct,
+        neutral.cost_mdape_pct,
+        neutral.ddte_mape_pct,
+        neutral.ddte_mdape_pct,
+        neutral.in_sample_structural_mape_pct,
+        neutral.in_sample_cost_mape_pct,
+        neutral.in_sample_ddte_mape_pct
+    );
+}
+
+#[test]
+fn invariant_8_combinatorial_2_vs_2_5_stage_benchmark() {
+    let base_cfg = falcon9_config(10_000.0);
+    let make_req = |include_boosters: bool| SizingRequest {
+        base_config: base_cfg.clone(),
+        strategy: OptimizationStrategy::BalancedTrade,
+        glow_weight: 0.5,
+        cost_weight: 0.5,
+        dry_mass_weight: 0.0,
+        allow_same_engine_stages: false,
+        enforce_same_engine_stages: Vec::new(),
+        enforce_same_fuel_stages: Vec::new(),
+        include_boosters,
+        dv_grid_steps: 5,
+        max_results: 15,
+    };
+    let s2 = run_combinatorial_sizing(make_req(false)).expect("2-stage sizing runs");
+    let s25 = run_combinatorial_sizing(make_req(true)).expect("2.5-stage sizing runs");
+    println!(
+        "BENCHMARK_OPT: 2s_ms={:.2} eval={} feas={} | 2.5s_ms={:.2} eval={} feas={} rej={:?}",
+        s2.solver_elapsed_ms,
+        s2.evaluated_count,
+        s2.feasible_count,
+        s25.solver_elapsed_ms,
+        s25.evaluated_count,
+        s25.feasible_count,
+        s25.rejection_summary
+    );
+    assert!(s2.feasible_count > 0);
+    assert!(s25.feasible_count > 0);
 }

@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 import { convertFromSi, unitLabel, type UnitSystem } from "../../config/units";
 import type { VehicleSizingResult } from "../../types/sizing";
 import type { ProvenanceVehicle } from "../../types/vehicle";
-import { PALETTE } from "../../theme";
+import { RAW_PALETTE as PALETTE } from "../../theme";
 
 interface ScaleLineupProps {
   activeResult: VehicleSizingResult | null;

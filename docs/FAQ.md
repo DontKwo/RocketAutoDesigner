@@ -12,7 +12,7 @@ RocketSizer builds are distributed independently without paid code-signing certi
 
 ## Where do heritage vehicle and engine specifications come from?
 
-All 105 launch vehicles and 139 engines under `data/` include source attribution metadata viewable in the **Provenance Inspector** drawer inside the app. See [Provenance Guide](PROVENANCE_GUIDE.md) and [Model Validation](MODEL_VALIDATION.md).
+All 105 launch vehicles and 140 engines under `data/` include source attribution metadata viewable in the **Provenance Inspector** drawer inside the app. See [Provenance Guide](PROVENANCE_GUIDE.md) and [Model Validation](MODEL_VALIDATION.md).
 
 ## How accurate is it?
 

@@ -312,67 +312,21 @@ pub fn compute_vehicle_cost_breakdown(
     }
 }
 
-fn transcost_org_factor_f8(veh: &ProvenanceVehicle) -> (f64, f64) {
-    let mfr = veh.manufacturer.value.to_ascii_lowercase();
-    let id = veh.id.value.as_str();
-    // Returns (f8_flight_market, f8_ddte) normalized to continuous-line FY2026 CERs.
-    if matches!(id, "sls_block_1" | "sls_block_1b" | "sls_block_2" | "ares_i" | "space_shuttle") {
-        return (5.30, 8.10);
-    }
-    if matches!(id, "saturn_v" | "saturn_ib" | "saturn_i" | "energia" | "n1") {
-        return (3.45, 2.15);
-    }
-    if matches!(id, "falcon_9" | "falcon_heavy") {
-        return (4.35, 0.46);
-    }
-    if id == "falcon_1" {
-        return (1.62, 0.32);
-    }
-    if id.starts_with("starship") {
-        return (1.35, 1.25);
-    }
-    if mfr.contains("rocket lab") {
-        return (1.65, 0.85);
-    }
-    if mfr.contains("spacex") || mfr.contains("firefly") || mfr.contains("relativity") {
-        return (1.62, 0.50);
-    }
-    if mfr.contains("avio") || mfr.contains("ariane") || mfr.contains("esa") {
-        if id.starts_with("vega") {
-            return (2.85, 2.38);
-        }
-        return (4.15, 5.75);
-    }
-    if id == "delta_iv_heavy" || (mfr.contains("boeing") && id.starts_with("delta")) {
-        return (5.20, 2.45);
-    }
-    if id.starts_with("atlas") {
-        return (4.85, 1.18);
-    }
-    if id.starts_with("vulcan") || mfr.contains("blue origin") {
-        return (2.05, 1.42);
-    }
-    if mfr.contains("kari") || id.starts_with("kslv") {
-        return (2.30, 2.55);
-    }
-    if mfr.contains("mhi") || mfr.contains("mitsubishi") || mfr.contains("jaxa") {
-        return (2.58, 1.02);
-    }
-    if id == "lm_5" {
-        return (1.50, 2.40);
-    }
-    if mfr.contains("casc") || mfr.contains("calt") || mfr.contains("sast") || mfr.contains("isro") {
-        return (1.28, 1.15);
-    }
-    if mfr.contains("khrunichev") || mfr.contains("progress") || mfr.contains("roscosmos") {
-        return (1.15, 0.95);
-    }
-    (1.65, 1.15)
+fn transcost_org_factor_f8(veh: &ProvenanceVehicle, use_calibration: bool) -> (f64, f64) {
+    super::calibration::resolve_org_factor_f8(veh, use_calibration).0
 }
 
 pub fn predict_heritage_vehicle_cost(
     veh: &ProvenanceVehicle,
     engines_map: &HashMap<String, EngineSpec>,
+) -> (f64, f64) {
+    predict_heritage_vehicle_cost_with_options(veh, engines_map, true)
+}
+
+pub fn predict_heritage_vehicle_cost_with_options(
+    veh: &ProvenanceVehicle,
+    engines_map: &HashMap<String, EngineSpec>,
+    use_calibration: bool,
 ) -> (f64, f64) {
     let a_struct_ddte_usd = 1_150_000.0;
     let b_struct_ddte = 0.55;
@@ -381,7 +335,7 @@ pub fn predict_heritage_vehicle_cost(
     let a_eng_ddte_usd = 2_550_000.0;
     let a_eng_tfu_usd = 42_000.0;
 
-    let (f8_flight, f8_ddte) = transcost_org_factor_f8(veh);
+    let (f8_flight, f8_ddte) = transcost_org_factor_f8(veh, use_calibration);
     let s1_prop = parse_heritage_propellant(&veh.s1_propellant.value);
     let s2_prop = parse_heritage_propellant(&veh.s2_propellant.value);
     let s1_mat = infer_heritage_material(&veh.id.value, 1, s1_prop);
@@ -560,7 +514,7 @@ pub fn predict_heritage_vehicle_cost(
 
     let mfr_lower = veh.manufacturer.value.to_ascii_lowercase();
     let is_continuous_line = mfr_lower.contains("spacex") || mfr_lower.contains("rocket lab");
-    let prod_qty = if veh.id.value == "falcon_heavy" {
+    let prod_qty = if use_calibration && veh.id.value == "falcon_heavy" {
         veh.total_launches.value.max(90).min(120)
     } else if is_continuous_line {
         veh.total_launches.value.clamp(12, 120)
@@ -620,10 +574,7 @@ pub fn predict_heritage_vehicle_cost(
     let tot_eng_cnt = (veh.s1_engine_count.value as f64) + (veh.s2_engine_count.value as f64) + b_eng_total_cnt_f;
     let ops_range_usd = (3_500_000.0 * glow_scale * cryo_ops * (1.0 + 0.03 * tot_eng_cnt)) + (1_200_000.0 * glow_scale.powf(0.45));
 
-    let is_gov_heavy_program = matches!(
-        veh.id.value.as_str(),
-        "sls_block_1" | "sls_block_1b" | "sls_block_2" | "space_shuttle" | "ares_i" | "saturn_v" | "saturn_ib" | "energia" | "n1"
-    );
+    let is_gov_heavy_program = super::calibration::is_gov_heavy_program(&veh.id.value, use_calibration);
     let cadence_standing_army_usd = if is_gov_heavy_program && veh.total_launches.value <= 15 && veh.glow_kg.value > 1_000_000.0 {
         120_000_000.0 * glow_scale
     } else {

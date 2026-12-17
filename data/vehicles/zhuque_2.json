@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 4000.0,
+    "value": 4000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 1500.0,
+    "value": 1500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 219000.0,
+    "value": 219000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 18500.0,
+    "value": 18500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 2628000.0,
+    "value": 2628000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 158000.0,
+    "value": 158000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 12800.0,
+    "value": 12800,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 180.0,
+    "value": 180,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 32000.0,
+    "value": 32000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 3400.0,
+    "value": 3400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 230.0,
+    "value": 230,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 25000000.0,
+    "value": 25000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 26380000.0,
+    "value": 26380000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -886,7 +886,7 @@
     "notes": null
   },
   "cost_per_kg_leo_usd": {
-    "value": 6595.0,
+    "value": 6595,
     "canonical_unit": "USD/kg",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 400000000.0,
+    "value": 400000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Zhuque-2 Block 1 Vehicle Data",
       "direct_url": "https://www.landspace.com/en/rocket.html",
       "document_id": "landspace_zq2_tq12",
-      "excerpt": "World first methane-LOX rocket to reach Earth orbit (July 2023)."
+      "excerpt": "World first methane-LOX rocket to reach Earth orbit (July 2023).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,7 +954,8 @@
       "table_or_figure": "Zhuque-2 Block 1 Vehicle Data",
       "direct_url": "https://www.landspace.com/en/rocket.html",
       "document_id": "landspace_zq2_tq12",
-      "excerpt": "World first methane-LOX rocket to reach Earth orbit (July 2023)."
+      "excerpt": "World first methane-LOX rocket to reach Earth orbit (July 2023).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -962,7 +964,18 @@
     "value": 0.6667,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Zhuque-2 Block 1 Vehicle Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

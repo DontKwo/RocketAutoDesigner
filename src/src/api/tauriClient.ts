@@ -87,13 +87,14 @@ async function callBackend<T>(cmd: string, args: Record<string, unknown>, fallba
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(args),
       });
-      if (resp.ok) {
-        const data = (await resp.json()) as unknown;
-        if (data !== null && typeof data === "object" && "__api_error" in data) {
-          return fallbackWithNotice(cmd, fallback);
-        }
-        return data as T;
+      if (!resp.ok) {
+        return fallbackWithNotice(cmd, fallback);
       }
+      const data = (await resp.json()) as unknown;
+      if (data !== null && typeof data === "object" && "__api_error" in data) {
+        return fallbackWithNotice(cmd, fallback);
+      }
+      return data as T;
     } catch {
       return fallbackWithNotice(cmd, fallback);
     }
@@ -109,8 +110,15 @@ export async function getHeritageEngines(): Promise<ProvenanceEngine[]> {
   return callBackend<ProvenanceEngine[]>("get_heritage_engines", {}, () => enginesData as unknown as ProvenanceEngine[]);
 }
 
-export async function validateHeritageModels(): Promise<HeritageValidationSummary | null> {
-  return callBackend<HeritageValidationSummary | null>("validate_heritage_models", {}, () => null);
+export async function validateHeritageModels(useCalibration: boolean = true): Promise<HeritageValidationSummary | null> {
+  if (useCalibration) {
+    return callBackend<HeritageValidationSummary | null>("validate_heritage_models", {}, () => null);
+  }
+  return callBackend<HeritageValidationSummary | null>(
+    "validate_heritage_models_with_options",
+    { useCalibration: false },
+    () => null
+  );
 }
 
 function buildLocalStructuralBreakdown(

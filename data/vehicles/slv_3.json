@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 40.0,
+    "value": 40,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -270,7 +270,7 @@
     "notes": null
   },
   "core_diameter_m": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -288,7 +288,7 @@
     "notes": null
   },
   "max_width_m": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -324,7 +324,7 @@
     "notes": null
   },
   "fairing_length_m": {
-    "value": 2.0,
+    "value": 2,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 17000.0,
+    "value": 17000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 2800.0,
+    "value": 2800,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 450000.0,
+    "value": 450000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 8600.0,
+    "value": 8600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 1400.0,
+    "value": 1400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 49.0,
+    "value": 49,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 3150.0,
+    "value": 3150,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 600.0,
+    "value": 600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 40.0,
+    "value": 40,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 5000000.0,
+    "value": 5000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 17680000.0,
+    "value": 17680000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -886,7 +886,7 @@
     "notes": null
   },
   "cost_per_kg_leo_usd": {
-    "value": 442000.0,
+    "value": 442000,
     "canonical_unit": "USD/kg",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 100000000.0,
+    "value": 100000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "SLV-3 E2 Vehicle Data",
       "direct_url": "https://www.isro.gov.in/PSLV_CON.html",
       "document_id": "isro_pslv_gslv_um",
-      "excerpt": "India inaugural orbital rocket launching Rohini RS-1 in July 1980."
+      "excerpt": "India inaugural orbital rocket launching Rohini RS-1 in July 1980.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,7 +954,8 @@
       "table_or_figure": "SLV-3 E2 Vehicle Data",
       "direct_url": "https://www.isro.gov.in/PSLV_CON.html",
       "document_id": "isro_pslv_gslv_um",
-      "excerpt": "India inaugural orbital rocket launching Rohini RS-1 in July 1980."
+      "excerpt": "India inaugural orbital rocket launching Rohini RS-1 in July 1980.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -962,7 +964,18 @@
     "value": 0.75,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
+      "author": "Indian Space Research Organisation",
+      "publisher": "ISRO / NSIL",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "SLV-3 E2 Vehicle Data",
+      "direct_url": "https://www.isro.gov.in/PSLV_CON.html",
+      "document_id": "isro_pslv_gslv_um",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

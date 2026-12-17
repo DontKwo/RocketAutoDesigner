@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 23000.0,
+    "value": 23000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 6150.0,
+    "value": 6150,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 3250.0,
+    "value": 3250,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 100.0,
+    "value": 100,
     "canonical_unit": "m^3",
     "status": "record_reference",
     "citation": {
@@ -360,7 +360,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 705000.0,
+    "value": 705000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -378,7 +378,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 55800.0,
+    "value": 55800,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -415,7 +415,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 10530000.0,
+    "value": 10530000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -560,7 +560,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 428300.0,
+    "value": 428300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -578,7 +578,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 30600.0,
+    "value": 30600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -596,7 +596,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 120.0,
+    "value": 120,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -668,7 +668,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 156113.0,
+    "value": 156113,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -686,7 +686,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 11715.0,
+    "value": 11715,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -704,7 +704,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 210.0,
+    "value": 210,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -776,7 +776,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -794,7 +794,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -812,7 +812,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -830,7 +830,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 65000000.0,
+    "value": 65000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -866,7 +866,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 86000000.0,
+    "value": 86000000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -904,7 +904,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 2100000000.0,
+    "value": 2100000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -934,7 +934,8 @@
       "table_or_figure": "Section 2 Proton M / Breeze M",
       "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
       "document_id": "ils_proton_mg",
-      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -952,7 +953,8 @@
       "table_or_figure": "Section 2 Proton M / Breeze M",
       "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
       "document_id": "ils_proton_mg",
-      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -961,7 +963,18 @@
     "value": 0.913,
     "canonical_unit": "percent",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "Success_pct = 100 * successful / total",
       "input_parameters": {

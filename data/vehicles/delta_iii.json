@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 8290.0,
+    "value": 8290,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 6700.0,
+    "value": 6700,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 3810.0,
+    "value": 3810,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -306,7 +306,7 @@
     "notes": null
   },
   "fairing_diameter_m": {
-    "value": 4.0,
+    "value": 4,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 71.0,
+    "value": 71,
     "canonical_unit": "m^3",
     "status": "derived",
     "citation": null,
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 301450.0,
+    "value": 301450,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 22000.0,
+    "value": 22000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 5600000.0,
+    "value": 5600000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 95500.0,
+    "value": 95500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 5680.0,
+    "value": 5680,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 261.0,
+    "value": 261,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 16820.0,
+    "value": 16820,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 2400.0,
+    "value": 2400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 700.0,
+    "value": 700,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 16860.0,
+    "value": 16860,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 2270.0,
+    "value": 2270,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 75.0,
+    "value": 75,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 85000000.0,
+    "value": 85000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 164030000.0,
+    "value": 164030000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 750000000.0,
+    "value": 750000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Delta III 8930 Vehicle Data",
       "direct_url": "https://ntrs.nasa.gov/citations/20000116632",
       "document_id": "boeing_delta_iii_guide",
-      "excerpt": "Introduced RL10B-2 DCSS cryogenic upper stage and GEM-46 boosters."
+      "excerpt": "Introduced RL10B-2 DCSS cryogenic upper stage and GEM-46 boosters.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,7 +954,8 @@
       "table_or_figure": "Delta III 8930 Vehicle Data",
       "direct_url": "https://ntrs.nasa.gov/citations/20000116632",
       "document_id": "boeing_delta_iii_guide",
-      "excerpt": "Introduced RL10B-2 DCSS cryogenic upper stage and GEM-46 boosters."
+      "excerpt": "Introduced RL10B-2 DCSS cryogenic upper stage and GEM-46 boosters.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -962,7 +964,18 @@
     "value": 0.3333,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Delta III Payload Planners Guide",
+      "author": "Boeing Launch Services",
+      "publisher": "Boeing",
+      "publication_year": 2000,
+      "page_number": 1,
+      "table_or_figure": "Delta III 8930 Vehicle Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/20000116632",
+      "document_id": "boeing_delta_iii_guide",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

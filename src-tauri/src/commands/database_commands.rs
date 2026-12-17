@@ -1,10 +1,23 @@
-use super::super::core::cost_engine::predict_heritage_vehicle_cost;
+use super::super::core::calibration::{describe_vehicle_calibration, is_calibration_vehicle};
+use super::super::core::cost_engine::predict_heritage_vehicle_cost_with_options;
 use super::super::core::models::engine::{EngineSpec, ProvenanceEngine};
 use super::super::core::models::vehicle::{
     HeritageValidationSummary, HeritageVehicleValidationEntry, ProvenanceVehicle,
 };
-use super::super::core::structures::predict_heritage_vehicle_structure;
+use super::super::core::structures::predict_heritage_vehicle_structure_with_options;
+use serde::Deserialize;
 use std::collections::HashMap;
+
+fn default_cal_true() -> bool {
+    true
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ValidationOptionsArgs {
+    #[serde(alias = "use_calibration", default = "default_cal_true")]
+    pub use_calibration: bool,
+}
 
 #[tauri::command]
 pub fn get_heritage_vehicles() -> Result<Vec<ProvenanceVehicle>, String> {
@@ -45,13 +58,6 @@ fn signed_pct_err(pred: f64, actual: f64) -> f64 {
     }
 }
 
-fn is_calibration_vehicle(vehicle_id: &str) -> bool {
-    matches!(
-        vehicle_id,
-        "saturn_v" | "falcon_9" | "sls_block_1" | "electron" | "atlas_v_401"
-    )
-}
-
 fn median_of(vals: &mut [f64]) -> f64 {
     if vals.is_empty() {
         return 0.0;
@@ -76,6 +82,13 @@ fn percentile_of(vals: &mut [f64], pct: f64) -> f64 {
 
 #[tauri::command]
 pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
+    validate_heritage_models_with_options(true)
+}
+
+#[tauri::command]
+pub fn validate_heritage_models_with_options(
+    use_calibration: bool,
+) -> Result<HeritageValidationSummary, String> {
     let vehicles = get_heritage_vehicles()?;
     let engines = get_heritage_engines()?;
     let mut engines_map: HashMap<String, EngineSpec> = HashMap::new();
@@ -105,11 +118,12 @@ pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
             continue;
         }
         let Some((pred_s1_dry_kg, s1_bd, pred_s2_dry_kg, s2_bd_opt, pred_total_dry_kg)) =
-            predict_heritage_vehicle_structure(veh, &engines_map)
+            predict_heritage_vehicle_structure_with_options(veh, &engines_map, use_calibration)
         else {
             continue;
         };
-        let (pred_cost_usd, pred_ddte_usd) = predict_heritage_vehicle_cost(veh, &engines_map);
+        let (pred_cost_usd, pred_ddte_usd) =
+            predict_heritage_vehicle_cost_with_options(veh, &engines_map, use_calibration);
 
         let act_s1 = veh.s1_dry_mass_kg.value;
         let act_s2 = veh.s2_dry_mass_kg.value;
@@ -124,6 +138,7 @@ pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
         let ddte_err = signed_pct_err(pred_ddte_usd, act_ddte);
 
         let is_cal = is_calibration_vehicle(&veh.id.value);
+        let (has_calibration_override, calibration_notes) = describe_vehicle_calibration(veh);
         let sample_type = if is_cal {
             "Calibration".to_string()
         } else {
@@ -167,6 +182,8 @@ pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
             category: classify_vehicle_category(veh.payload_leo_kg.value),
             sample_type,
             is_calibration_set: is_cal,
+            has_calibration_override,
+            calibration_notes,
             maiden_flight_year: veh.maiden_flight_year.value,
             total_launches: veh.total_launches.value,
             glow_kg: veh.glow_kg.value,
@@ -230,5 +247,6 @@ pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
         p90_structural_error_pct: p90_struct,
         p10_cost_error_pct: p10_cost,
         p90_cost_error_pct: p90_cost,
+        calibration_applied: use_calibration,
     })
 }

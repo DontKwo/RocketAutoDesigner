@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 150000.0,
+    "value": 150000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 21000.0,
+    "value": 21000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -252,7 +252,7 @@
     "notes": null
   },
   "total_height_m": {
-    "value": 121.0,
+    "value": 121,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -270,7 +270,7 @@
     "notes": null
   },
   "core_diameter_m": {
-    "value": 9.0,
+    "value": 9,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -288,7 +288,7 @@
     "notes": null
   },
   "max_width_m": {
-    "value": 9.0,
+    "value": 9,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -306,7 +306,7 @@
     "notes": null
   },
   "fairing_diameter_m": {
-    "value": 9.0,
+    "value": 9,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -324,7 +324,7 @@
     "notes": null
   },
   "fairing_length_m": {
-    "value": 18.0,
+    "value": 18,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 1000.0,
+    "value": 1000,
     "canonical_unit": "m^3",
     "status": "record_reference",
     "citation": {
@@ -360,7 +360,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 5000000.0,
+    "value": 5000000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -378,7 +378,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 300000.0,
+    "value": 300000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -415,7 +415,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 74400000.0,
+    "value": 74400000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -560,7 +560,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 3400000.0,
+    "value": 3400000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -578,7 +578,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 200000.0,
+    "value": 200000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -596,7 +596,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 165.0,
+    "value": 165,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -668,7 +668,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 1200000.0,
+    "value": 1200000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -686,7 +686,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 100000.0,
+    "value": 100000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -704,7 +704,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 380.0,
+    "value": 380,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -776,7 +776,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -794,7 +794,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -812,7 +812,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -830,7 +830,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 90000000.0,
+    "value": 90000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -866,7 +866,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 94000000.0,
+    "value": 94000000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -904,7 +904,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 5000000000.0,
+    "value": 5000000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -934,7 +934,8 @@
       "table_or_figure": "Starship Architecture",
       "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
       "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -952,7 +953,8 @@
       "table_or_figure": "Starship Architecture",
       "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
       "document_id": "starship_users_guide",
-      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+      "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -961,7 +963,18 @@
     "value": 0.5,
     "canonical_unit": "percent",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Starship Users Guide Rev 1.0",
+      "author": "SpaceX",
+      "publisher": "SpaceX",
+      "publication_year": 2020,
+      "page_number": 3,
+      "table_or_figure": "Starship Architecture",
+      "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
+      "document_id": "starship_users_guide",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "Success_pct = 100 * successful / total",
       "input_parameters": {

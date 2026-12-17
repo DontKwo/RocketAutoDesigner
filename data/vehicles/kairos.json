@@ -930,7 +930,8 @@
       "table_or_figure": "Primary Technical Specifications",
       "direct_url": "https://spaceflightnow.com",
       "document_id": "spec",
-      "excerpt": "1 verified from official manufacturer documentation."
+      "excerpt": "1 verified from official manufacturer documentation.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -948,7 +949,8 @@
       "table_or_figure": "Primary Technical Specifications",
       "direct_url": "https://spaceflightnow.com",
       "document_id": "spec",
-      "excerpt": "0 verified from official manufacturer documentation."
+      "excerpt": "0 verified from official manufacturer documentation.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -966,7 +968,8 @@
       "table_or_figure": "Primary Technical Specifications",
       "direct_url": "https://spaceflightnow.com",
       "document_id": "spec",
-      "excerpt": "0.0 verified from official manufacturer documentation."
+      "excerpt": "0.0 verified from official manufacturer documentation.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null

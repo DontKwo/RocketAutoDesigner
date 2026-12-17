@@ -2702,6 +2702,26 @@
       "sequence_number": 270,
       "screen_state_id": "AppErrorBoundary",
       "source_hash": "b2f2597a9336627c"
+    },
+    {
+      "control_id": "header.theme_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "playwright::HeaderBar::header.theme_toggle",
+      "sequence_number": 271,
+      "screen_state_id": "HeaderBar",
+      "source_hash": "ad3392a81b3cdd9e"
+    },
+    {
+      "control_id": "heritage_vehicles.toggle_calibration_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "playwright::HeritageVehiclesView::heritage_vehicles.toggle_calibration_btn",
+      "sequence_number": 272,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "5a7f38f3d34f0e9f"
     }
   ],
   "cases": [
