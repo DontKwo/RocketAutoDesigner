@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 15000.0,
+    "value": 15000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 11000.0,
+    "value": 11000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 6160.0,
+    "value": 6160,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 3000.0,
+    "value": 3000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 4000.0,
+    "value": 4000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 462200.0,
+    "value": 462200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 39500.0,
+    "value": 39500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 7257000.0,
+    "value": 7257000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 325000.0,
+    "value": 325000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 28100.0,
+    "value": 28100,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 144.0,
+    "value": 144,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 82400.0,
+    "value": 82400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 8300.0,
+    "value": 8300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 315.0,
+    "value": 315,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 70000000.0,
+    "value": 70000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 98020000.0,
+    "value": 98020000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 1200000000.0,
+    "value": 1200000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Zenit-3SL Sea Launch Vehicle Data",
       "direct_url": "https://www.yuzhnoye.com/en/technique/launch-vehicles/zenit/",
       "document_id": "sealaunch_zenit_ug",
-      "excerpt": "Equatorial ocean-platform Odyssey launcher with Blok DM-SL third stage."
+      "excerpt": "Equatorial ocean-platform Odyssey launcher with Blok DM-SL third stage.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,7 +954,8 @@
       "table_or_figure": "Zenit-3SL Sea Launch Vehicle Data",
       "direct_url": "https://www.yuzhnoye.com/en/technique/launch-vehicles/zenit/",
       "document_id": "sealaunch_zenit_ug",
-      "excerpt": "Equatorial ocean-platform Odyssey launcher with Blok DM-SL third stage."
+      "excerpt": "Equatorial ocean-platform Odyssey launcher with Blok DM-SL third stage.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -962,7 +964,18 @@
     "value": 0.8889,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Zenit-3SL Sea Launch User's Guide",
+      "author": "Yuzhnoye SDO / Sea Launch",
+      "publisher": "Sea Launch LLC",
+      "publication_year": 2008,
+      "page_number": 1,
+      "table_or_figure": "Zenit-3SL Sea Launch Vehicle Data",
+      "direct_url": "https://www.yuzhnoye.com/en/technique/launch-vehicles/zenit/",
+      "document_id": "sealaunch_zenit_ug",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

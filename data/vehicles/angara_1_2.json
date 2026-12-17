@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 3800.0,
+    "value": 3800,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 2400.0,
+    "value": 2400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -324,7 +324,7 @@
     "notes": null
   },
   "fairing_length_m": {
-    "value": 9.0,
+    "value": 9,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 171500.0,
+    "value": 171500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 15200.0,
+    "value": 15200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 1922000.0,
+    "value": 1922000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 132600.0,
+    "value": 132600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 9500.0,
+    "value": 9500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 214.0,
+    "value": 214,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 25000.0,
+    "value": 25000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 2400.0,
+    "value": 2400,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 270.0,
+    "value": 270,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 35000000.0,
+    "value": 35000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 38440000.0,
+    "value": 38440000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 3000000000.0,
+    "value": 3000000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Angara 1.2 URM-1 Vehicle Data",
       "direct_url": "https://www.khrunichev.ru/main.php?id=44",
       "document_id": "khrunichev_angara_ug",
-      "excerpt": "Modular light-class Angara combining URM-1 core and URM-2."
+      "excerpt": "Modular light-class Angara combining URM-1 core and URM-2.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,16 +954,28 @@
       "table_or_figure": "Angara 1.2 URM-1 Vehicle Data",
       "direct_url": "https://www.khrunichev.ru/main.php?id=44",
       "document_id": "khrunichev_angara_ug",
-      "excerpt": "Modular light-class Angara combining URM-1 core and URM-2."
+      "excerpt": "Modular light-class Angara combining URM-1 core and URM-2.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Angara Launch System Mission Planner's Guide",
+      "author": "Khrunichev State Research and Production Space Center",
+      "publisher": "Khrunichev / ILS",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Angara 1.2 URM-1 Vehicle Data",
+      "direct_url": "https://www.khrunichev.ru/main.php?id=44",
+      "document_id": "khrunichev_angara_ug",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

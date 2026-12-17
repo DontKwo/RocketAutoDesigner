@@ -159,6 +159,10 @@ export function App(): React.ReactElement {
     const stored = typeof window !== "undefined" ? Number(window.localStorage.getItem("rocketsizer.ui_scale")) : 0;
     return UI_SCALE_STEPS.includes(stored) ? stored : 100;
   });
+  const [theme, setTheme] = useState<"dark" | "light">(() => {
+    const saved = typeof window !== "undefined" ? window.localStorage.getItem("rocketsizer.theme") : null;
+    return saved === "light" ? "light" : "dark";
+  });
   const [config, setConfig] = useState<VehicleConfiguration>(() =>
     createDefaultVehicleConfiguration()
   );
@@ -253,6 +257,11 @@ export function App(): React.ReactElement {
     document.documentElement.style.fontSize = `${16 * (clampedScale / 100)}px`;
     window.localStorage.setItem("rocketsizer.ui_scale", String(clampedScale));
   }, [uiScalePct]);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    window.localStorage.setItem("rocketsizer.theme", theme);
+  }, [theme]);
 
   const handleSelectPreset = (presetId: string): void => {
     if (presetId === "custom") return;
@@ -384,6 +393,8 @@ export function App(): React.ReactElement {
         sizingResult={sizingResult}
         uiScalePct={uiScalePct}
         onChangeUiScale={setUiScalePct}
+        theme={theme}
+        onToggleTheme={() => setTheme((prev) => (prev === "dark" ? "light" : "dark"))}
         onSaveDesign={handleSaveDesign}
         onLoadDesignFile={handleLoadDesignFile}
       />
@@ -527,6 +538,10 @@ export function App(): React.ReactElement {
               <div className="rounded-lg border border-amber-800/40 bg-amber-950/25 p-3 text-micro leading-relaxed text-amber-200/90 space-y-1">
                 <strong className="text-amber-300 block uppercase tracking-wide">7. Engineering Fidelity Scope &amp; Conceptual Boundaries:</strong>
                 RocketSizer is preliminary conceptual architecture synthesis and trade-study software. Sizing utilizes closed-form Barlow pressure vessel mechanics, NASA SP-8007 cylinder buckling criteria, 2-DOF gravity-turn ascent integration, and calibrated TRANSCOST / NAFCOM Cost Estimating Relationships. Excludes 3D Finite Element Analysis (FEA), 6-DOF closed-loop guidance, and solid grain burn regression geometry. Not an authority for flight certification.
+              </div>
+              <div className="flex items-center justify-between border-t border-slate-800 pt-2 text-xs text-slate-400">
+                <span>RocketSizer Desktop &amp; Web Engineering Suite</span>
+                <span className="font-mono">v{typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "0.2.0"}</span>
               </div>
             </div>
           </div>

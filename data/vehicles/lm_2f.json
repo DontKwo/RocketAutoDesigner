@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 8800.0,
+    "value": 8800,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 493000.0,
+    "value": 493000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 39000.0,
+    "value": 39000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 5923000.0,
+    "value": 5923000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 187000.0,
+    "value": 187000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 11000.0,
+    "value": 11000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 166.0,
+    "value": 166,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 86000.0,
+    "value": 86000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 5500.0,
+    "value": 5500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 300.0,
+    "value": 300,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 41000.0,
+    "value": 41000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 3200.0,
+    "value": 3200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 128.0,
+    "value": 128,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 75000000.0,
+    "value": 75000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 82380000.0,
+    "value": 82380000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 1800000000.0,
+    "value": 1800000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Long March 2F CZ-2F/G (Shenzhou) Vehicle Data",
       "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
       "document_id": "cgwic_lm2_3_4_um",
-      "excerpt": "Human-rated Shenzhou crew launcher to Tiangong space station (100% success)."
+      "excerpt": "Human-rated Shenzhou crew launcher to Tiangong space station (100% success).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,16 +954,28 @@
       "table_or_figure": "Long March 2F CZ-2F/G (Shenzhou) Vehicle Data",
       "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
       "document_id": "cgwic_lm2_3_4_um",
-      "excerpt": "Human-rated Shenzhou crew launcher to Tiangong space station (100% success)."
+      "excerpt": "Human-rated Shenzhou crew launcher to Tiangong space station (100% success).",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 2F CZ-2F/G (Shenzhou) Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

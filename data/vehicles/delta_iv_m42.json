@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 13140.0,
+    "value": 13140,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 10300.0,
+    "value": 10300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 6390.0,
+    "value": 6390,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 2600.0,
+    "value": 2600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -306,7 +306,7 @@
     "notes": null
   },
   "fairing_diameter_m": {
-    "value": 4.0,
+    "value": 4,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 404600.0,
+    "value": 404600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 42000.0,
+    "value": 42000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 4460000.0,
+    "value": 4460000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 202000.0,
+    "value": 202000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 26700.0,
+    "value": 26700,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 249.0,
+    "value": 249,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 20410.0,
+    "value": 20410,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 2850.0,
+    "value": 2850,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 850.0,
+    "value": 850,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 29697.0,
+    "value": 29697,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 3700.0,
+    "value": 3700,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 91.0,
+    "value": 91,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 164000000.0,
+    "value": 164000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 219690000.0,
+    "value": 219690000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 1500000000.0,
+    "value": 1500000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Delta IV Medium+ (4,2) Vehicle Data",
       "direct_url": "https://www.ulalaunch.com/docs/default-source/rockets/delta-iv-users-guide.pdf",
       "document_id": "delta_iv_lug",
-      "excerpt": "Delta IV single-CBC vehicle with two GEM-60 solid boosters."
+      "excerpt": "Delta IV single-CBC vehicle with two GEM-60 solid boosters.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,16 +954,28 @@
       "table_or_figure": "Delta IV Medium+ (4,2) Vehicle Data",
       "direct_url": "https://www.ulalaunch.com/docs/default-source/rockets/delta-iv-users-guide.pdf",
       "document_id": "delta_iv_lug",
-      "excerpt": "Delta IV single-CBC vehicle with two GEM-60 solid boosters."
+      "excerpt": "Delta IV single-CBC vehicle with two GEM-60 solid boosters.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 1.0,
+    "value": 1,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Delta IV Launch Services User's Guide",
+      "author": "United Launch Alliance",
+      "publisher": "ULA",
+      "publication_year": 2013,
+      "page_number": 1,
+      "table_or_figure": "Delta IV Medium+ (4,2) Vehicle Data",
+      "direct_url": "https://www.ulalaunch.com/docs/default-source/rockets/delta-iv-users-guide.pdf",
+      "document_id": "delta_iv_lug",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

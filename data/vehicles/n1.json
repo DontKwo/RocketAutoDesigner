@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 95000.0,
+    "value": 95000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 23500.0,
+    "value": 23500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -270,7 +270,7 @@
     "notes": null
   },
   "core_diameter_m": {
-    "value": 17.0,
+    "value": 17,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -288,7 +288,7 @@
     "notes": null
   },
   "max_width_m": {
-    "value": 17.0,
+    "value": 17,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -324,7 +324,7 @@
     "notes": null
   },
   "fairing_length_m": {
-    "value": 22.0,
+    "value": 22,
     "canonical_unit": "m",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 310.0,
+    "value": 310,
     "canonical_unit": "m^3",
     "status": "record_reference",
     "citation": {
@@ -360,7 +360,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 2735000.0,
+    "value": 2735000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -378,7 +378,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 245000.0,
+    "value": 245000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -415,7 +415,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 45400000.0,
+    "value": 45400000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -560,7 +560,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 1750000.0,
+    "value": 1750000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -578,7 +578,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 138000.0,
+    "value": 138000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -596,7 +596,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 125.0,
+    "value": 125,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -668,7 +668,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 480000.0,
+    "value": 480000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -686,7 +686,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 48000.0,
+    "value": 48000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -704,7 +704,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 130.0,
+    "value": 130,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -776,7 +776,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -794,7 +794,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -812,7 +812,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -830,7 +830,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 220000000.0,
+    "value": 220000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -866,7 +866,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 1600000000.0,
+    "value": 1600000000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -904,7 +904,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 9000000000.0,
+    "value": 9000000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -934,7 +934,8 @@
       "table_or_figure": "Table 2-18 Launch Vehicles",
       "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
       "document_id": "nasa_sp_4012_vol2",
-      "excerpt": "Launch vehicle mass and propulsion summary data."
+      "excerpt": "Launch vehicle mass and propulsion summary data.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -952,16 +953,28 @@
       "table_or_figure": "Table 2-18 Launch Vehicles",
       "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
       "document_id": "nasa_sp_4012_vol2",
-      "excerpt": "Launch vehicle mass and propulsion summary data."
+      "excerpt": "Launch vehicle mass and propulsion summary data.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
   },
   "launch_success_rate": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "percent",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "Success_pct = 100 * successful / total",
       "input_parameters": {

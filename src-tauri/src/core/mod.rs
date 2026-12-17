@@ -1,4 +1,5 @@
 pub mod ascent_events;
+pub mod calibration;
 pub mod cost_engine;
 pub mod models;
 pub mod optimizer;

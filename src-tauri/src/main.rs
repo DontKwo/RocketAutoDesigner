@@ -2,7 +2,9 @@
 #![cfg_attr(target_os = "windows", windows_subsystem = "windows")]
 
 use rocket_sizer_core::commands::{
-    cost_commands, database_commands, geometry_commands, propulsion_commands, sizing_commands,
+    cost_commands,
+    database_commands::{self, ValidationOptionsArgs},
+    geometry_commands, propulsion_commands, sizing_commands,
 };
 use rocket_sizer_core::core::cost_engine::CostModelParameters;
 use rocket_sizer_core::core::models::engine::ProvenanceEngine;
@@ -214,70 +216,102 @@ struct RubberArgs {
     chamber_pressure_override_bar: Option<f64>,
 }
 
-fn dispatch_api(cmd: &str, body: &str) -> Result<String, String> {
+enum ApiError {
+    NotFound(String),
+    BadRequest(String),
+    Internal(String),
+}
+
+impl ApiError {
+    fn status_line(&self) -> &'static str {
+        match self {
+            ApiError::NotFound(_) => "404 Not Found",
+            ApiError::BadRequest(_) => "400 Bad Request",
+            ApiError::Internal(_) => "500 Internal Server Error",
+        }
+    }
+
+    fn message(&self) -> &str {
+        match self {
+            ApiError::NotFound(msg) | ApiError::BadRequest(msg) | ApiError::Internal(msg) => msg,
+        }
+    }
+}
+
+fn json_ok<T: serde::Serialize>(val: &T) -> Result<String, ApiError> {
+    serde_json::to_string(val).map_err(|e| ApiError::Internal(e.to_string()))
+}
+
+fn dispatch_api(cmd: &str, body: &str) -> Result<String, ApiError> {
     match cmd {
         "get_heritage_vehicles" => {
-            let res = database_commands::get_heritage_vehicles()?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let res = database_commands::get_heritage_vehicles().map_err(ApiError::Internal)?;
+            json_ok(&res)
         }
         "get_heritage_engines" => {
-            let res = database_commands::get_heritage_engines()?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let res = database_commands::get_heritage_engines().map_err(ApiError::Internal)?;
+            json_ok(&res)
         }
         "validate_heritage_models" => {
-            let res = database_commands::validate_heritage_models()?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let res = database_commands::validate_heritage_models().map_err(ApiError::Internal)?;
+            json_ok(&res)
+        }
+        "validate_heritage_models_with_options" => {
+            let args: ValidationOptionsArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
+            let res = database_commands::validate_heritage_models_with_options(args.use_calibration)
+                .map_err(ApiError::Internal)?;
+            json_ok(&res)
         }
         "evaluate_manual_architecture" => {
-            let args: EvalManualArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
-            let res = sizing_commands::evaluate_manual_architecture(args.config)?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let args: EvalManualArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
+            let res = sizing_commands::evaluate_manual_architecture(args.config).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
         "simulate_trajectory" => {
-            let args: EvalManualArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
-            let res = sizing_commands::simulate_trajectory(args.config)?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let args: EvalManualArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
+            let res = sizing_commands::simulate_trajectory(args.config).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
         "run_combinatorial_sizing" => {
-            let args: CombSizingArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
-            let res = sizing_commands::run_combinatorial_sizing(args.request)?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let args: CombSizingArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
+            let res = sizing_commands::run_combinatorial_sizing(args.request).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
         "run_sensitivity_sweep" => {
-            let args: SensitivityArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
+            let args: SensitivityArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
             let res = sizing_commands::run_sensitivity_sweep(
                 args.baseline,
                 args.sweep_parameter,
                 args.range_min,
                 args.range_max,
                 args.steps,
-            )?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            ).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
         "solve_engine_circle_packing" => {
-            let args: PackingArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
+            let args: PackingArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
             let res = geometry_commands::solve_engine_circle_packing(
                 args.stage_diameter,
                 args.engines,
                 args.constraints,
-            )?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            ).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
         "compute_cost_model" => {
-            let args: CostArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
-            let res = cost_commands::compute_cost_model(args.vehicle, args.parameters)?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            let args: CostArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
+            let res = cost_commands::compute_cost_model(args.vehicle, args.parameters).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
         "scale_rubber_engine" => {
-            let args: RubberArgs = serde_json::from_str(body).map_err(|e| e.to_string())?;
+            let args: RubberArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
             let res = propulsion_commands::scale_rubber_engine(
                 args.reference_engine,
                 args.target_thrust_vac_n,
                 args.chamber_pressure_override_bar,
-            )?;
-            serde_json::to_string(&res).map_err(|e| e.to_string())
+            ).map_err(ApiError::BadRequest)?;
+            json_ok(&res)
         }
-        _ => Err(format!("Unknown API command: {cmd}")),
+        _ => Err(ApiError::NotFound(format!("Unknown API command: {cmd}"))),
     }
 }
 
@@ -498,9 +532,9 @@ fn handle_client(mut stream: TcpStream, lifecycle: Option<&Arc<ServerLifecycle>>
                 Ok(json_out) => {
                     write_http_response(&mut stream, "200 OK", "application/json", &json_out);
                 }
-                Err(err_msg) => {
-                    let err_json = serde_json::json!({ "__api_error": err_msg }).to_string();
-                    write_http_response(&mut stream, "200 OK", "application/json", &err_json);
+                Err(err) => {
+                    let err_json = serde_json::json!({ "__api_error": err.message() }).to_string();
+                    write_http_response(&mut stream, err.status_line(), "application/json", &err_json);
                 }
             }
             return;
@@ -564,7 +598,25 @@ fn find_app_browser_macos() -> Option<PathBuf> {
     None
 }
 
-fn launch_desktop_window(url: &str, port: u16) -> Option<Child> {
+enum BrowserLaunchOutcome {
+    AppWindow(Option<Child>),
+    SystemBrowserFallback,
+    NoBrowserFound,
+}
+
+fn format_browser_fallback_notice(url: &str, launched_default_browser: bool) -> String {
+    if launched_default_browser {
+        format!(
+            "No supported Chromium browser (Chrome/Edge/Brave/Chromium) found for app mode. Opening RocketSizer in your default browser at {url}. If no window appears, open {url} manually."
+        )
+    } else {
+        format!(
+            "No web browser could be launched automatically. Open {url} in Chrome, Edge, or another modern browser, or restart with --headless-server."
+        )
+    }
+}
+
+fn launch_desktop_window(url: &str, port: u16) -> BrowserLaunchOutcome {
     #[cfg(target_os = "windows")]
     {
         if let Some(browser) = find_app_browser_windows() {
@@ -602,9 +654,12 @@ fn launch_desktop_window(url: &str, port: u16) -> Option<Child> {
                 .spawn()
                 .ok();
             win_window::apply_icon_to_window();
-            return child;
+            return BrowserLaunchOutcome::AppWindow(child);
         }
-        Command::new("cmd").args(["/C", "start", "", url]).spawn().ok() // noqa: 32
+        return match Command::new("cmd").args(["/C", "start", "", url]).spawn() { // noqa: 32
+            Ok(_) => BrowserLaunchOutcome::SystemBrowserFallback,
+            Err(_) => BrowserLaunchOutcome::NoBrowserFound,
+        };
     }
 
     #[cfg(target_os = "macos")]
@@ -623,10 +678,13 @@ fn launch_desktop_window(url: &str, port: u16) -> Option<Child> {
                 ])
                 .spawn() // noqa: 32
             {
-                return Some(child);
+                return BrowserLaunchOutcome::AppWindow(Some(child));
             }
         }
-        Command::new("open").arg(url).spawn().ok() // noqa: 32
+        return match Command::new("open").arg(url).spawn() { // noqa: 32
+            Ok(_) => BrowserLaunchOutcome::SystemBrowserFallback,
+            Err(_) => BrowserLaunchOutcome::NoBrowserFound,
+        };
     }
 
     #[cfg(not(any(target_os = "windows", target_os = "macos")))]
@@ -645,10 +703,13 @@ fn launch_desktop_window(url: &str, port: u16) -> Option<Child> {
                 ])
                 .spawn() // noqa: 32
             {
-                return Some(child);
+                return BrowserLaunchOutcome::AppWindow(Some(child));
             }
         }
-        Command::new("xdg-open").arg(url).spawn().ok() // noqa: 32
+        return match Command::new("xdg-open").arg(url).spawn() { // noqa: 32
+            Ok(_) => BrowserLaunchOutcome::SystemBrowserFallback,
+            Err(_) => BrowserLaunchOutcome::NoBrowserFound,
+        };
     }
 }
 
@@ -1037,7 +1098,6 @@ fn main() {
         return;
     }
 
-    win_console::detach_console();
     let default_port = port_override.unwrap_or(1420);
     shutdown_existing_instance(default_port);
 
@@ -1053,9 +1113,26 @@ fn main() {
 
     let no_browser = cli_args.iter().any(|arg| arg == "--no-browser");
     let _child_proc = if no_browser {
+        win_console::attach_parent_console_if_needed();
+        println!("RocketSizer running at {url} (--no-browser mode).");
         None
     } else {
-        launch_desktop_window(&url, port)
+        match launch_desktop_window(&url, port) {
+            BrowserLaunchOutcome::AppWindow(child) => {
+                win_console::detach_console();
+                child
+            }
+            BrowserLaunchOutcome::SystemBrowserFallback => {
+                win_console::attach_parent_console_if_needed();
+                eprintln!("{}", format_browser_fallback_notice(&url, true));
+                None
+            }
+            BrowserLaunchOutcome::NoBrowserFound => {
+                win_console::attach_parent_console_if_needed();
+                eprintln!("{}", format_browser_fallback_notice(&url, false));
+                None
+            }
+        }
     };
 
     let lifecycle = Arc::new(ServerLifecycle {
@@ -1106,4 +1183,27 @@ fn main() {
         remove_profile_dir(port);
     }
     std::process::exit(0);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn browser_fallback_notice_includes_url() {
+        let url = "http://127.0.0.1:1420"; // noqa: 26
+        let fallback = format_browser_fallback_notice(url, true);
+        assert!(fallback.contains(url));
+        assert!(fallback.contains("default browser"));
+        let missing = format_browser_fallback_notice(url, false);
+        assert!(missing.contains(url));
+        assert!(missing.contains("--headless-server"));
+    }
+
+    #[test]
+    fn api_error_maps_status_lines() {
+        assert_eq!(ApiError::NotFound("x".to_string()).status_line(), "404 Not Found");
+        assert_eq!(ApiError::BadRequest("x".to_string()).status_line(), "400 Bad Request");
+        assert_eq!(ApiError::Internal("x".to_string()).status_line(), "500 Internal Server Error");
+    }
 }

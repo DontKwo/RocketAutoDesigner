@@ -436,6 +436,10 @@ pub struct HeritageVehicleValidationEntry {
     pub sample_type: String,
     #[serde(default)]
     pub is_calibration_set: bool,
+    #[serde(default)]
+    pub has_calibration_override: bool,
+    #[serde(default)]
+    pub calibration_notes: String,
     pub maiden_flight_year: u16,
     pub total_launches: u32,
     pub glow_kg: f64,
@@ -496,6 +500,8 @@ pub struct HeritageValidationSummary {
     pub p10_cost_error_pct: f64,
     #[serde(default)]
     pub p90_cost_error_pct: f64,
+    #[serde(default = "default_true")]
+    pub calibration_applied: bool,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

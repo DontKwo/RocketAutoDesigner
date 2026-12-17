@@ -8,6 +8,8 @@ import {
   HelpCircle,
   Download,
   Upload,
+  Sun,
+  Moon,
 } from "../common/Icons";
 import {
   SUPPORTED_INFLATION_YEARS,
@@ -38,6 +40,8 @@ interface HeaderBarProps {
   sizingResult: VehicleSizingResult | null;
   uiScalePct: number;
   onChangeUiScale: (pct: number) => void;
+  theme: "dark" | "light";
+  onToggleTheme: () => void;
   onSaveDesign: () => void;
   onLoadDesignFile: (file: File) => void;
 }
@@ -58,6 +62,8 @@ export function HeaderBar({
   sizingResult,
   uiScalePct,
   onChangeUiScale,
+  theme,
+  onToggleTheme,
   onSaveDesign,
   onLoadDesignFile,
 }: HeaderBarProps): React.ReactElement {
@@ -283,6 +289,22 @@ export function HeaderBar({
               e.target.value = "";
             }}
           />
+
+          <button
+            id="header.theme_toggle"
+            type="button"
+            title={theme === "dark" ? "Switch to light interface theme" : "Switch to dark interface theme"}
+            aria-label={theme === "dark" ? "Switch to light interface theme" : "Switch to dark interface theme"}
+            onClick={onToggleTheme}
+            className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-xs text-slate-200 hover:bg-slate-800"
+          >
+            {theme === "dark" ? (
+              <Sun className="h-3.5 w-3.5 text-amber-300" />
+            ) : (
+              <Moon className="h-3.5 w-3.5 text-sky-400" />
+            )}
+            <span>{theme === "dark" ? "Light" : "Dark"}</span>
+          </button>
 
           <button
             id="header.help_btn"

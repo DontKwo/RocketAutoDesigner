@@ -20,11 +20,11 @@ Install and launch `RocketSizer` on your computer without Rust, Cargo, or Node.j
 ### macOS
 
 1. Download `RocketSizer-macOS.zip` from [Latest Releases](https://github.com/DontKwo/RocketSizer/releases/latest).
-2. Double-click `RocketSizer-macOS.zip` to extract the `RocketSizer` universal executable (Apple Silicon and Intel; requires Google Chrome or Microsoft Edge installed).
-3. On macOS Sonoma and Sequoia, approve an independently distributed binary in **System Settings**:
+2. Double-click `RocketSizer-macOS.zip` to extract the `RocketSizer.app` universal bundle (Apple Silicon and Intel; requires Google Chrome or Microsoft Edge installed), then drag it to **Applications** or double-click it to launch.
+3. On macOS Sonoma and Sequoia, approve an independently distributed app bundle in **System Settings**:
    - Control-click **Open** once so macOS registers the notice, then click **OK** (or **Done**).
    - Open **System Settings** -> **Privacy & Security** -> scroll to **Security** and click **Open Anyway** at your own discretion.
-4. Developer Terminal Alternative: run `xattr -cr ./RocketSizer && chmod +x ./RocketSizer && ./RocketSizer`.
+4. Developer Terminal Alternative: run `xattr -cr ./RocketSizer.app && open ./RocketSizer.app`.
 
 ---
 
@@ -37,6 +37,13 @@ Install and launch `RocketSizer` on your computer without Rust, Cargo, or Node.j
 ### Resetting Window State
 
 RocketSizer keeps a browser profile for its window in the system temp folder (`rocket_sizer_app_window_1420`, about 80 MB). Delete that folder to reset the window state.
+
+### Browser Fallback & Headless Operation
+
+RocketSizer prefers launching in a standalone Chromium app window (`Edge`, `Chrome`, `Brave`, or `Chromium`). If no supported Chromium browser is installed:
+
+- RocketSizer opens the local URL (`http://127.0.0.1:1420` by default) in your system's default browser and prints a notice when launched from a terminal.
+- If no browser can be spawned automatically, RocketSizer prints the exact localhost URL so you can open it manually or run with `--no-browser` or `--headless-server --port <N>`.
 
 ---
 

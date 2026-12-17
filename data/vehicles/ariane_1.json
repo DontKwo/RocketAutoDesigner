@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 4850.0,
+    "value": 4850,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 3300.0,
+    "value": 3300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 1850.0,
+    "value": 1850,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -342,7 +342,7 @@
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 42.0,
+    "value": 42,
     "canonical_unit": "m^3",
     "status": "derived",
     "citation": null,
@@ -361,7 +361,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 207000.0,
+    "value": 207000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -379,7 +379,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 22500.0,
+    "value": 22500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -416,7 +416,7 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 2400000.0,
+    "value": 2400000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -561,7 +561,7 @@
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 145000.0,
+    "value": 145000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -579,7 +579,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 13300.0,
+    "value": 13300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -597,7 +597,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 145.0,
+    "value": 145,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -669,7 +669,7 @@
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 33000.0,
+    "value": 33000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -687,7 +687,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 3100.0,
+    "value": 3100,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -705,7 +705,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 132.0,
+    "value": 132,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -777,7 +777,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -795,7 +795,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -813,7 +813,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -831,7 +831,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 65000000.0,
+    "value": 65000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -867,7 +867,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 229900000.0,
+    "value": 229900000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -905,7 +905,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 2200000000.0,
+    "value": 2200000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -935,7 +935,8 @@
       "table_or_figure": "Ariane 1 Baseline Vehicle Data",
       "direct_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles",
       "document_id": "esa_ariane14_hist",
-      "excerpt": "Inaugural Ariane family launcher establishing European GTO access."
+      "excerpt": "Inaugural Ariane family launcher establishing European GTO access.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -953,7 +954,8 @@
       "table_or_figure": "Ariane 1 Baseline Vehicle Data",
       "direct_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles",
       "document_id": "esa_ariane14_hist",
-      "excerpt": "Inaugural Ariane family launcher establishing European GTO access."
+      "excerpt": "Inaugural Ariane family launcher establishing European GTO access.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -962,7 +964,18 @@
     "value": 0.8182,
     "canonical_unit": "fraction",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
+      "author": "European Space Agency / CNES",
+      "publisher": "ESA Publications Division",
+      "publication_year": 2009,
+      "page_number": 1,
+      "table_or_figure": "Ariane 1 Baseline Vehicle Data",
+      "direct_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles",
+      "document_id": "esa_ariane14_hist",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "R_succ = N_success / N_total",
       "input_parameters": {

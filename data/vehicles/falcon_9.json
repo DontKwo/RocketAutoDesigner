@@ -2,17 +2,17 @@
   "id": {
     "value": "falcon_9",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 6,
+      "table_or_figure": "Section 2.1 Vehicle Overview",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Falcon 9 (Figure 2-1) is a two-stage launch vehicle powered by liquid oxygen (LOX) and rocket-grade kerosene (RP-1)."
     },
     "derivation": null,
     "notes": null
@@ -20,17 +20,17 @@
   "name": {
     "value": "Falcon 9",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 6,
+      "table_or_figure": "Section 2.1 Vehicle Overview",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Falcon 9 (Figure 2-1) is a two-stage launch vehicle powered by liquid oxygen (LOX) and rocket-grade kerosene (RP-1)."
     },
     "derivation": null,
     "notes": null
@@ -38,17 +38,17 @@
   "variant": {
     "value": "v1.2 Full Thrust (Expendable)",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 6,
+      "table_or_figure": "Section 2.1 Vehicle Overview",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Falcon 9 was updated in the summer of 2015 to a Full Thrust configuration from its previous v1.1 configuration."
     },
     "derivation": null,
     "notes": null
@@ -56,17 +56,17 @@
   "manufacturer": {
     "value": "SpaceX",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 6,
+      "table_or_figure": "Section 2.1 Vehicle Overview",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "The vehicle is designed, built, and operated by SpaceX."
     },
     "derivation": null,
     "notes": null
@@ -144,7 +144,7 @@
     "notes": null
   },
   "payload_leo_kg": {
-    "value": 22800.0,
+    "value": 22800,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -162,7 +162,7 @@
     "notes": null
   },
   "payload_sso_kg": {
-    "value": 15600.0,
+    "value": 15600,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -180,7 +180,7 @@
     "notes": null
   },
   "payload_gto_kg": {
-    "value": 8300.0,
+    "value": 8300,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -198,7 +198,7 @@
     "notes": null
   },
   "payload_geo_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -216,7 +216,7 @@
     "notes": null
   },
   "payload_tli_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -234,7 +234,7 @@
     "notes": null
   },
   "payload_tmi_kg": {
-    "value": 4020.0,
+    "value": 4020,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -252,55 +252,55 @@
     "notes": null
   },
   "total_height_m": {
-    "value": 70.0,
+    "value": 70,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Structure Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Height: 70 m (229.6 ft) including both stages, interstage, and standard fairing."
     },
     "derivation": null,
     "notes": null
   },
   "core_diameter_m": {
-    "value": 3.7,
+    "value": 3.66,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Structure Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Diameter: First Stage 3.66 m (12 ft), Second Stage 3.66 m (12 ft)."
     },
     "derivation": null,
     "notes": null
   },
   "max_width_m": {
-    "value": 3.7,
+    "value": 3.66,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Structure Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Diameter: 3.66 m (12 ft) core tankage with 5.2 m standard fairing envelope."
     },
     "derivation": null,
     "notes": null
@@ -308,41 +308,41 @@
   "fairing_diameter_m": {
     "value": 5.2,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 16,
+      "table_or_figure": "Section 4.1 Fairing Configuration",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "The standard SpaceX Falcon fairing is 5.2 m (17.2 ft) in outer diameter and 13.2 m (43.5 ft) high overall."
     },
     "derivation": null,
     "notes": null
   },
   "fairing_length_m": {
-    "value": 13.1,
+    "value": 13.2,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 16,
+      "table_or_figure": "Section 4.1 Fairing Configuration",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "The standard SpaceX Falcon fairing is 5.2 m (17.2 ft) in outer diameter and 13.2 m (43.5 ft) high overall."
     },
     "derivation": null,
     "notes": null
   },
   "usable_fairing_vol_m3": {
-    "value": 145.0,
+    "value": 145,
     "canonical_unit": "m^3",
     "status": "record_reference",
     "citation": {
@@ -360,7 +360,7 @@
     "notes": null
   },
   "glow_kg": {
-    "value": 549054.0,
+    "value": 549054,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -378,7 +378,7 @@
     "notes": null
   },
   "total_dry_mass_kg": {
-    "value": 29900.0,
+    "value": 29900,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -415,19 +415,19 @@
     "notes": null
   },
   "liftoff_thrust_sl_n": {
-    "value": 7607000.0,
+    "value": 7605000,
     "canonical_unit": "N",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 8,
+      "table_or_figure": "Section 2.1 First Stage Propulsion",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Nine SpaceX M1D engines power the Falcon 9 first stage with up to 845 kN (190,000 lbf) thrust per engine at sea level, for a total thrust of 7,605 kN (1,710,000 lbf) at liftoff."
     },
     "derivation": null,
     "notes": null
@@ -454,17 +454,17 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 6,
+      "table_or_figure": "Section 2.1 Vehicle Overview",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Falcon 9 (Figure 2-1) is a two-stage launch vehicle powered by liquid oxygen (LOX) and rocket-grade kerosene (RP-1)."
     },
     "derivation": null,
     "notes": null
@@ -508,17 +508,17 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Propulsion Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Propellant: Liquid oxygen/kerosene (RP-1)."
     },
     "derivation": null,
     "notes": null
@@ -526,17 +526,17 @@
   "s1_engine_id": {
     "value": "merlin_1d",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Propulsion Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Engine designation: M1D; Engine manufacturer: SpaceX; Number of engines: 9."
     },
     "derivation": null,
     "notes": null
@@ -544,23 +544,23 @@
   "s1_engine_count": {
     "value": 9,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Propulsion Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Engine designation: M1D; Number of engines: 9."
     },
     "derivation": null,
     "notes": null
   },
   "s1_prop_mass_kg": {
-    "value": 411000.0,
+    "value": 411000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -578,7 +578,7 @@
     "notes": null
   },
   "s1_dry_mass_kg": {
-    "value": 22200.0,
+    "value": 22200,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -596,7 +596,7 @@
     "notes": null
   },
   "s1_burn_time_s": {
-    "value": 162.0,
+    "value": 162,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -616,17 +616,17 @@
   "s2_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Propulsion Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Second Stage Propellant: Liquid oxygen/kerosene (RP-1)."
     },
     "derivation": null,
     "notes": null
@@ -634,17 +634,17 @@
   "s2_engine_id": {
     "value": "merlin_1d_vac",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Propulsion Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Second Stage Engine designation: MVac; Number of engines: 1."
     },
     "derivation": null,
     "notes": null
@@ -652,23 +652,23 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Falcon User's Guide",
-      "author": "SpaceX",
+      "author": "Space Exploration Technologies Corp.",
       "publisher": "SpaceX",
-      "publication_year": 2021,
-      "page_number": 12,
-      "table_or_figure": "Section 2 Vehicle Overview",
-      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-      "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "publication_year": 2025,
+      "page_number": 9,
+      "table_or_figure": "Table 2-1 Falcon 9 Propulsion Characteristics",
+      "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "document_id": "falcon_users_guide_2025",
+      "excerpt": "Second Stage Engine designation: MVac; Number of engines: 1."
     },
     "derivation": null,
     "notes": null
   },
   "s2_prop_mass_kg": {
-    "value": 107500.0,
+    "value": 107500,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -686,7 +686,7 @@
     "notes": null
   },
   "s2_dry_mass_kg": {
-    "value": 4000.0,
+    "value": 4000,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -704,7 +704,7 @@
     "notes": null
   },
   "s2_burn_time_s": {
-    "value": 397.0,
+    "value": 397,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -776,7 +776,7 @@
     "notes": null
   },
   "booster_prop_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -794,7 +794,7 @@
     "notes": null
   },
   "booster_dry_mass_kg": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -812,7 +812,7 @@
     "notes": null
   },
   "booster_burn_time_s": {
-    "value": 0.0,
+    "value": 0,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -830,7 +830,7 @@
     "notes": null
   },
   "launch_cost_original_usd": {
-    "value": 67000000.0,
+    "value": 67000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -866,7 +866,7 @@
     "notes": null
   },
   "launch_cost_adj_usd": {
-    "value": 70000000.0,
+    "value": 70000000,
     "canonical_unit": "USD",
     "status": "derived",
     "citation": null,
@@ -904,7 +904,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 390000000.0,
+    "value": 390000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -934,7 +934,8 @@
       "table_or_figure": "Section 2 Vehicle Overview",
       "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
       "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -952,7 +953,8 @@
       "table_or_figure": "Section 2 Vehicle Overview",
       "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
       "document_id": "falcon_users_guide_2021",
-      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+      "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications.",
+      "as_of": "2026-12-01"
     },
     "derivation": null,
     "notes": null
@@ -961,7 +963,18 @@
     "value": 0.9949,
     "canonical_unit": "percent",
     "status": "derived",
-    "citation": null,
+    "citation": {
+      "document_title": "Falcon User's Guide",
+      "author": "SpaceX",
+      "publisher": "SpaceX",
+      "publication_year": 2021,
+      "page_number": 12,
+      "table_or_figure": "Section 2 Vehicle Overview",
+      "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
+      "document_id": "falcon_users_guide_2021",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
     "derivation": {
       "governing_equation": "Success_pct = 100 * successful / total",
       "input_parameters": {

@@ -3,7 +3,11 @@ use super::models::mission::OptimizationStrategy;
 use super::models::vehicle::{
     SizingRequest, SizingSweepResponse, VehicleConfiguration, VehicleSizingResult,
 };
-use super::staging::evaluate_vehicle_configuration;
+use super::packaging::{solve_engine_circle_packing, EnginePlacementInput, PackingConstraints};
+use super::staging::{
+    evaluate_search_candidate_with_upper_stages, evaluate_vehicle_configuration,
+    prepare_upper_stages,
+};
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 #[cfg(not(target_arch = "wasm32"))]
@@ -265,10 +269,19 @@ pub fn run_combinatorial_sizing(
             .allowed_booster_counts
             .iter()
             .copied()
-            .filter(|&c| c > 0)
+            .filter(|&c| {
+                c > 0
+                    && c >= base.constraints.min_strapon_count
+                    && c <= base.constraints.max_strapon_count
+            })
             .collect();
         if counts.is_empty() {
-            counts = vec![2, 4];
+            counts = vec![2, 4]
+                .into_iter()
+                .filter(|&c| {
+                    c >= base.constraints.min_strapon_count && c <= base.constraints.max_strapon_count
+                })
+                .collect();
         }
         counts
     } else {
@@ -483,8 +496,54 @@ pub fn run_combinatorial_sizing(
             }
         }
     } else {
+        let adv = &base.advanced_defaults;
+        let pack_constraints = PackingConstraints {
+            skirt_wall_thickness_m: adv.skirt_wall_thickness_m.max(0.005),
+            skirt_clearance_m: adv.skirt_clearance_m.max(0.0),
+            no_touch_margin_m: adv.no_touch_margin_m.max(0.0),
+            default_tvc_angle_deg: adv.tvc_angle_deg.clamp(0.0, 20.0),
+        };
+        let mut core_pack_ok: Vec<Vec<bool>> = vec![vec![true; core_counts.len()]; core_cands.len()];
+        if base.constraints.enforce_base_packing {
+            for (ci, core_eng) in core_cands.iter().enumerate() {
+                for (ni, &n_core) in core_counts.iter().enumerate() {
+                    let mut packing_inputs = Vec::with_capacity(n_core);
+                    for idx in 0..n_core {
+                        let is_center_rigid = (n_core == 5 || n_core == 9) && idx == 0;
+                        let is_outer_fixed_33 = n_core == 33 && idx >= 13;
+                        let tvc_deg = if is_center_rigid || is_outer_fixed_33 {
+                            0.0
+                        } else {
+                            adv.tvc_angle_deg.max(core_eng.tvc_gimbal_range_deg)
+                        };
+                        packing_inputs.push(EnginePlacementInput {
+                            id: format!("p_{idx}"),
+                            nozzle_diameter_m: core_eng.nozzle_diameter_m,
+                            gimbal_lever_arm_m: (core_eng.nozzle_diameter_m * adv.gimbal_lever_arm_ratio).max(0.35),
+                            tvc_angle_deg: tvc_deg,
+                            custom_x_m: None,
+                            custom_y_m: None,
+                            enabled: true,
+                        });
+                    }
+                    core_pack_ok[ci][ni] = solve_engine_circle_packing(
+                        base.core_diameter_m,
+                        &packing_inputs,
+                        &pack_constraints,
+                    )
+                    .map(|p| p.fits)
+                    .unwrap_or(true);
+                }
+            }
+        }
+
+        let mut cand_cfg = base.clone();
+        cand_cfg.stage_count = 2;
+        let last_idx = cand_cfg.stages.len() - 1;
         for upper_eng in &upper_cands {
+            cand_cfg.stages[last_idx].engine_id = upper_eng.id.clone();
             for &n_upper in &upper_counts {
+                cand_cfg.stages[last_idx].engine_count = n_upper;
                 for step_idx in 0..steps {
                     let s2_split = 0.26 + 0.38 * ((step_idx as f64) / ((steps - 1).max(1) as f64));
                     let approx_m0_s2 = est_stage_m0(base.payload_mass_kg * 1.12, est_dv_total * s2_split, upper_eng.isp_vac_s);
@@ -492,7 +551,24 @@ pub fn run_combinatorial_sizing(
                     if approx_tw2 < base.constraints.min_upper_tw0 * 0.45 || approx_tw2 > base.constraints.max_upper_tw0 * 2.2 {
                         continue;
                     }
-                    for core_eng in &core_cands {
+                    cand_cfg.stages[last_idx].delta_v_split_frac = s2_split;
+                    cand_cfg.stages[0].delta_v_split_frac = 1.0 - s2_split;
+                    let Ok(upper_prefix) = prepare_upper_stages(&cand_cfg, engines_map) else {
+                        continue;
+                    };
+                    if !upper_prefix.violations.is_empty() {
+                        for (k, v) in &upper_prefix.violations {
+                            *rejection_summary.entry(k.clone()).or_insert(0) += *v;
+                        }
+                        continue;
+                    }
+                    if let Some(max_glow_kg) = base.constraints.max_glow_kg {
+                        if upper_prefix.m_above_kg >= max_glow_kg {
+                            *rejection_summary.entry("GLOW Ceiling".to_string()).or_insert(0) += 1;
+                            continue;
+                        }
+                    }
+                    for (ci, core_eng) in core_cands.iter().enumerate() {
                         if !stages_satisfy_commonality(request, core_eng, upper_eng, None) {
                             continue;
                         }
@@ -503,39 +579,54 @@ pub fn run_combinatorial_sizing(
                         {
                             continue;
                         }
-                        let approx_m0_s1 = est_stage_m0(approx_m0_s2, est_dv_total * (1.0 - s2_split), core_eng.isp_vac_s);
-                        for &n_core in &core_counts {
+                        cand_cfg.stages[0].engine_id = core_eng.id.clone();
+                        let approx_m0_s1 = est_stage_m0(upper_prefix.m_above_kg, upper_prefix.dv1_req_m_s, core_eng.isp_vac_s);
+                        for (ni, &n_core) in core_counts.iter().enumerate() {
+                            if !core_pack_ok[ci][ni] {
+                                *rejection_summary.entry("Base Packing".to_string()).or_insert(0) += 1;
+                                continue;
+                            }
+                            cand_cfg.stages[0].engine_count = n_core;
+                            let core_mdot_tot = core_eng.mass_flow_rate_kg_s * (n_core as f64);
+                            let core_eng_mass_kg = core_eng.dry_mass_kg * (n_core as f64);
+                            if request.include_boosters {
+                                let max_core_only_tw = (core_eng.thrust_vac_n * (n_core as f64)) / ((upper_prefix.m_above_kg + core_eng_mass_kg).max(1.0) * g0);
+                                if max_core_only_tw < base.constraints.min_core_only_tw0 * 0.90 {
+                                    *rejection_summary.entry("Core-Only T/W".to_string()).or_insert(0) += 1;
+                                    continue;
+                                }
+                            }
                             for b_opt in &booster_choices {
-                                let b_thrust_each = b_opt
-                                    .as_ref()
-                                    .and_then(|id| engines_map.get(id))
-                                    .map(|e| e.thrust_sl_n)
-                                    .unwrap_or(0.0);
+                                let b_spec_opt = b_opt.as_ref().and_then(|id| engines_map.get(id));
+                                let (b_thrust_each, b_mass_each, b_burn_s) = b_spec_opt
+                                    .map(|e| (e.thrust_sl_n, e.propellant_mass_kg + e.dry_mass_kg, e.burn_time_s))
+                                    .unwrap_or((0.0, 0.0, 0.0));
+                                cand_cfg.booster_engine_id = b_opt.clone();
+                                let min_core_prop_boost_kg = core_mdot_tot * b_burn_s;
                                 for &n_b in &booster_counts {
                                     if (b_opt.is_none() && n_b > 0) || (b_opt.is_some() && n_b == 0) {
                                         continue;
                                     }
+                                    let b_tot_mass_kg = b_mass_each * (n_b as f64);
+                                    let min_possible_glow_kg = upper_prefix.m_above_kg + b_tot_mass_kg + core_eng_mass_kg + min_core_prop_boost_kg;
+                                    if let Some(max_glow_kg) = base.constraints.max_glow_kg {
+                                        if min_possible_glow_kg >= max_glow_kg {
+                                            continue;
+                                        }
+                                    }
                                     let liftoff_thrust = core_eng.thrust_sl_n * (n_core as f64) + b_thrust_each * (n_b as f64);
-                                    let approx_tw1 = liftoff_thrust / (approx_m0_s1 * g0);
-                                    if approx_tw1 < base.constraints.min_liftoff_tw0 * 0.45
-                                        || approx_tw1 > base.constraints.max_liftoff_tw0 * 2.5
-                                    {
+                                    let approx_tw1_upper = liftoff_thrust / (min_possible_glow_kg * g0);
+                                    if approx_tw1_upper < base.constraints.min_liftoff_tw0 * 0.85 {
                                         continue;
                                     }
-                                    let mut cand_cfg = base.clone();
-                                    cand_cfg.stage_count = 2;
-                                    cand_cfg.booster_engine_id = b_opt.clone();
+                                    let approx_tw1_lower = liftoff_thrust / (approx_m0_s1.max(min_possible_glow_kg) * g0);
+                                    if approx_tw1_lower > base.constraints.max_liftoff_tw0 * 2.5 {
+                                        continue;
+                                    }
                                     cand_cfg.booster_count = n_b;
-                                    cand_cfg.stages[0].engine_id = core_eng.id.clone();
-                                    cand_cfg.stages[0].engine_count = n_core;
-                                    cand_cfg.stages[0].delta_v_split_frac = 1.0 - s2_split;
-                                    let last_idx = cand_cfg.stages.len() - 1;
-                                    cand_cfg.stages[last_idx].engine_id = upper_eng.id.clone();
-                                    cand_cfg.stages[last_idx].engine_count = n_upper;
-                                    cand_cfg.stages[last_idx].delta_v_split_frac = s2_split;
 
                                     evaluated_count += 1;
-                                    if let Ok(res) = evaluate_vehicle_configuration(&cand_cfg, engines_map) {
+                                    if let Ok(res) = evaluate_search_candidate_with_upper_stages(&cand_cfg, &upper_prefix, engines_map) {
                                         if res.feasible {
                                             feasible_candidates.push(res);
                                         } else {

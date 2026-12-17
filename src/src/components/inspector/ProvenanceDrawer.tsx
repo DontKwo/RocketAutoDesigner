@@ -75,6 +75,7 @@ export function ProvenanceDrawer({
                 {provenance.citation.author && <div><span className="text-slate-400">Author:</span> {provenance.citation.author}</div>}
                 {provenance.citation.publisher && <div><span className="text-slate-400">Publisher:</span> {provenance.citation.publisher} ({provenance.citation.publication_year ?? "n.d."})</div>}
                 {provenance.citation.page_number && <div><span className="text-slate-400">Reference:</span> Page {provenance.citation.page_number}{provenance.citation.table_or_figure ? `, ${provenance.citation.table_or_figure}` : ""}</div>}
+                {provenance.citation.as_of && <div><span className="text-slate-400">As of:</span> {provenance.citation.as_of}</div>}
                 {provenance.citation.excerpt && (
                   <blockquote className="mt-2 rounded border-l-2 border-emerald-500 bg-slate-900 p-2 italic text-slate-300">
                     "{provenance.citation.excerpt}"

@@ -8,8 +8,9 @@ use super::models::mission::{
     CryoStateMode, MissionPreset, RecoveryMode, StagingArchitectureMode, TankMaterialPreset,
 };
 use super::models::vehicle::{
-    AdvancedModelDefaults, MetricUncertaintyBounds, StageConfig, StageSizingMetrics,
-    VehicleConfiguration, VehicleCostBreakdown, VehicleSizingResult, VehicleUncertaintyProfile,
+    AdvancedModelDefaults, DeltaVBudgetBreakdown, FairingSizingSummary, MetricUncertaintyBounds,
+    StageConfig, StageSizingMetrics, VehicleConfiguration, VehicleCostBreakdown,
+    VehicleSizingResult, VehicleUncertaintyProfile,
 };
 use super::packaging::{solve_engine_circle_packing, EnginePlacementInput, PackingConstraints};
 use super::physics::{
@@ -406,6 +407,7 @@ fn solve_stage1_with_optional_strapons(
     hot_staging_penalty_kg: f64,
     upper_engine_height_m: f64,
     config: &VehicleConfiguration,
+    fast_prune_infeasible: bool,
 ) -> Result<StageSizingMetrics, String> {
     let subcooled = config.cryo_state == CryoStateMode::SubcooledDensified;
     let mut k1 = calc_stage_k_with_constraints(
@@ -513,7 +515,7 @@ fn solve_stage1_with_optional_strapons(
         if dv_hi_m_s < dv1_target_m_s {
             return Err(format!("Stage 1 cannot reach {dv1_target_m_s:.0} m/s with upper bound propellant."));
         }
-        for _ in 0..52 {
+        for _ in 0..34 {
             let mid_kg = 0.5 * (lo_kg + hi_kg);
             let (dv_mid_m_s, _, _, _) = eval_s1_dv(mid_kg);
             if dv_mid_m_s < dv1_target_m_s {
@@ -530,7 +532,35 @@ fn solve_stage1_with_optional_strapons(
     let (mut mp_core_kg, mut dv_del_m_s, mut glow_kg, mut dv_boost_m_s, mut dv_core_m_s) =
         solve_core_prop_for_k(k1)?;
 
-    if s1_cfg.structural_mass_fraction_override.is_none() {
+    let core_sl_n_init = core_eng.thrust_sl_n * (n_core as f64);
+    let core_vac_n_init = core_eng.thrust_vac_n * (n_core as f64);
+    let liftoff_sl_n_init = core_sl_n_init + strap_sl_n;
+    let tw0_init = liftoff_sl_n_init / (glow_kg * G0_M_S2);
+    let m0_core_init_kg = if has_strapons {
+        glow_kg - m_burn_liquid_boost_kg - strap_prop_tot_kg - strap_inert_real_kg
+    } else {
+        glow_kg
+    };
+    let tw_post_init_ok = if has_strapons {
+        let tw_post_init = core_vac_n_init / (m0_core_init_kg.max(1.0) * G0_M_S2);
+        tw_post_init >= config.constraints.min_core_only_tw0 * 0.65
+            && tw_post_init <= config.constraints.max_core_only_tw0 * 1.45
+    } else {
+        true
+    };
+    let burn_init_ok = if has_strapons {
+        let burn_s = mp_core_kg / core_mdot_tot_kg_s.max(1.0);
+        burn_s - strap_t_burn_s >= -25.0
+    } else {
+        true
+    };
+    let worth_refining = !fast_prune_infeasible
+        || (tw0_init >= config.constraints.min_liftoff_tw0 * 0.65
+            && tw0_init <= config.constraints.max_liftoff_tw0 * 1.45
+            && tw_post_init_ok
+            && burn_init_ok);
+
+    if s1_cfg.structural_mass_fraction_override.is_none() && worth_refining {
         for _iter in 0..4 {
             let probe_burn_s = mp_core_kg / core_mdot_tot_kg_s.max(1.0);
             let (_, probe_bd) = estimate_stage_structural_breakdown(
@@ -773,10 +803,25 @@ fn solve_stage1_with_optional_strapons(
     })
 }
 
-pub fn evaluate_vehicle_configuration(
+pub struct PreparedUpperStages {
+    pub fairing: FairingSizingSummary,
+    pub hot_staging_penalty_kg: f64,
+    pub dv_budget: DeltaVBudgetBreakdown,
+    pub sorted_stages: Vec<StageConfig>,
+    pub s1_split: f64,
+    pub dv1_req_m_s: f64,
+    pub upper_metrics: Vec<StageSizingMetrics>,
+    pub m_above_kg: f64,
+    pub upper_height_m: f64,
+    pub s1_upper_eng_h_m: f64,
+    pub violations: HashMap<String, usize>,
+    pub violation_messages: Vec<String>,
+}
+
+pub fn prepare_upper_stages(
     config: &VehicleConfiguration,
     engines_map: &HashMap<String, EngineSpec>,
-) -> Result<VehicleSizingResult, String> {
+) -> Result<PreparedUpperStages, String> {
     if config.stages.is_empty() {
         return Err("At least one stage configuration is required.".to_string());
     }
@@ -822,7 +867,7 @@ pub fn evaluate_vehicle_configuration(
 
     let mut upper_metrics: Vec<StageSizingMetrics> = Vec::new();
     let mut m_above_kg = config.payload_mass_kg;
-    let mut total_height_m = fairing.total_length_m;
+    let mut upper_height_m = fairing.total_length_m;
 
     for idx in (1..sorted_stages.len()).rev() {
         let st_cfg = &sorted_stages[idx];
@@ -896,13 +941,76 @@ pub fn evaluate_vehicle_configuration(
                 ),
             );
         }
-        total_height_m += st_metrics.stage_height_m + 1.4;
+        upper_height_m += st_metrics.stage_height_m + 1.4;
         m_above_kg += m_stage_tot_kg + if is_top { fairing.mass_kg } else { 0.0 };
         upper_metrics.push(st_metrics);
     }
     upper_metrics.reverse();
 
-    let s1_cfg = &sorted_stages[0];
+    let s1_upper_eng_h_m = sorted_stages
+        .get(1)
+        .and_then(|st| engines_map.get(&st.engine_id))
+        .map(|e| e.height_m)
+        .unwrap_or(1.5);
+    let dv1_req_m_s = total_dv_req_m_s * s1_split;
+
+    Ok(PreparedUpperStages {
+        fairing,
+        hot_staging_penalty_kg,
+        dv_budget,
+        sorted_stages,
+        s1_split,
+        dv1_req_m_s,
+        upper_metrics,
+        m_above_kg,
+        upper_height_m,
+        s1_upper_eng_h_m,
+        violations,
+        violation_messages,
+    })
+}
+
+pub fn evaluate_vehicle_configuration(
+    config: &VehicleConfiguration,
+    engines_map: &HashMap<String, EngineSpec>,
+) -> Result<VehicleSizingResult, String> {
+    let upper = prepare_upper_stages(config, engines_map)?;
+    evaluate_with_upper_stages(config, &upper, engines_map)
+}
+
+pub fn evaluate_with_upper_stages(
+    config: &VehicleConfiguration,
+    upper: &PreparedUpperStages,
+    engines_map: &HashMap<String, EngineSpec>,
+) -> Result<VehicleSizingResult, String> {
+    evaluate_with_upper_stages_mode(config, upper, engines_map, false)
+}
+
+pub fn evaluate_search_candidate_with_upper_stages(
+    config: &VehicleConfiguration,
+    upper: &PreparedUpperStages,
+    engines_map: &HashMap<String, EngineSpec>,
+) -> Result<VehicleSizingResult, String> {
+    evaluate_with_upper_stages_mode(config, upper, engines_map, true)
+}
+
+fn evaluate_with_upper_stages_mode(
+    config: &VehicleConfiguration,
+    upper: &PreparedUpperStages,
+    engines_map: &HashMap<String, EngineSpec>,
+    fast_prune_infeasible: bool,
+) -> Result<VehicleSizingResult, String> {
+    let fairing = upper.fairing.clone();
+    let mut dv_budget = upper.dv_budget.clone();
+    let mut violations = upper.violations.clone();
+    let mut violation_messages = upper.violation_messages.clone();
+    let s1_cfg = config
+        .stages
+        .iter()
+        .min_by_key(|s| s.stage_number)
+        .ok_or_else(|| "At least one stage configuration is required.".to_string())?;
+    let sorted_stages = &upper.sorted_stages;
+    let mut total_height_m = upper.upper_height_m;
     let core_eng = engines_map
         .get(&s1_cfg.engine_id)
         .ok_or_else(|| format!("Core engine '{}' not found in catalog.", s1_cfg.engine_id))?;
@@ -910,28 +1018,24 @@ pub fn evaluate_vehicle_configuration(
         .booster_engine_id
         .as_ref()
         .and_then(|id| engines_map.get(id));
-    let s1_upper_eng_h_m = sorted_stages
-        .get(1)
-        .and_then(|st| engines_map.get(&st.engine_id))
-        .map(|e| e.height_m)
-        .unwrap_or(1.5);
-    let dv1_req_m_s = total_dv_req_m_s * s1_split;
     let mut s1_metrics = solve_stage1_with_optional_strapons(
         s1_cfg,
         core_eng,
         strapon_eng,
         config.booster_count,
-        dv1_req_m_s,
-        m_above_kg,
-        hot_staging_penalty_kg,
-        s1_upper_eng_h_m,
+        upper.dv1_req_m_s,
+        upper.m_above_kg,
+        upper.hot_staging_penalty_kg,
+        upper.s1_upper_eng_h_m,
         config,
+        fast_prune_infeasible,
     )?;
-    s1_metrics.dv_split_frac = s1_split;
+    s1_metrics.dv_split_frac = upper.s1_split;
     total_height_m += s1_metrics.stage_height_m;
 
-    let mut all_stages = vec![s1_metrics.clone()];
-    all_stages.extend(upper_metrics);
+    let mut all_stages = Vec::with_capacity(1 + upper.upper_metrics.len());
+    all_stages.push(s1_metrics.clone());
+    all_stages.extend(upper.upper_metrics.iter().cloned());
 
     let glow_kg = s1_metrics.m0_kg;
     if config.required_delta_v_m_s.is_none() && config.orbit.preset == MissionPreset::Custom {
@@ -954,37 +1058,7 @@ pub fn evaluate_vehicle_configuration(
     let total_engine_count: usize = all_stages.iter().map(|s| s.engine_count + s.strapon_count).sum();
 
     let adv = &config.advanced_defaults;
-    let mut packing_inputs = Vec::with_capacity(s1_cfg.engine_count);
-    for idx in 0..s1_cfg.engine_count {
-        let is_center_rigid = (s1_cfg.engine_count == 5 || s1_cfg.engine_count == 9) && idx == 0;
-        let is_outer_fixed_33 = s1_cfg.engine_count == 33 && idx >= 13;
-        let tvc_deg = if is_center_rigid || is_outer_fixed_33 {
-            0.0
-        } else {
-            adv.tvc_angle_deg.max(core_eng.tvc_gimbal_range_deg)
-        };
-        packing_inputs.push(EnginePlacementInput {
-            id: format!("{}_{}", core_eng.id, idx + 1),
-            nozzle_diameter_m: core_eng.nozzle_diameter_m,
-            gimbal_lever_arm_m: (core_eng.nozzle_diameter_m * adv.gimbal_lever_arm_ratio).max(0.35),
-            tvc_angle_deg: tvc_deg,
-            custom_x_m: None,
-            custom_y_m: None,
-            enabled: true,
-        });
-    }
-    let pack_constraints = PackingConstraints {
-        skirt_wall_thickness_m: adv.skirt_wall_thickness_m.max(0.005),
-        skirt_clearance_m: adv.skirt_clearance_m.max(0.0),
-        no_touch_margin_m: adv.no_touch_margin_m.max(0.0),
-        default_tvc_angle_deg: adv.tvc_angle_deg.clamp(0.0, 20.0),
-    };
-    let pack_res = solve_engine_circle_packing(
-        config.core_diameter_m,
-        &packing_inputs,
-        &pack_constraints,
-    )?;
-
+    let payload_frac = config.payload_mass_kg / glow_kg.max(1.0);
     if s1_metrics.engines_mass_kg > s1_metrics.inert_mass_kg {
         record_violation(
             &mut violations,
@@ -1053,19 +1127,6 @@ pub fn evaluate_vehicle_configuration(
             format!("Peak acceleration {:.2} g exceeds limit {:.2} g", peak_accel_g, config.constraints.max_g_limit),
         );
     }
-    let base_fits = pack_res.fits;
-    if !base_fits {
-        record_violation(
-            &mut violations,
-            &mut violation_messages,
-            "Base Packing",
-            format!(
-                "{} x {} circle packing clash: requires {:.2} m diameter (usable base {:.2} m with boattail flare)",
-                s1_cfg.engine_count, core_eng.name, pack_res.required_diameter_m, pack_res.usable_diameter_m
-            ),
-        );
-    }
-    let payload_frac = config.payload_mass_kg / glow_kg.max(1.0);
     if payload_frac < config.constraints.min_payload_frac
         || payload_frac > config.constraints.max_payload_frac
     {
@@ -1133,6 +1194,53 @@ pub fn evaluate_vehicle_configuration(
         }
     }
 
+    let (pack_fits, pack_required_dia_m, pack_usable_dia_m) = if fast_prune_infeasible && !violations.is_empty() {
+        (false, config.core_diameter_m, config.core_diameter_m)
+    } else {
+        let mut packing_inputs = Vec::with_capacity(s1_cfg.engine_count);
+        for idx in 0..s1_cfg.engine_count {
+            let is_center_rigid = (s1_cfg.engine_count == 5 || s1_cfg.engine_count == 9) && idx == 0;
+            let is_outer_fixed_33 = s1_cfg.engine_count == 33 && idx >= 13;
+            let tvc_deg = if is_center_rigid || is_outer_fixed_33 {
+                0.0
+            } else {
+                adv.tvc_angle_deg.max(core_eng.tvc_gimbal_range_deg)
+            };
+            packing_inputs.push(EnginePlacementInput {
+                id: format!("{}_{}", core_eng.id, idx + 1),
+                nozzle_diameter_m: core_eng.nozzle_diameter_m,
+                gimbal_lever_arm_m: (core_eng.nozzle_diameter_m * adv.gimbal_lever_arm_ratio).max(0.35),
+                tvc_angle_deg: tvc_deg,
+                custom_x_m: None,
+                custom_y_m: None,
+                enabled: true,
+            });
+        }
+        let pack_constraints = PackingConstraints {
+            skirt_wall_thickness_m: adv.skirt_wall_thickness_m.max(0.005),
+            skirt_clearance_m: adv.skirt_clearance_m.max(0.0),
+            no_touch_margin_m: adv.no_touch_margin_m.max(0.0),
+            default_tvc_angle_deg: adv.tvc_angle_deg.clamp(0.0, 20.0),
+        };
+        let pack_res = solve_engine_circle_packing(
+            config.core_diameter_m,
+            &packing_inputs,
+            &pack_constraints,
+        )?;
+        if !pack_res.fits {
+            record_violation(
+                &mut violations,
+                &mut violation_messages,
+                "Base Packing",
+                format!(
+                    "{} x {} circle packing clash: requires {:.2} m diameter (usable base {:.2} m with boattail flare)",
+                    s1_cfg.engine_count, core_eng.name, pack_res.required_diameter_m, pack_res.usable_diameter_m
+                ),
+            );
+        }
+        (pack_res.fits, pack_res.required_diameter_m, pack_res.usable_diameter_m)
+    };
+
     let max_width_m = if config.booster_count > 0 {
         config.core_diameter_m + 2.0 * (strapon_eng.map(|s| s.nozzle_diameter_m * 1.4).unwrap_or(3.0))
     } else {
@@ -1195,17 +1303,27 @@ pub fn evaluate_vehicle_configuration(
             commercial_price_margin_usd: 0.0,
             predicted_market_launch_price_usd: 0.0,
         },
-        base_packing_fits: pack_res.fits,
-        base_required_dia_m: pack_res.required_diameter_m,
-        base_usable_dia_m: pack_res.usable_diameter_m,
+        base_packing_fits: pack_fits,
+        base_required_dia_m: pack_required_dia_m,
+        base_usable_dia_m: pack_usable_dia_m,
         constraint_violations: violations.clone(),
         violation_messages: violation_messages.clone(),
         objective_score: glow_kg,
         uncertainty: None,
     };
 
-    let materials: Vec<_> = sorted_stages.iter().map(|s| s.tank_material).collect();
-    let recoveries: Vec<_> = sorted_stages.iter().map(|s| s.recovery_mode).collect();
+    if fast_prune_infeasible && !tmp_result.feasible {
+        return Ok(tmp_result);
+    }
+
+    let mut materials = Vec::with_capacity(sorted_stages.len());
+    let mut recoveries = Vec::with_capacity(sorted_stages.len());
+    materials.push(s1_cfg.tank_material);
+    recoveries.push(s1_cfg.recovery_mode);
+    for st in sorted_stages.iter().skip(1) {
+        materials.push(st.tank_material);
+        recoveries.push(st.recovery_mode);
+    }
     let cost_params = CostModelParameters {
         inflation_factor: 1.0,
         learning_rate: adv.learning_rate,

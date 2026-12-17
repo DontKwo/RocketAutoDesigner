@@ -294,6 +294,8 @@ export interface HeritageVehicleValidationEntry {
   category: string;
   sample_type?: string;
   is_calibration_set?: boolean;
+  has_calibration_override?: boolean;
+  calibration_notes?: string;
   maiden_flight_year: number;
   total_launches: number;
   glow_kg: number;
@@ -340,6 +342,7 @@ export interface HeritageValidationSummary {
   p90_structural_error_pct?: number;
   p10_cost_error_pct?: number;
   p90_cost_error_pct?: number;
+  calibration_applied?: boolean;
 }
 
 export interface MetricUncertaintyBounds {

@@ -141,12 +141,13 @@ export function HeritageVehiclesView({
   const [validation, setValidation] = useState<HeritageValidationSummary | null>(null);
   const [validationLoading, setValidationLoading] = useState<boolean>(false);
   const [validationUnavailable, setValidationUnavailable] = useState<boolean>(false);
+  const [useCalibration, setUseCalibration] = useState<boolean>(true);
   const [valFilter, setValFilter] = useState<"all" | "benchmark" | "calibration" | "outside">("all");
 
   useEffect(() => {
     if (subView === "validation" && !validation && !validationLoading && !validationUnavailable) {
       setValidationLoading(true);
-      validateHeritageModels()
+      validateHeritageModels(useCalibration)
         .then((res) => {
           if (res === null) {
             setValidationUnavailable(true);
@@ -160,7 +161,27 @@ export function HeritageVehiclesView({
         })
         .finally(() => setValidationLoading(false));
     }
-  }, [subView, validation, validationLoading, validationUnavailable]);
+  }, [subView, validation, validationLoading, validationUnavailable, useCalibration]);
+
+  const handleToggleCalibration = (): void => {
+    const next = !useCalibration;
+    setUseCalibration(next);
+    setValidationLoading(true);
+    setValidationUnavailable(false);
+    validateHeritageModels(next)
+      .then((res) => {
+        if (res === null) {
+          setValidationUnavailable(true);
+        } else {
+          setValidation(res);
+        }
+      })
+      .catch((err) => {
+        console.error("Validation toggle error:", err);
+        setValidationUnavailable(true);
+      })
+      .finally(() => setValidationLoading(false));
+  };
 
   const filteredValidationEntries = useMemo((): HeritageVehicleValidationEntry[] => {
     if (!validation) return [];
@@ -684,6 +705,19 @@ export function HeritageVehiclesView({
                   {lbl}
                 </button>
               ))}
+              <button
+                id="heritage_vehicles.toggle_calibration_btn"
+                type="button"
+                onClick={handleToggleCalibration}
+                title="Toggle per-vehicle structural overrides and manufacturer TRANSCOST f8 factors"
+                className={`rounded border px-2.5 py-1 text-xs font-medium ${
+                  useCalibration
+                    ? "border-amber-600/70 bg-amber-950/50 text-amber-200 hover:bg-amber-900/60"
+                    : "border-slate-700 bg-slate-900 text-slate-300 hover:text-white"
+                }`}
+              >
+                Calibration Terms: {useCalibration ? "On (Tuned)" : "Off (Neutral Baseline)"}
+              </button>
             </div>
           )}
         </div>
@@ -1178,7 +1212,17 @@ export function HeritageVehiclesView({
                     {filteredValidationEntries.map((ev) => (
                       <tr key={ev.vehicle_id} className="hover:bg-slate-800/40">
                         <td className="sticky-col-cell px-3 py-2 font-sans font-semibold text-slate-100">
-                          {ev.vehicle_name}
+                          <div className="flex items-center gap-1.5">
+                            <span>{ev.vehicle_name}</span>
+                            {ev.has_calibration_override && (
+                              <span
+                                title={ev.calibration_notes || "Empirical calibration terms applied"}
+                                className="rounded border border-amber-700/60 bg-amber-950/60 px-1.5 py-0.5 text-micro font-medium text-amber-300"
+                              >
+                                Tuned
+                              </span>
+                            )}
+                          </div>
                         </td>
                         <td className="px-3 py-2 font-sans">
                           <span

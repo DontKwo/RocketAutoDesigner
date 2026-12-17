@@ -1,5 +1,7 @@
 use rocket_sizer_core::commands::{
-    cost_commands, database_commands, geometry_commands, propulsion_commands, sizing_commands,
+    cost_commands,
+    database_commands::{self, ValidationOptionsArgs},
+    geometry_commands, propulsion_commands, sizing_commands,
 };
 use rocket_sizer_core::core::cost_engine::CostModelParameters;
 use rocket_sizer_core::core::models::engine::ProvenanceEngine;
@@ -68,6 +70,12 @@ pub fn dispatch_api(cmd: &str, body_json: &str) -> Result<String, JsValue> {
         "get_heritage_vehicles" => serialize_response(database_commands::get_heritage_vehicles()),
         "get_heritage_engines" => serialize_response(database_commands::get_heritage_engines()),
         "validate_heritage_models" => serialize_response(database_commands::validate_heritage_models()),
+        "validate_heritage_models_with_options" => {
+            let args: ValidationOptionsArgs = parse_args(body_json)?;
+            serialize_response(database_commands::validate_heritage_models_with_options(
+                args.use_calibration,
+            ))
+        }
         "evaluate_manual_architecture" => {
             let args: EvalManualArgs = parse_args(body_json)?;
             serialize_response(sizing_commands::evaluate_manual_architecture(args.config))

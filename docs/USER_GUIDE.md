@@ -63,7 +63,7 @@ Displayed automatically at the bottom of **Optimization Search** (both Visuals a
 
 ### Heritage engines
 
-- Explore 139 rocket engines, liquid and solid, on the vacuum Isp vs thrust-to-weight scatter plot across propellants and power cycles.
+- Explore 140 rocket engines, liquid and solid, on the vacuum Isp vs thrust-to-weight scatter plot across propellants and power cycles.
 - Filter engines by propellant (`lox_rp1`, `lox_ch4`, `lox_lh2`, `solid_htpb`, `hypergolic_nto_udmh`) and engine cycle.
 - Use the inline **Parametric Rubber Engine Workshop** to preview custom scaled engines and add them to the session catalog.
 

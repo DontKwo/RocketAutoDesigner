@@ -30,6 +30,7 @@ export interface Citation {
   direct_url?: string;
   document_id?: string;
   excerpt?: string;
+  as_of?: string;
 }
 
 export interface Derivation {

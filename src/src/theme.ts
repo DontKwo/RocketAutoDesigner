@@ -1,4 +1,4 @@
-export const PALETTE = {
+export const RAW_PALETTE = {
   amber300: "#fcd34d",
   amber400: "#fbbf24",
   amber500: "#f59e0b",
@@ -33,6 +33,43 @@ export const PALETTE = {
   blueprint900: "#0A1324",
   blueprint800: "#111E36",
   blueprint700: "#1D3258",
+} as const;
+
+export const PALETTE = {
+  amber300: "var(--rs-amber300, #fcd34d)",
+  amber400: "var(--rs-amber400, #fbbf24)",
+  amber500: "var(--rs-amber500, #f59e0b)",
+  blue400: "var(--rs-blue400, #60a5fa)",
+  emerald300: "var(--rs-emerald300, #6ee7b7)",
+  emerald400: "var(--rs-emerald400, #34d399)",
+  emerald500: "var(--rs-emerald500, #10b981)",
+  indigo300: "var(--rs-indigo300, #a5b4fc)",
+  orange300: "var(--rs-orange300, #fdba74)",
+  orange400: "var(--rs-orange400, #fb923c)",
+  orange500: "var(--rs-orange500, #f97316)",
+  red400: "var(--rs-red400, #f87171)",
+  red500: "var(--rs-red500, #ef4444)",
+  red800: "var(--rs-red800, #991b1b)",
+  rose400: "var(--rs-rose400, #fb7185)",
+  sky300: "var(--rs-sky300, #7dd3fc)",
+  sky400: "var(--rs-sky400, #38bdf8)",
+  sky600: "#0284c7",
+  slate100: "var(--rs-slate100, #f1f5f9)",
+  slate200: "var(--rs-slate200, #e2e8f0)",
+  slate300: "var(--rs-slate300, #cbd5e1)",
+  slate400: "var(--rs-slate400, #94a3b8)",
+  slate50: "var(--rs-slate50, #f8fafc)",
+  slate500: "var(--rs-slate500, #64748b)",
+  slate600: "var(--rs-slate600, #475569)",
+  slate700: "var(--rs-slate700, #334155)",
+  slate800: "var(--rs-slate800, #1e293b)",
+  slate900: "var(--rs-slate900, #0f172a)",
+  slate950: "var(--rs-slate950, #020617)",
+  white: "var(--rs-contrast, #ffffff)",
+  blueprint950: "var(--rs-slate950, #050B16)",
+  blueprint900: "var(--rs-slate900, #0A1324)",
+  blueprint800: "var(--rs-slate800, #111E36)",
+  blueprint700: "var(--rs-slate700, #1D3258)",
 } as const;
 
 export const TAILWIND_SAFELIST: string[] = [

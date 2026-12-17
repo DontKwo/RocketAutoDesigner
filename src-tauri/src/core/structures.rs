@@ -895,6 +895,14 @@ pub fn predict_heritage_vehicle_structure(
     veh: &ProvenanceVehicle,
     engines_map: &HashMap<String, EngineSpec>,
 ) -> Option<(f64, StageStructuralBreakdown, f64, Option<StageStructuralBreakdown>, f64)> {
+    predict_heritage_vehicle_structure_with_options(veh, engines_map, true)
+}
+
+pub fn predict_heritage_vehicle_structure_with_options(
+    veh: &ProvenanceVehicle,
+    engines_map: &HashMap<String, EngineSpec>,
+    use_calibration: bool,
+) -> Option<(f64, StageStructuralBreakdown, f64, Option<StageStructuralBreakdown>, f64)> {
     let s1_eng = engines_map.get(&veh.s1_engine_id.value)?;
     let s1_prop = parse_heritage_propellant(&veh.s1_propellant.value);
     let s1_mat = infer_heritage_material(&veh.id.value, 1, s1_prop);
@@ -902,12 +910,13 @@ pub fn predict_heritage_vehicle_structure(
     let s2_prop = parse_heritage_propellant(&veh.s2_propellant.value);
     let s2_mat = infer_heritage_material(&veh.id.value, 2, s2_prop);
     let adv = AdvancedModelDefaults::default();
+    let cal = super::calibration::resolve_structural_calibration(veh, use_calibration);
     let subcooled = matches!(
         veh.id.value.as_str(),
         "falcon_9" | "falcon_9_exp" | "falcon_heavy" | "starship" | "starship_b2"
     );
     let is_pre2005_alu = veh.maiden_flight_year.value < 2005;
-    let is_s1_2219_alu = is_pre2005_alu || matches!(veh.id.value.as_str(), "sls_block_1" | "lm_5" | "vulcan_vc6l");
+    let is_s1_2219_alu = is_pre2005_alu || cal.force_al2219_s1;
 
     let s2_prop_mass_kg = veh.s2_prop_mass_kg.value;
     let has_s2 = s2_prop_mass_kg > 10.0 && s2_eng_opt.is_some();
@@ -966,9 +975,9 @@ pub fn predict_heritage_vehicle_structure(
             mass_margin_frac: 0.0,
         };
         let (_, s2_bd_base) = estimate_stage_structural_breakdown(&s2_inputs_base, &adv);
-        let mut s2_bd = if veh.id.value.starts_with("starship") {
+        let mut s2_bd = if cal.s2_recovery_hw_frac > 0.0 {
             let mut s2_inputs_rec = s2_inputs_base;
-            s2_inputs_rec.recovery_hw_kg = 0.25 * s2_bd_base.predicted_dry_unmargined_kg;
+            s2_inputs_rec.recovery_hw_kg = cal.s2_recovery_hw_frac * s2_bd_base.predicted_dry_unmargined_kg;
             estimate_stage_structural_breakdown(&s2_inputs_rec, &adv).1
         } else {
             s2_bd_base
@@ -991,7 +1000,7 @@ pub fn predict_heritage_vehicle_structure(
     };
     let (s1_eng_dry_kg, s1_eng_thrust_n, s1_eng_mdot_kg_s) =
         effective_heritage_engine_params(s1_eng, s1_prop, s1_prop_mass_kg, s1_burn_s, s1_cnt);
-    let s1_max_accel_g = if veh.id.value.starts_with("starship") { 3.1 } else { 4.0 };
+    let s1_max_accel_g = cal.s1_max_accel_g;
     let s1_inputs_base = StageStructuralInputs {
         stage_number: 1,
         is_top_stage: !has_s2,
@@ -1035,11 +1044,7 @@ pub fn predict_heritage_vehicle_structure(
     if is_s1_2219_alu && s1_mat == TankMaterialPreset::AlLi2195 && s1_prop != PropellantType::SolidHtpb {
         scale_structure_only_subsystems(&mut s1_bd_base, 1.12, s1_prop_mass_kg, 0.0);
     }
-    let s1_recovery_hw_kg = if matches!(veh.id.value.as_str(), "falcon_9" | "falcon_heavy") {
-        0.052 * s1_bd_base.predicted_dry_unmargined_kg
-    } else {
-        0.0
-    };
+    let s1_recovery_hw_kg = cal.s1_recovery_hw_frac * s1_bd_base.predicted_dry_unmargined_kg;
     let mut s1_bd = if s1_recovery_hw_kg > 0.0 {
         let mut s1_inputs_rec = s1_inputs_base;
         s1_inputs_rec.recovery_hw_kg = s1_recovery_hw_kg;
@@ -1115,7 +1120,7 @@ pub fn predict_heritage_vehicle_structure(
                     if is_s1_2219_alu && b_prop_type != PropellantType::SolidHtpb {
                         scale_structure_only_subsystems(&mut b_bd, 1.12, b_prop_kg, 0.0);
                     }
-                    let b_rec_mult = if veh.id.value == "falcon_heavy" { 1.052 } else { 1.0 };
+                    let b_rec_mult = cal.booster_recovery_mult;
                     b_bd.predicted_dry_unmargined_kg * b_rec_mult * n_boosters_f
                 } else {
                     veh.booster_dry_mass_kg.value * n_boosters_f

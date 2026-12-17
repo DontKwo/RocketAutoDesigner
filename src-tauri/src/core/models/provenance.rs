@@ -22,6 +22,8 @@ pub struct Citation {
     pub direct_url: Option<String>,
     pub document_id: Option<String>,
     pub excerpt: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub as_of: Option<String>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

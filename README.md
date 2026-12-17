@@ -52,7 +52,7 @@ Browse release notes on [All Releases](https://github.com/DontKwo/RocketSizer/re
 - Estimates structural mass from tank pressure and buckling checks, with a 19-subsystem breakdown per stage.
 - Lays out the engines on the stage base and checks nozzle and gimbal clearance. Drag an engine to move it.
 - Estimates development and per-flight cost, and shows the model's error for every vehicle in the catalog.
-- Includes a catalog of 105 launch vehicles and 139 engines. Each value links to its reference and says whether the page was verified.
+- Includes a catalog of 105 launch vehicles and 140 engines. Each value links to its reference and says whether the page was verified.
 
 ---
 

@@ -1,0 +1,159 @@
+{
+  "calibration_vehicle_ids": [
+    "saturn_v",
+    "falcon_9",
+    "sls_block_1",
+    "electron",
+    "atlas_v_401"
+  ],
+  "default_org_factor": {
+    "f8_flight": 1.65,
+    "f8_ddte": 1.15
+  },
+  "org_factor_rules": [
+    {
+      "label": "US government heavy programs",
+      "id_exact": ["sls_block_1", "sls_block_1b", "sls_block_2", "ares_i", "space_shuttle"],
+      "f8_flight": 5.30,
+      "f8_ddte": 8.10
+    },
+    {
+      "label": "Legacy super-heavy programs",
+      "id_exact": ["saturn_v", "saturn_ib", "saturn_i", "energia", "n1"],
+      "f8_flight": 3.45,
+      "f8_ddte": 2.15
+    },
+    {
+      "label": "Falcon 9 / Heavy market pricing",
+      "id_exact": ["falcon_9", "falcon_heavy"],
+      "f8_flight": 4.35,
+      "f8_ddte": 0.46
+    },
+    {
+      "label": "Falcon 1 development",
+      "id_exact": ["falcon_1"],
+      "f8_flight": 1.62,
+      "f8_ddte": 0.32
+    },
+    {
+      "label": "Starship architecture",
+      "id_prefixes": ["starship"],
+      "f8_flight": 1.35,
+      "f8_ddte": 1.25
+    },
+    {
+      "label": "Rocket Lab",
+      "mfr_contains_any": ["rocket lab"],
+      "f8_flight": 1.65,
+      "f8_ddte": 0.85
+    },
+    {
+      "label": "NewSpace vertical integrators",
+      "mfr_contains_any": ["spacex", "firefly", "relativity"],
+      "f8_flight": 1.62,
+      "f8_ddte": 0.50
+    },
+    {
+      "label": "European Vega line",
+      "mfr_contains_any": ["avio", "ariane", "esa"],
+      "id_prefixes": ["vega"],
+      "f8_flight": 2.85,
+      "f8_ddte": 2.38
+    },
+    {
+      "label": "European institutional prime",
+      "mfr_contains_any": ["avio", "ariane", "esa"],
+      "f8_flight": 4.15,
+      "f8_ddte": 5.75
+    },
+    {
+      "label": "Delta IV Heavy",
+      "id_exact": ["delta_iv_heavy"],
+      "f8_flight": 5.20,
+      "f8_ddte": 2.45
+    },
+    {
+      "label": "Boeing Delta heritage",
+      "mfr_contains_any": ["boeing"],
+      "id_prefixes": ["delta"],
+      "f8_flight": 5.20,
+      "f8_ddte": 2.45
+    },
+    {
+      "label": "Atlas family",
+      "id_prefixes": ["atlas"],
+      "f8_flight": 4.85,
+      "f8_ddte": 1.18
+    },
+    {
+      "label": "Vulcan family",
+      "id_prefixes": ["vulcan"],
+      "f8_flight": 2.05,
+      "f8_ddte": 1.42
+    },
+    {
+      "label": "Blue Origin",
+      "mfr_contains_any": ["blue origin"],
+      "f8_flight": 2.05,
+      "f8_ddte": 1.42
+    },
+    {
+      "label": "KARI",
+      "mfr_contains_any": ["kari"],
+      "f8_flight": 2.30,
+      "f8_ddte": 2.55
+    },
+    {
+      "label": "KSLV family",
+      "id_prefixes": ["kslv"],
+      "f8_flight": 2.30,
+      "f8_ddte": 2.55
+    },
+    {
+      "label": "Japanese institutional prime",
+      "mfr_contains_any": ["mhi", "mitsubishi", "jaxa"],
+      "f8_flight": 2.58,
+      "f8_ddte": 1.02
+    },
+    {
+      "label": "Long March 5",
+      "id_exact": ["lm_5"],
+      "f8_flight": 1.50,
+      "f8_ddte": 2.40
+    },
+    {
+      "label": "CASC / ISRO",
+      "mfr_contains_any": ["casc", "calt", "sast", "isro"],
+      "f8_flight": 1.28,
+      "f8_ddte": 1.15
+    },
+    {
+      "label": "Russian space primes",
+      "mfr_contains_any": ["khrunichev", "progress", "roscosmos"],
+      "f8_flight": 1.15,
+      "f8_ddte": 0.95
+    }
+  ],
+  "al2219_override_vehicle_ids": ["sls_block_1", "lm_5", "vulcan_vc6l"],
+  "s1_recovery_hw_overrides": [
+    { "vehicle_id": "falcon_9", "frac": 0.052 },
+    { "vehicle_id": "falcon_heavy", "frac": 0.052 }
+  ],
+  "s2_recovery_hw_prefix_overrides": [
+    { "id_prefix": "starship", "frac": 0.25, "s1_max_accel_g": 3.1 }
+  ],
+  "booster_recovery_mult_overrides": [
+    { "vehicle_id": "falcon_heavy", "mult": 1.052 }
+  ],
+  "gov_heavy_program_ids": [
+    "sls_block_1",
+    "sls_block_1b",
+    "sls_block_2",
+    "space_shuttle",
+    "ares_i",
+    "saturn_v",
+    "saturn_ib",
+    "energia",
+    "n1"
+  ]
+}
