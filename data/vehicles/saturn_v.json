@@ -2,17 +2,17 @@
   "id": {
     "value": "saturn_v",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "SATURN V LAUNCH VEHICLE stage specifications (S-IC, S-II, S-IVB)."
     },
     "derivation": null,
     "notes": null
@@ -20,17 +20,17 @@
   "name": {
     "value": "Saturn V",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "SATURN V LAUNCH VEHICLE stage specifications."
     },
     "derivation": null,
     "notes": null
@@ -56,17 +56,17 @@
   "manufacturer": {
     "value": "Boeing / North American / Douglas",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 222,
+      "table_or_figure": "Major Apollo/Saturn V Contractors",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "The Boeing Co. (First Stage S-IC); North American Rockwell Corp. (Second Stage S-II); McDonnell Douglas Astronautics (Third Stage S-IVB)."
     },
     "derivation": null,
     "notes": null
@@ -74,17 +74,17 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 222,
+      "table_or_figure": "Major Apollo/Saturn V Contractors",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "United States Apollo/Saturn V contractors (Boeing New Orleans, North American Seal Beach CA, McDonnell Douglas Huntington Beach CA)."
     },
     "derivation": null,
     "notes": null
@@ -254,17 +254,17 @@
   "total_height_m": {
     "value": 110.6,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 164,
+      "table_or_figure": "Launch Complex 39A Checkout",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "Because of the complexity involved in the checkout of the 363-foot-tall (110.6 meters) Apollo/Saturn V configuration, the launch teams make use of extensive automation."
     },
     "derivation": null,
     "notes": null
@@ -272,17 +272,17 @@
   "core_diameter_m": {
     "value": 10.1,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: First Stage (S-IC)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "FIRST STAGE (S-IC): DIAMETER - 33 FEET (10.1 m); HEIGHT - 138 FEET."
     },
     "derivation": null,
     "notes": null
@@ -290,17 +290,17 @@
   "max_width_m": {
     "value": 10.1,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: First Stage (S-IC)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "FIRST STAGE (S-IC): DIAMETER - 33 FEET (10.1 m)."
     },
     "derivation": null,
     "notes": null
@@ -308,17 +308,17 @@
   "fairing_diameter_m": {
     "value": 6.6,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: Third Stage (S-IVB)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "THIRD STAGE (S-IVB): DIAMETER - 21.7 FEET (6.6 m)."
     },
     "derivation": null,
     "notes": null
@@ -454,17 +454,17 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "FIRST STAGE (S-IC), SECOND STAGE (S-II), THIRD STAGE (S-IVB)."
     },
     "derivation": null,
     "notes": null
@@ -472,17 +472,17 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "Three-stage inline architecture (S-IC, S-II, S-IVB) with zero strap-on boosters."
     },
     "derivation": null,
     "notes": null
@@ -490,17 +490,17 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "Three-stage inline architecture with no strap-on boosters."
     },
     "derivation": null,
     "notes": null
@@ -508,17 +508,17 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: First Stage (S-IC)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "PROPELLANTS - LIQUID OXYGEN (3,307,855 LBS.), RP-1 (KEROSENE) (1,426,069 LBS.)."
     },
     "derivation": null,
     "notes": null
@@ -526,17 +526,17 @@
   "s1_engine_id": {
     "value": "f_1",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: First Stage (S-IC)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "ENGINES: FIVE F-1"
     },
     "derivation": null,
     "notes": null
@@ -544,17 +544,17 @@
   "s1_engine_count": {
     "value": 5,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: First Stage (S-IC)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "ENGINES: FIVE F-1"
     },
     "derivation": null,
     "notes": null
@@ -616,17 +616,17 @@
   "s2_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: Second Stage (S-II)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "PROPELLANTS - LIQUID OXYGEN (821,022 LBS.), LIQUID HYDROGEN (158,221 LBS.)."
     },
     "derivation": null,
     "notes": null
@@ -634,17 +634,17 @@
   "s2_engine_id": {
     "value": "j_2",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: Second Stage (S-II)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "ENGINES: FIVE J-2"
     },
     "derivation": null,
     "notes": null
@@ -652,17 +652,17 @@
   "s2_engine_count": {
     "value": 5,
     "canonical_unit": "integer",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Saturn V Flight Manual SA-507",
-      "author": "NASA Marshall Space Flight Center",
-      "publisher": "NASA MSFC",
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
       "publication_year": 1969,
-      "page_number": 18,
-      "table_or_figure": "Section III Propulsion",
-      "direct_url": "https://ntrs.nasa.gov/citations/19700018099",
-      "document_id": "saturn_v_sa507",
-      "excerpt": "S-IC uses 5 F-1 engines; S-II uses 5 J-2; S-IVB uses 1 J-2."
+      "page_number": 113,
+      "table_or_figure": "Saturn V Launch Vehicle Diagram: Second Stage (S-II)",
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit",
+      "excerpt": "ENGINES: FIVE J-2"
     },
     "derivation": null,
     "notes": null

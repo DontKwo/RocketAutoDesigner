@@ -30,7 +30,7 @@
       "author": "Rocket Lab USA",
       "publisher": "Rocket Lab",
       "publication_year": 2022,
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf"
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf"
     },
     {
       "document_id": "atlas_v_lug",
@@ -54,7 +54,7 @@
       "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf"
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf"
     },
     {
       "document_id": "sutton_rpe_9",
@@ -318,7 +318,7 @@
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf"
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf"
     },
     {
       "document_id": "arianespace_vegac_um",
@@ -439,6 +439,30 @@
       "publisher": "Encyclopedia Astronautica",
       "publication_year": 2019,
       "direct_url": "http://www.astronautix.com/"
+    },
+    {
+      "document_title": "Apollo 11 Lunar Landing Mission Press Kit (Release No. 69-83K)",
+      "author": "NASA",
+      "publisher": "NASA",
+      "publication_year": 1969,
+      "direct_url": "https://ntrs.nasa.gov/citations/19690022248",
+      "document_id": "apollo11_press_kit"
+    },
+    {
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet"
+    },
+    {
+      "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+      "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+      "publisher": "FAA",
+      "publication_year": 2022,
+      "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+      "document_id": "faa_starship_pea_2022"
     }
   ]
 }

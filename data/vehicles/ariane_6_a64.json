@@ -2,17 +2,17 @@
   "id": {
     "value": "ariane_6_a64",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Figure 1.4.1.b - Ariane 64 launch vehicle configuration overview."
     },
     "derivation": null,
     "notes": null
@@ -20,17 +20,17 @@
   "name": {
     "value": "Ariane 6",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4.1 Launch vehicle general data",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Depending on the configuration of the Launch Vehicle: Ariane 62 or Ariane 64."
     },
     "derivation": null,
     "notes": null
@@ -38,17 +38,17 @@
   "variant": {
     "value": "A64",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Figure 1.4.1.b - Ariane 64"
     },
     "derivation": null,
     "notes": null
@@ -56,17 +56,17 @@
   "manufacturer": {
     "value": "Arianespace",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4 Launch System Description",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Arianespace offers a complete launch system including the vehicle, the launch facilities and the associated services."
     },
     "derivation": null,
     "notes": null
@@ -82,7 +82,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -100,7 +100,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -118,7 +118,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -136,7 +136,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -154,7 +154,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -164,17 +164,17 @@
   "payload_sso_kg": {
     "value": 15500,
     "canonical_unit": "kg",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 35,
+      "table_or_figure": "Section 2.4.2 SSO and polar circular orbits",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "A64 performance is 15,500 kg @500 km (i = 97.4 deg)."
     },
     "derivation": null,
     "notes": null
@@ -182,17 +182,17 @@
   "payload_gto_kg": {
     "value": 11500,
     "canonical_unit": "kg",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 33,
+      "table_or_figure": "Section 2.4.1.1 Standard Geostationary Transfer Orbit (GTO)",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "The Ariane 64 performance for this orbit is up to 11,500 kg."
     },
     "derivation": null,
     "notes": null
@@ -200,17 +200,17 @@
   "payload_geo_kg": {
     "value": 5000,
     "canonical_unit": "kg",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 34,
+      "table_or_figure": "Section 2.4.1.5 Direct Geosynchronous Equatorial Orbit",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "The Launch Vehicle performance in GEO is 5,000 kg with Ariane 64."
     },
     "derivation": null,
     "notes": null
@@ -226,7 +226,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -244,7 +244,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -262,7 +262,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -272,17 +272,17 @@
   "core_diameter_m": {
     "value": 5.4,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Payload Fairing 20m height, diameter 5.4 m (matching core stage diameter)."
     },
     "derivation": null,
     "notes": null
@@ -298,7 +298,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -308,17 +308,17 @@
   "fairing_diameter_m": {
     "value": 5.4,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Payload Fairing 20m height, diameter 5.4 m."
     },
     "derivation": null,
     "notes": null
@@ -326,17 +326,17 @@
   "fairing_length_m": {
     "value": 20,
     "canonical_unit": "m",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Payload Fairing 20m height, diameter 5.4 m."
     },
     "derivation": null,
     "notes": null
@@ -371,7 +371,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -389,7 +389,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -426,7 +426,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -455,17 +455,17 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4.1 Launch vehicle general data",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Lower Liquid Propulsion Module (LLPM) equipped with Vulcain 2.1 engine and Upper Liquid Propulsion Module (ULPM) equipped with Vinci engine."
     },
     "derivation": null,
     "notes": null
@@ -473,17 +473,17 @@
   "booster_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4.1 Launch vehicle general data",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Two or four Equipped Solid Rocket (ESR) depending on the configuration of the Launch Vehicle: Ariane 62 or Ariane 64."
     },
     "derivation": null,
     "notes": null
@@ -491,17 +491,17 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "P120C Solid Rocket Motor strap-on boosters."
     },
     "derivation": null,
     "notes": null
@@ -509,17 +509,17 @@
   "s1_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 11,
+      "table_or_figure": "Acronyms and Abbreviations",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "LH2 Liquid Hydrogen; LOX Liquid oxygen for cryogenic LLPM stage."
     },
     "derivation": null,
     "notes": null
@@ -527,17 +527,17 @@
   "s1_engine_id": {
     "value": "vulcain_2_1",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4.1 Launch vehicle general data",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "A Lower Liquid Propulsion Module (LLPM) equipped with the Vulcain 2.1 engine."
     },
     "derivation": null,
     "notes": null
@@ -545,17 +545,17 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 29,
+      "table_or_figure": "Section 2.3.1 Ascent profile",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Once the engine of the cryogenic main core stage (LLPM), Vulcain 2.1, is ignited, the on-board computer checks the good behavior of the engine."
     },
     "derivation": null,
     "notes": null
@@ -571,7 +571,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -589,7 +589,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -607,7 +607,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -617,17 +617,17 @@
   "s2_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 11,
+      "table_or_figure": "Acronyms and Abbreviations",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "LH2 Liquid Hydrogen; LOX Liquid oxygen for cryogenic ULPM stage."
     },
     "derivation": null,
     "notes": null
@@ -635,17 +635,17 @@
   "s2_engine_id": {
     "value": "vinci",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4.1 Launch vehicle general data",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "An Upper Liquid Propulsion Module (ULPM) equipped with the Vinci engine."
     },
     "derivation": null,
     "notes": null
@@ -653,17 +653,17 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Upper Liquid Propulsion Module (ULPM) powered by one in-orbit re-ignitable Vinci engine."
     },
     "derivation": null,
     "notes": null
@@ -679,7 +679,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -697,7 +697,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -715,7 +715,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -733,7 +733,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -743,17 +743,17 @@
   "booster_engine_id": {
     "value": "p120c",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 22,
+      "table_or_figure": "Figure 1.4.1.b - Ariane 64",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "P120C Solid Rocket Motor."
     },
     "derivation": null,
     "notes": null
@@ -761,17 +761,17 @@
   "booster_engine_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
       "publisher": "Arianespace",
       "publication_year": 2021,
-      "page_number": 1,
-      "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "page_number": 20,
+      "table_or_figure": "Section 1.4.1 Launch vehicle general data",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
-      "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
+      "excerpt": "Two or four Equipped Solid Rocket (ESR) depending on the configuration of the Launch Vehicle: Ariane 62 or Ariane 64."
     },
     "derivation": null,
     "notes": null
@@ -787,7 +787,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -805,7 +805,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -823,7 +823,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -841,7 +841,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -859,7 +859,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -915,7 +915,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches."
     },
@@ -933,7 +933,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches.",
       "as_of": "2026-12-01"
@@ -952,7 +952,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Ariane 6 heavy 4-P120C solid booster variant for dual-GTO & Kuiper launches.",
       "as_of": "2026-12-01"
@@ -971,7 +971,7 @@
       "publication_year": 2021,
       "page_number": 1,
       "table_or_figure": "Ariane 6 A64 Vehicle Data",
-      "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+      "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
       "document_id": "arianespace_a6_um",
       "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
       "as_of": "2026-12-01"

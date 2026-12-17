@@ -24539,17 +24539,17 @@
     "id": {
       "value": "merlin_1d",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 5,
+        "table_or_figure": "Acronyms and Abbreviations",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "M1D: Merlin 1D engine."
       },
       "derivation": null,
       "notes": null
@@ -24557,17 +24557,17 @@
     "name": {
       "value": "Merlin 1D",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 5,
+        "table_or_figure": "Acronyms and Abbreviations",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "M1D: Merlin 1D engine."
       },
       "derivation": null,
       "notes": null
@@ -24575,17 +24575,17 @@
     "manufacturer": {
       "value": "SpaceX",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 20,
+        "table_or_figure": "Stage 1 Propulsion Summary Table",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "Engine designation: M1D; Engine designer: SpaceX; Engine manufacturer: SpaceX."
       },
       "derivation": null,
       "notes": null
@@ -24593,17 +24593,17 @@
     "country": {
       "value": "USA",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 79,
+        "table_or_figure": "Section 8 Manufacturing Facilities",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "SpaceX Dragon, Falcon 9, Falcon Heavy, and Merlin engine production facilities in Hawthorne, CA (United States)."
       },
       "derivation": null,
       "notes": null
@@ -24611,17 +24611,17 @@
     "status": {
       "value": "active",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 19,
+        "table_or_figure": "Section 2.2 Propulsion",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "Nine SpaceX M1D engines power the Falcon 9 first stage with up to 845 kN (190,000 lbf) thrust per engine at sea level."
       },
       "derivation": null,
       "notes": null
@@ -24629,17 +24629,17 @@
     "propulsion_type": {
       "value": "liquid",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 20,
+        "table_or_figure": "Stage 1 Propulsion Summary Table",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "Engine type: Liquid, gas generator."
       },
       "derivation": null,
       "notes": null
@@ -24647,17 +24647,17 @@
     "propellant": {
       "value": "lox_rp1",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 20,
+        "table_or_figure": "Stage 1 Propulsion Summary Table",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "Propellant: Liquid oxygen/kerosene (RP-1)."
       },
       "derivation": null,
       "notes": null
@@ -24665,17 +24665,17 @@
     "cycle": {
       "value": "gas_generator",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 19,
+        "table_or_figure": "Section 2.2 Propulsion",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "The engine uses a gas generator cycle instead of the more complex staged combustion cycle."
       },
       "derivation": null,
       "notes": null
@@ -24701,17 +24701,17 @@
     "thrust_sl_n": {
       "value": 845000,
       "canonical_unit": "N",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 19,
+        "table_or_figure": "Section 2.2 Propulsion",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "Nine SpaceX M1D engines power the Falcon 9 first stage with up to 845 kN (190,000 lbf) thrust per engine at sea level."
       },
       "derivation": null,
       "notes": null
@@ -24865,17 +24865,17 @@
     "max_throttle_pct": {
       "value": 100,
       "canonical_unit": "percent",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Falcon User's Guide",
-        "author": "SpaceX",
+        "author": "Space Exploration Technologies Corp.",
         "publisher": "SpaceX",
-        "publication_year": 2021,
-        "page_number": 12,
-        "table_or_figure": "Section 2 Vehicle Overview",
-        "direct_url": "https://www.spacex.com/media/falcon-users-guide-2021-09.pdf",
-        "document_id": "falcon_users_guide_2021",
-        "excerpt": "Falcon 9 and Falcon Heavy performance and propulsion specifications."
+        "publication_year": 2025,
+        "page_number": 20,
+        "table_or_figure": "Stage 1 Propulsion Summary Table",
+        "direct_url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+        "document_id": "falcon_users_guide_2025",
+        "excerpt": "Throttle capability: Yes (190,000 lbf to 108,300 lbf sea level); 100% rated sea-level thrust = 190,000 lbf."
       },
       "derivation": null,
       "notes": null
@@ -32640,17 +32640,17 @@
     "manufacturer": {
       "value": "SpaceX",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Starship Users Guide Rev 1.0",
-        "author": "SpaceX",
-        "publisher": "SpaceX",
-        "publication_year": 2020,
-        "page_number": 3,
-        "table_or_figure": "Starship Architecture",
-        "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-        "document_id": "starship_users_guide",
-        "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+        "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+        "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+        "publisher": "FAA",
+        "publication_year": 2022,
+        "page_number": 24,
+        "table_or_figure": "Section 2.1.2 Launch Vehicle",
+        "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+        "document_id": "faa_starship_pea_2022",
+        "excerpt": "SpaceX production and manufacturing locations in Boca Chica Village, Hawthorne, CA, or McGregor, TX."
       },
       "derivation": null,
       "notes": null
@@ -32658,17 +32658,17 @@
     "country": {
       "value": "USA",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Starship Users Guide Rev 1.0",
-        "author": "SpaceX",
-        "publisher": "SpaceX",
-        "publication_year": 2020,
-        "page_number": 3,
-        "table_or_figure": "Starship Architecture",
-        "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-        "document_id": "starship_users_guide",
-        "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+        "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+        "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+        "publisher": "FAA",
+        "publication_year": 2022,
+        "page_number": 24,
+        "table_or_figure": "Section 2.1.2 Launch Vehicle",
+        "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+        "document_id": "faa_starship_pea_2022",
+        "excerpt": "SpaceX facilities in Boca Chica Village, Hawthorne, CA, or McGregor, TX (United States)."
       },
       "derivation": null,
       "notes": null
@@ -32694,17 +32694,17 @@
     "propulsion_type": {
       "value": "liquid",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Starship Users Guide Rev 1.0",
-        "author": "SpaceX",
-        "publisher": "SpaceX",
-        "publication_year": 2020,
-        "page_number": 3,
-        "table_or_figure": "Starship Architecture",
-        "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-        "document_id": "starship_users_guide",
-        "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+        "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+        "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+        "publisher": "FAA",
+        "publication_year": 2022,
+        "page_number": 24,
+        "table_or_figure": "Section 2.1.2 Launch Vehicle",
+        "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+        "document_id": "faa_starship_pea_2022",
+        "excerpt": "The Raptor engine is powered by liquid oxygen (LOX) and liquid methane (LCH4) in a 3.6:1 mass ratio, respectively."
       },
       "derivation": null,
       "notes": null
@@ -32712,17 +32712,17 @@
     "propellant": {
       "value": "lox_ch4",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Starship Users Guide Rev 1.0",
-        "author": "SpaceX",
-        "publisher": "SpaceX",
-        "publication_year": 2020,
-        "page_number": 3,
-        "table_or_figure": "Starship Architecture",
-        "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-        "document_id": "starship_users_guide",
-        "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+        "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+        "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+        "publisher": "FAA",
+        "publication_year": 2022,
+        "page_number": 24,
+        "table_or_figure": "Section 2.1.2 Launch Vehicle",
+        "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+        "document_id": "faa_starship_pea_2022",
+        "excerpt": "The Raptor engine is powered by liquid oxygen (LOX) and liquid methane (LCH4) in a 3.6:1 mass ratio, respectively."
       },
       "derivation": null,
       "notes": null
@@ -32748,17 +32748,17 @@
     "oxidizer_fuel_ratio": {
       "value": 3.6,
       "canonical_unit": "ratio",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Starship Users Guide Rev 1.0",
-        "author": "SpaceX",
-        "publisher": "SpaceX",
-        "publication_year": 2020,
-        "page_number": 3,
-        "table_or_figure": "Starship Architecture",
-        "direct_url": "https://www.spacex.com/media/starship_users_guide_v1.pdf",
-        "document_id": "starship_users_guide",
-        "excerpt": "9 m diameter stainless steel reusable super heavy launch vehicle."
+        "document_title": "Final Programmatic Environmental Assessment for the SpaceX Starship/Super Heavy Launch Vehicle Program at the SpaceX Boca Chica Launch Site",
+        "author": "Federal Aviation Administration (Office of Commercial Space Transportation)",
+        "publisher": "FAA",
+        "publication_year": 2022,
+        "page_number": 24,
+        "table_or_figure": "Section 2.1.2 Launch Vehicle",
+        "direct_url": "https://www.faa.gov/sites/faa.gov/files/2022-06/PEA_for_SpaceX_Starship_Super_Heavy_at_Boca_Chica_FINAL.pdf",
+        "document_id": "faa_starship_pea_2022",
+        "excerpt": "The Raptor engine is powered by liquid oxygen (LOX) and liquid methane (LCH4) in a 3.6:1 mass ratio, respectively."
       },
       "derivation": null,
       "notes": null
@@ -46978,17 +46978,17 @@
     "id": {
       "value": "rs_25",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 43,
+        "table_or_figure": "RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "RS-25 ENGINES core stage propulsion section."
       },
       "derivation": null,
       "notes": null
@@ -46996,17 +46996,17 @@
     "name": {
       "value": "RS-25 (SSME)",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 43,
+        "table_or_figure": "RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "RS-25 core stage engines evolved from Space Shuttle Main Engine (SSME) program."
       },
       "derivation": null,
       "notes": null
@@ -47014,17 +47014,17 @@
     "manufacturer": {
       "value": "Aerojet Rocketdyne",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 8,
+        "table_or_figure": "SLS Quick Facts: RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "Contractor: Aerojet Rocketdyne."
       },
       "derivation": null,
       "notes": null
@@ -47032,17 +47032,17 @@
     "country": {
       "value": "USA",
       "canonical_unit": "text",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
-        "publisher": "NASA",
-        "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-        "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+        "author": "L3Harris Technologies, Inc.",
+        "publisher": "L3Harris Technologies",
+        "publication_year": 2024,
+        "page_number": 2,
+        "table_or_figure": "RS-25 Propulsion System Back Page",
+        "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+        "document_id": "l3harris_rs25_spec_sheet",
+        "excerpt": "L3Harris Technologies, Inc., 1025 W. NASA Boulevard, Melbourne, FL 32919 (United States)."
       },
       "derivation": null,
       "notes": null
@@ -47050,17 +47050,17 @@
     "status": {
       "value": "active",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 43,
+        "table_or_figure": "RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "The Artemis I RS-25 liquid fuel engines operated successfully; new RS-25 engines in manufacturing for subsequent SLS missions."
       },
       "derivation": null,
       "notes": null
@@ -47068,17 +47068,17 @@
     "propulsion_type": {
       "value": "liquid",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 8,
+        "table_or_figure": "SLS Quick Facts: SLS Vehicle",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "Main propulsion: Four RS-25 liquid propellant engines and two five-segment solid rocket boosters."
       },
       "derivation": null,
       "notes": null
@@ -47086,17 +47086,17 @@
     "propellant": {
       "value": "lox_lh2",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 8,
+        "table_or_figure": "SLS Quick Facts: RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "Propellants: Liquid hydrogen, liquid oxygen."
       },
       "derivation": null,
       "notes": null
@@ -47104,17 +47104,17 @@
     "cycle": {
       "value": "staged_combustion",
       "canonical_unit": "enum",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 43,
+        "table_or_figure": "RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "The RS-25 uses a staged-combustion engine cycle that burns liquid hydrogen and liquid oxygen propellants at very high pressure."
       },
       "derivation": null,
       "notes": null
@@ -47130,7 +47130,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47148,7 +47148,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47158,17 +47158,17 @@
     "thrust_vac_n": {
       "value": 2279000,
       "canonical_unit": "N",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
         "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
+        "author": "NASA Marshall Space Flight Center",
         "publisher": "NASA",
         "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "page_number": 8,
+        "table_or_figure": "SLS Quick Facts: RS-25 Engines",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "excerpt": "Thrust: 418,000 lbs. (1,852 kN) at launch; 512,300 lbs. (2,279 kN), maximum at 109 percent power level."
       },
       "derivation": null,
       "notes": null
@@ -47184,7 +47184,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47194,17 +47194,17 @@
     "isp_vac_s": {
       "value": 452.3,
       "canonical_unit": "s",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
-        "publisher": "NASA",
-        "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-        "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+        "author": "L3Harris Technologies, Inc.",
+        "publisher": "L3Harris Technologies",
+        "publication_year": 2024,
+        "page_number": 1,
+        "table_or_figure": "RS-25 Specifications",
+        "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+        "document_id": "l3harris_rs25_spec_sheet",
+        "excerpt": "Specific Impulse In Vacuum: 452.3 sec."
       },
       "derivation": null,
       "notes": null
@@ -47250,17 +47250,17 @@
     "chamber_pressure_bar": {
       "value": 206.4,
       "canonical_unit": "bar",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
-        "publisher": "NASA",
-        "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-        "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+        "author": "L3Harris Technologies, Inc.",
+        "publisher": "L3Harris Technologies",
+        "publication_year": 2024,
+        "page_number": 1,
+        "table_or_figure": "RS-25 Specifications",
+        "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+        "document_id": "l3harris_rs25_spec_sheet",
+        "excerpt": "Chamber Pressure: 2,994 psia (206.4 bar)."
       },
       "derivation": null,
       "notes": null
@@ -47268,17 +47268,17 @@
     "expansion_ratio": {
       "value": 69,
       "canonical_unit": "ratio",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
-        "publisher": "NASA",
-        "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-        "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+        "author": "L3Harris Technologies, Inc.",
+        "publisher": "L3Harris Technologies",
+        "publication_year": 2024,
+        "page_number": 1,
+        "table_or_figure": "RS-25 Specifications",
+        "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+        "document_id": "l3harris_rs25_spec_sheet",
+        "excerpt": "Area Ratio Exit/Throat: 69:1."
       },
       "derivation": null,
       "notes": null
@@ -47286,17 +47286,17 @@
     "min_throttle_pct": {
       "value": 67,
       "canonical_unit": "percent",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
-        "publisher": "NASA",
-        "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-        "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+        "author": "L3Harris Technologies, Inc.",
+        "publisher": "L3Harris Technologies",
+        "publication_year": 2024,
+        "page_number": 1,
+        "table_or_figure": "RS-25 Specifications",
+        "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+        "document_id": "l3harris_rs25_spec_sheet",
+        "excerpt": "Throttle Range: 67% - 109%."
       },
       "derivation": null,
       "notes": null
@@ -47304,17 +47304,17 @@
     "max_throttle_pct": {
       "value": 109,
       "canonical_unit": "percent",
-      "status": "record_reference",
+      "status": "primary_source",
       "citation": {
-        "document_title": "Space Launch System Reference Guide",
-        "author": "NASA MSFC",
-        "publisher": "NASA",
-        "publication_year": 2022,
-        "page_number": 10,
-        "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-        "document_id": "sls_ref_guide_2022",
-        "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+        "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+        "author": "L3Harris Technologies, Inc.",
+        "publisher": "L3Harris Technologies",
+        "publication_year": 2024,
+        "page_number": 1,
+        "table_or_figure": "RS-25 Specifications",
+        "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+        "document_id": "l3harris_rs25_spec_sheet",
+        "excerpt": "Throttle Range: 67% - 109% (Maximum Thrust nominal rating at 109% Power Level)."
       },
       "derivation": null,
       "notes": null
@@ -47330,7 +47330,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47348,7 +47348,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47366,7 +47366,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47384,7 +47384,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47421,7 +47421,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -47501,7 +47501,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47519,7 +47519,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47537,7 +47537,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47555,7 +47555,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47573,7 +47573,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47591,7 +47591,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47609,7 +47609,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47627,7 +47627,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47645,7 +47645,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47663,7 +47663,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47681,7 +47681,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47699,7 +47699,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47717,7 +47717,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47773,7 +47773,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47791,7 +47791,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47809,7 +47809,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47827,7 +47827,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47845,7 +47845,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47863,7 +47863,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47881,7 +47881,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47899,7 +47899,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47936,7 +47936,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47973,7 +47973,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -47991,7 +47991,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "RS-25E (Expendable) Propulsion Data",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1B/2 simplified expendable SSME derivative at 111-113% RPL."
       },
@@ -49555,7 +49555,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49573,7 +49573,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49591,7 +49591,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49609,7 +49609,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49627,7 +49627,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49645,7 +49645,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49663,7 +49663,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49681,7 +49681,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49699,7 +49699,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49717,7 +49717,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49735,7 +49735,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49753,7 +49753,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49771,7 +49771,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49827,7 +49827,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49845,7 +49845,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49863,7 +49863,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49881,7 +49881,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49899,7 +49899,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49917,7 +49917,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49935,7 +49935,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49953,7 +49953,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -49990,7 +49990,7 @@
         "publication_year": 2022,
         "page_number": 7,
         "table_or_figure": "Table 1 Vehicle Summary",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron 13,000 kg GLOW, 300 kg LEO, Rutherford electric pump engines."
       },
@@ -50070,7 +50070,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50088,7 +50088,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50106,7 +50106,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50124,7 +50124,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50142,7 +50142,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50160,7 +50160,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50178,7 +50178,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50196,7 +50196,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50214,7 +50214,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50232,7 +50232,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50250,7 +50250,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50268,7 +50268,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50286,7 +50286,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50342,7 +50342,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50360,7 +50360,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50378,7 +50378,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50396,7 +50396,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50414,7 +50414,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50432,7 +50432,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50450,7 +50450,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50468,7 +50468,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50505,7 +50505,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50542,7 +50542,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -50560,7 +50560,7 @@
         "publication_year": 2022,
         "page_number": 1,
         "table_or_figure": "Rutherford Vacuum Propulsion Data",
-        "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+        "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
         "document_id": "electron_pug_7",
         "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
       },
@@ -52226,7 +52226,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52244,7 +52244,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52262,7 +52262,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52280,7 +52280,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52298,7 +52298,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52316,7 +52316,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52334,7 +52334,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52352,7 +52352,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52370,7 +52370,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52388,7 +52388,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52406,7 +52406,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52424,7 +52424,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52442,7 +52442,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52498,7 +52498,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52516,7 +52516,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52534,7 +52534,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52552,7 +52552,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52570,7 +52570,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52588,7 +52588,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52606,7 +52606,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52624,7 +52624,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52661,7 +52661,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52736,7 +52736,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52754,7 +52754,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -52772,7 +52772,7 @@
         "publication_year": 2022,
         "page_number": 10,
         "table_or_figure": "SLS Block 1 Architecture",
-        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+        "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
         "document_id": "sls_ref_guide_2022",
         "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
       },
@@ -61370,7 +61370,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61388,7 +61388,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61406,7 +61406,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61424,7 +61424,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61442,7 +61442,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61460,7 +61460,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61478,7 +61478,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61496,7 +61496,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61514,7 +61514,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61532,7 +61532,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61550,7 +61550,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61568,7 +61568,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61586,7 +61586,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61642,7 +61642,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61660,7 +61660,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61678,7 +61678,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61696,7 +61696,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61714,7 +61714,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61732,7 +61732,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61750,7 +61750,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61768,7 +61768,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61805,7 +61805,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61842,7 +61842,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },
@@ -61860,7 +61860,7 @@
         "publication_year": 2021,
         "page_number": 1,
         "table_or_figure": "Vulcain 2.1 Propulsion Data",
-        "direct_url": "https://www.arianespace.com/wp-content/uploads/2021/03/Mua-6_Issue-2_Revision-0_March-2021.pdf",
+        "direct_url": "https://www.arianespace.com/app/uploads/sites/4/2024/10/Mua-6_Issue-2_Revision-0_March-2021.pdf",
         "document_id": "arianespace_a6_um",
         "excerpt": "Ariane 6 modernized core hydrolox engine with laser-ignited nozzle."
       },

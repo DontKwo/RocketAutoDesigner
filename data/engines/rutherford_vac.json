@@ -10,7 +10,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -28,7 +28,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -46,7 +46,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -64,7 +64,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -82,7 +82,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -100,7 +100,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -118,7 +118,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -136,7 +136,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -154,7 +154,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -162,7 +162,7 @@
     "notes": null
   },
   "thrust_sl_n": {
-    "value": 21000.0,
+    "value": 21000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -172,7 +172,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -180,7 +180,7 @@
     "notes": null
   },
   "thrust_vac_n": {
-    "value": 25800.0,
+    "value": 25800,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -190,7 +190,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -198,7 +198,7 @@
     "notes": null
   },
   "isp_sl_s": {
-    "value": 260.0,
+    "value": 260,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -208,7 +208,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -216,7 +216,7 @@
     "notes": null
   },
   "isp_vac_s": {
-    "value": 343.0,
+    "value": 343,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -226,7 +226,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -272,7 +272,7 @@
     "notes": null
   },
   "chamber_pressure_bar": {
-    "value": 125.0,
+    "value": 125,
     "canonical_unit": "bar",
     "status": "record_reference",
     "citation": {
@@ -282,7 +282,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -290,7 +290,7 @@
     "notes": null
   },
   "expansion_ratio": {
-    "value": 77.0,
+    "value": 77,
     "canonical_unit": "ratio",
     "status": "record_reference",
     "citation": {
@@ -300,7 +300,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -308,7 +308,7 @@
     "notes": null
   },
   "min_throttle_pct": {
-    "value": 50.0,
+    "value": 50,
     "canonical_unit": "percent",
     "status": "record_reference",
     "citation": {
@@ -318,7 +318,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -326,7 +326,7 @@
     "notes": null
   },
   "max_throttle_pct": {
-    "value": 100.0,
+    "value": 100,
     "canonical_unit": "percent",
     "status": "record_reference",
     "citation": {
@@ -336,7 +336,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -354,7 +354,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -362,7 +362,7 @@
     "notes": null
   },
   "dry_mass_kg": {
-    "value": 38.0,
+    "value": 38,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -372,7 +372,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -390,7 +390,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -408,7 +408,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -435,7 +435,7 @@
     "notes": null
   },
   "tvc_gimbal_range_deg": {
-    "value": 3.0,
+    "value": 3,
     "canonical_unit": "deg",
     "status": "record_reference",
     "citation": {
@@ -445,7 +445,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -472,7 +472,7 @@
     "notes": null
   },
   "unit_cost_usd": {
-    "value": 450000.0,
+    "value": 450000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -482,7 +482,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },
@@ -490,7 +490,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 30000000.0,
+    "value": 30000000,
     "canonical_unit": "USD",
     "status": "record_reference",
     "citation": {
@@ -500,7 +500,7 @@
       "publication_year": 2022,
       "page_number": 1,
       "table_or_figure": "Rutherford Vacuum Propulsion Data",
-      "direct_url": "https://www.rocketlabusa.com/assets/Uploads/Electron-Payload-Users-Guide-7.0.pdf",
+      "direct_url": "https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf",
       "document_id": "electron_pug_7",
       "excerpt": "Electron Stage 2 high-expansion electric-pump kerolox engine."
     },

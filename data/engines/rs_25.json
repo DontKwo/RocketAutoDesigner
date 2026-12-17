@@ -2,17 +2,17 @@
   "id": {
     "value": "rs_25",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 43,
+      "table_or_figure": "RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "RS-25 ENGINES core stage propulsion section."
     },
     "derivation": null,
     "notes": null
@@ -20,17 +20,17 @@
   "name": {
     "value": "RS-25 (SSME)",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 43,
+      "table_or_figure": "RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "RS-25 core stage engines evolved from Space Shuttle Main Engine (SSME) program."
     },
     "derivation": null,
     "notes": null
@@ -38,17 +38,17 @@
   "manufacturer": {
     "value": "Aerojet Rocketdyne",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 8,
+      "table_or_figure": "SLS Quick Facts: RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "Contractor: Aerojet Rocketdyne."
     },
     "derivation": null,
     "notes": null
@@ -56,17 +56,17 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
-      "publisher": "NASA",
-      "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-      "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "page_number": 2,
+      "table_or_figure": "RS-25 Propulsion System Back Page",
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet",
+      "excerpt": "L3Harris Technologies, Inc., 1025 W. NASA Boulevard, Melbourne, FL 32919 (United States)."
     },
     "derivation": null,
     "notes": null
@@ -74,17 +74,17 @@
   "status": {
     "value": "active",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 43,
+      "table_or_figure": "RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "The Artemis I RS-25 liquid fuel engines operated successfully; new RS-25 engines in manufacturing for subsequent SLS missions."
     },
     "derivation": null,
     "notes": null
@@ -92,17 +92,17 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 8,
+      "table_or_figure": "SLS Quick Facts: SLS Vehicle",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "Main propulsion: Four RS-25 liquid propellant engines and two five-segment solid rocket boosters."
     },
     "derivation": null,
     "notes": null
@@ -110,17 +110,17 @@
   "propellant": {
     "value": "lox_lh2",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 8,
+      "table_or_figure": "SLS Quick Facts: RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "Propellants: Liquid hydrogen, liquid oxygen."
     },
     "derivation": null,
     "notes": null
@@ -128,23 +128,23 @@
   "cycle": {
     "value": "staged_combustion",
     "canonical_unit": "enum",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 43,
+      "table_or_figure": "RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "The RS-25 uses a staged-combustion engine cycle that burns liquid hydrogen and liquid oxygen propellants at very high pressure."
     },
     "derivation": null,
     "notes": null
   },
   "oxidizer_fuel_ratio": {
-    "value": 6.0,
+    "value": 6,
     "canonical_unit": "ratio",
     "status": "record_reference",
     "citation": {
@@ -154,7 +154,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -162,7 +162,7 @@
     "notes": null
   },
   "thrust_sl_n": {
-    "value": 1860000.0,
+    "value": 1860000,
     "canonical_unit": "N",
     "status": "record_reference",
     "citation": {
@@ -172,7 +172,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -180,25 +180,25 @@
     "notes": null
   },
   "thrust_vac_n": {
-    "value": 2279000.0,
+    "value": 2279000,
     "canonical_unit": "N",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
+      "author": "NASA Marshall Space Flight Center",
       "publisher": "NASA",
       "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "page_number": 8,
+      "table_or_figure": "SLS Quick Facts: RS-25 Engines",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "excerpt": "Thrust: 418,000 lbs. (1,852 kN) at launch; 512,300 lbs. (2,279 kN), maximum at 109 percent power level."
     },
     "derivation": null,
     "notes": null
   },
   "isp_sl_s": {
-    "value": 366.0,
+    "value": 366,
     "canonical_unit": "s",
     "status": "record_reference",
     "citation": {
@@ -208,7 +208,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -218,17 +218,17 @@
   "isp_vac_s": {
     "value": 452.3,
     "canonical_unit": "s",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
-      "publisher": "NASA",
-      "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-      "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "page_number": 1,
+      "table_or_figure": "RS-25 Specifications",
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet",
+      "excerpt": "Specific Impulse In Vacuum: 452.3 sec."
     },
     "derivation": null,
     "notes": null
@@ -274,71 +274,71 @@
   "chamber_pressure_bar": {
     "value": 206.4,
     "canonical_unit": "bar",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
-      "publisher": "NASA",
-      "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-      "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "page_number": 1,
+      "table_or_figure": "RS-25 Specifications",
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet",
+      "excerpt": "Chamber Pressure: 2,994 psia (206.4 bar)."
     },
     "derivation": null,
     "notes": null
   },
   "expansion_ratio": {
-    "value": 69.0,
+    "value": 69,
     "canonical_unit": "ratio",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
-      "publisher": "NASA",
-      "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-      "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "page_number": 1,
+      "table_or_figure": "RS-25 Specifications",
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet",
+      "excerpt": "Area Ratio Exit/Throat: 69:1."
     },
     "derivation": null,
     "notes": null
   },
   "min_throttle_pct": {
-    "value": 67.0,
+    "value": 67,
     "canonical_unit": "percent",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
-      "publisher": "NASA",
-      "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-      "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "page_number": 1,
+      "table_or_figure": "RS-25 Specifications",
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet",
+      "excerpt": "Throttle Range: 67% - 109%."
     },
     "derivation": null,
     "notes": null
   },
   "max_throttle_pct": {
-    "value": 109.0,
+    "value": 109,
     "canonical_unit": "percent",
-    "status": "record_reference",
+    "status": "primary_source",
     "citation": {
-      "document_title": "Space Launch System Reference Guide",
-      "author": "NASA MSFC",
-      "publisher": "NASA",
-      "publication_year": 2022,
-      "page_number": 10,
-      "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
-      "document_id": "sls_ref_guide_2022",
-      "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
+      "document_title": "RS-25 Propulsion System Specification Sheet (L26301)",
+      "author": "L3Harris Technologies, Inc.",
+      "publisher": "L3Harris Technologies",
+      "publication_year": 2024,
+      "page_number": 1,
+      "table_or_figure": "RS-25 Specifications",
+      "direct_url": "https://www.l3harris.com/sites/default/files/2024-07/l3harris-ar-rs-25-spec-sheet.pdf",
+      "document_id": "l3harris_rs25_spec_sheet",
+      "excerpt": "Throttle Range: 67% - 109% (Maximum Thrust nominal rating at 109% Power Level)."
     },
     "derivation": null,
     "notes": null
@@ -354,7 +354,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -362,7 +362,7 @@
     "notes": null
   },
   "dry_mass_kg": {
-    "value": 3527.0,
+    "value": 3527,
     "canonical_unit": "kg",
     "status": "record_reference",
     "citation": {
@@ -372,7 +372,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -390,7 +390,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -408,7 +408,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -445,7 +445,7 @@
       "publication_year": 2022,
       "page_number": 10,
       "table_or_figure": "SLS Block 1 Architecture",
-      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/08/sls_reference_guide_2022_v2_508_0.pdf",
+      "direct_url": "https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf",
       "document_id": "sls_ref_guide_2022",
       "excerpt": "SLS Block 1 uses 4 RS-25 engines and 2 five-segment solid rocket boosters."
     },
@@ -472,7 +472,7 @@
     "notes": null
   },
   "unit_cost_usd": {
-    "value": 42000000.0,
+    "value": 42000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
@@ -491,7 +491,7 @@
     "notes": null
   },
   "development_cost_usd": {
-    "value": 3100000000.0,
+    "value": 3100000000,
     "canonical_unit": "USD",
     "status": "estimated",
     "citation": null,
