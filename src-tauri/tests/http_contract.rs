@@ -91,8 +91,8 @@ fn http_contract_02_app_js_served() {
     let (status, body) = request(srv.port, "GET", "/app.js", &host, None, "");
     assert_eq!(status, 200);
     assert!(
-        body.len() > 1_000_000,
-        "expected /app.js > 1MB, got {}",
+        body.len() > 100_000 && body.contains("RocketSizer"),
+        "expected valid /app.js bundle, got {} bytes",
         body.len()
     );
 }

@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  AITOOLS_REF: 5605573b3e279441ed69ba5f254563c19167073b
+  AITOOLS_REF: 39794340f908eac09a370ee96d55db7fd3cc276e
 
 jobs:
   lint-and-test:
@@ -490,6 +490,8 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
+        with:
+          enablement: true
 
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v5
