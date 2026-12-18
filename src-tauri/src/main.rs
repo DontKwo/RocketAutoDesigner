@@ -18,7 +18,7 @@ use std::net::{TcpListener, TcpStream};
 use std::path::PathBuf;
 use std::process::{Child, Command};
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
-use std::sync::Arc;
+use std::sync::{Arc, OnceLock};
 use std::thread;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
@@ -242,25 +242,46 @@ fn json_ok<T: serde::Serialize>(val: &T) -> Result<String, ApiError> {
     serde_json::to_string(val).map_err(|e| ApiError::Internal(e.to_string()))
 }
 
+static JSON_VEHICLES_CACHE: OnceLock<Result<String, String>> = OnceLock::new();
+static JSON_ENGINES_CACHE: OnceLock<Result<String, String>> = OnceLock::new();
+static JSON_VAL_CAL_CACHE: OnceLock<Result<String, String>> = OnceLock::new();
+static JSON_VAL_NOCAL_CACHE: OnceLock<Result<String, String>> = OnceLock::new();
+
+fn cached_json_response(
+    slot: &OnceLock<Result<String, String>>,
+    compute: impl FnOnce() -> Result<String, ApiError>,
+) -> Result<String, ApiError> {
+    slot.get_or_init(|| compute().map_err(|e| e.message().to_string()))
+        .clone()
+        .map_err(ApiError::Internal)
+}
+
 fn dispatch_api(cmd: &str, body: &str) -> Result<String, ApiError> {
     match cmd {
-        "get_heritage_vehicles" => {
-            let res = database_commands::get_heritage_vehicles().map_err(ApiError::Internal)?;
+        "get_heritage_vehicles" => cached_json_response(&JSON_VEHICLES_CACHE, || {
+            let res = database_commands::cached_heritage_vehicles().map_err(ApiError::Internal)?;
             json_ok(&res)
-        }
-        "get_heritage_engines" => {
-            let res = database_commands::get_heritage_engines().map_err(ApiError::Internal)?;
+        }),
+        "get_heritage_engines" => cached_json_response(&JSON_ENGINES_CACHE, || {
+            let res = database_commands::cached_heritage_engines().map_err(ApiError::Internal)?;
             json_ok(&res)
-        }
-        "validate_heritage_models" => {
+        }),
+        "validate_heritage_models" => cached_json_response(&JSON_VAL_CAL_CACHE, || {
             let res = database_commands::validate_heritage_models().map_err(ApiError::Internal)?;
             json_ok(&res)
-        }
+        }),
         "validate_heritage_models_with_options" => {
             let args: ValidationOptionsArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;
-            let res = database_commands::validate_heritage_models_with_options(args.use_calibration)
-                .map_err(ApiError::Internal)?;
-            json_ok(&res)
+            let slot = if args.use_calibration {
+                &JSON_VAL_CAL_CACHE
+            } else {
+                &JSON_VAL_NOCAL_CACHE
+            };
+            cached_json_response(slot, || {
+                let res = database_commands::validate_heritage_models_with_options(args.use_calibration)
+                    .map_err(ApiError::Internal)?;
+                json_ok(&res)
+            })
         }
         "evaluate_manual_architecture" => {
             let args: EvalManualArgs = serde_json::from_str(body).map_err(|e| ApiError::BadRequest(e.to_string()))?;

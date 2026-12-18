@@ -6,12 +6,23 @@ const cargoToml = readFileSync(new URL("../../src-tauri/Cargo.toml", import.meta
 const cargoVersion = cargoToml.match(/^version\s*=\s*"([^"]+)"/m)?.[1] ?? "0.0.0";
 const appVersion = process.env.ROCKETSIZER_VERSION || cargoVersion;
 
+const stripEmbeddedCatalogPlugin = {
+  name: "strip-embedded-catalog",
+  setup(buildApi) {
+    buildApi.onLoad({ filter: /core[\\/]data[\\/](vehicles|engines)\.json$/ }, () => ({
+      contents: "[]",
+      loader: "json",
+    }));
+  },
+};
+
 await build({
   entryPoints: ["src/main.tsx"],
   bundle: true,
   minify: true,
   format: "iife",
   target: "es2022",
+  plugins: [stripEmbeddedCatalogPlugin],
   define: {
     "import.meta.env.VITE_WASM_DEMO": '"false"',
     "process.env.NODE_ENV": '"production"',

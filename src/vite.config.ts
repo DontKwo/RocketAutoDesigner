@@ -1,14 +1,24 @@
 import { readFileSync } from "node:fs";
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 
 const cargoToml = readFileSync(new URL("../src-tauri/Cargo.toml", import.meta.url), "utf8");
 const cargoVersion = cargoToml.match(/^version\s*=\s*"([^"]+)"/m)?.[1] ?? "0.0.0";
 const appVersion = process.env.ROCKETSIZER_VERSION || cargoVersion;
 
+const stripWasmCatalogFallback: Plugin = {
+  name: "strip-wasm-catalog-fallback",
+  load(id: string): string | null {
+    if (process.env.VITE_WASM_DEMO === "true" && /core[\\/]data[\\/](vehicles|engines)\.json$/.test(id)) {
+      return "export default [];";
+    }
+    return null;
+  },
+};
+
 export default defineConfig({
   base: process.env.VITE_BASE_PATH || "/",
-  plugins: [react()],
+  plugins: [react(), stripWasmCatalogFallback],
   define: {
     __APP_VERSION__: JSON.stringify(appVersion),
   },

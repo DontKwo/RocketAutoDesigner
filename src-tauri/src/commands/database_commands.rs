@@ -7,6 +7,55 @@ use super::super::core::models::vehicle::{
 use super::super::core::structures::predict_heritage_vehicle_structure_with_options;
 use serde::Deserialize;
 use std::collections::HashMap;
+use std::sync::OnceLock;
+
+static CACHED_VEHICLES: OnceLock<Result<Vec<ProvenanceVehicle>, String>> = OnceLock::new();
+static CACHED_ENGINES: OnceLock<Result<Vec<ProvenanceEngine>, String>> = OnceLock::new();
+static CACHED_ENGINE_MAP: OnceLock<Result<HashMap<String, EngineSpec>, String>> = OnceLock::new();
+static CACHED_VALIDATION_CAL: OnceLock<Result<HeritageValidationSummary, String>> = OnceLock::new();
+static CACHED_VALIDATION_NOCAL: OnceLock<Result<HeritageValidationSummary, String>> = OnceLock::new();
+
+pub fn cached_heritage_vehicles() -> Result<&'static [ProvenanceVehicle], String> {
+    CACHED_VEHICLES
+        .get_or_init(|| {
+            let raw_json = include_str!("../core/data/vehicles.json");
+            let mut vehicles: Vec<ProvenanceVehicle> =
+                serde_json::from_str(raw_json).map_err(|err| format!("Failed to parse vehicles.json: {err}"))?;
+            for v in &mut vehicles {
+                if v.launch_success_rate.value > 1.0 {
+                    v.launch_success_rate.value = (v.launch_success_rate.value / 100.0).clamp(0.0, 1.0);
+                }
+            }
+            Ok(vehicles)
+        })
+        .as_deref()
+        .map_err(|err| err.clone())
+}
+
+pub fn cached_heritage_engines() -> Result<&'static [ProvenanceEngine], String> {
+    CACHED_ENGINES
+        .get_or_init(|| {
+            let raw_json = include_str!("../core/data/engines.json");
+            serde_json::from_str(raw_json).map_err(|err| format!("Failed to parse engines.json: {err}"))
+        })
+        .as_deref()
+        .map_err(|err| err.clone())
+}
+
+pub fn cached_base_engines_map() -> Result<&'static HashMap<String, EngineSpec>, String> {
+    CACHED_ENGINE_MAP
+        .get_or_init(|| {
+            let engines = cached_heritage_engines()?;
+            let mut map = HashMap::with_capacity(engines.len());
+            for eng in engines {
+                let spec = EngineSpec::from(eng);
+                map.insert(spec.id.clone(), spec);
+            }
+            Ok(map)
+        })
+        .as_ref()
+        .map_err(|err| err.clone())
+}
 
 fn default_cal_true() -> bool {
     true
@@ -21,21 +70,12 @@ pub struct ValidationOptionsArgs {
 
 #[tauri::command]
 pub fn get_heritage_vehicles() -> Result<Vec<ProvenanceVehicle>, String> {
-    let raw_json = include_str!("../core/data/vehicles.json");
-    let mut vehicles: Vec<ProvenanceVehicle> =
-        serde_json::from_str(raw_json).map_err(|err| format!("Failed to parse vehicles.json: {err}"))?;
-    for v in &mut vehicles {
-        if v.launch_success_rate.value > 1.0 {
-            v.launch_success_rate.value = (v.launch_success_rate.value / 100.0).clamp(0.0, 1.0);
-        }
-    }
-    Ok(vehicles)
+    cached_heritage_vehicles().map(|v| v.to_vec())
 }
 
 #[tauri::command]
 pub fn get_heritage_engines() -> Result<Vec<ProvenanceEngine>, String> {
-    let raw_json = include_str!("../core/data/engines.json");
-    serde_json::from_str(raw_json).map_err(|err| format!("Failed to parse engines.json: {err}"))
+    cached_heritage_engines().map(|e| e.to_vec())
 }
 
 fn classify_vehicle_category(payload_leo_kg: f64) -> String {
@@ -89,13 +129,18 @@ pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
 pub fn validate_heritage_models_with_options(
     use_calibration: bool,
 ) -> Result<HeritageValidationSummary, String> {
-    let vehicles = get_heritage_vehicles()?;
-    let engines = get_heritage_engines()?;
-    let mut engines_map: HashMap<String, EngineSpec> = HashMap::new();
-    for eng in &engines {
-        let spec = EngineSpec::from(eng);
-        engines_map.insert(spec.id.clone(), spec);
-    }
+    let slot = if use_calibration {
+        &CACHED_VALIDATION_CAL
+    } else {
+        &CACHED_VALIDATION_NOCAL
+    };
+    slot.get_or_init(|| compute_heritage_validation(use_calibration))
+        .clone()
+}
+
+fn compute_heritage_validation(use_calibration: bool) -> Result<HeritageValidationSummary, String> {
+    let vehicles = cached_heritage_vehicles()?;
+    let engines_map = cached_base_engines_map()?;
 
     let mut entries: Vec<HeritageVehicleValidationEntry> = Vec::new();
     let mut tot_dry_errs: Vec<f64> = Vec::new();
@@ -113,17 +158,17 @@ pub fn validate_heritage_models_with_options(
     let mut signed_dry_errs: Vec<f64> = Vec::new();
     let mut signed_cost_errs: Vec<f64> = Vec::new();
 
-    for veh in &vehicles {
+    for veh in vehicles {
         if veh.s1_dry_mass_kg.value <= 0.0 || veh.total_dry_mass_kg.value <= 0.0 {
             continue;
         }
         let Some((pred_s1_dry_kg, s1_bd, pred_s2_dry_kg, s2_bd_opt, pred_total_dry_kg)) =
-            predict_heritage_vehicle_structure_with_options(veh, &engines_map, use_calibration)
+            predict_heritage_vehicle_structure_with_options(veh, engines_map, use_calibration)
         else {
             continue;
         };
         let (pred_cost_usd, pred_ddte_usd) =
-            predict_heritage_vehicle_cost_with_options(veh, &engines_map, use_calibration);
+            predict_heritage_vehicle_cost_with_options(veh, engines_map, use_calibration);
 
         let act_s1 = veh.s1_dry_mass_kg.value;
         let act_s2 = veh.s2_dry_mass_kg.value;
