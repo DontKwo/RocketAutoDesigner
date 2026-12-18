@@ -54,7 +54,7 @@ export function MassTreemapChart({ result, unitSystem }: MassTreemapChartProps):
   ];
 
   return (
-    <div className="panel-card p-3">
+    <div className="telemetry-panel p-3">
       <div className="mb-2 flex items-center justify-between gap-2">
         <span className="text-xs font-bold uppercase tracking-wide text-slate-100">
           Mass Budget Share
@@ -124,7 +124,7 @@ export function DeltaVWaterfallChart({
   const marginSi = breakdown.total_delivered_dv_m_s - breakdown.total_required_dv_m_s;
 
   return (
-    <div className="panel-card p-3">
+    <div className="telemetry-panel p-3">
       <div className="mb-2.5 flex items-center justify-between gap-2">
         <span className="text-xs font-bold uppercase tracking-wide text-slate-100">
           Delta-V Budget Breakdown
@@ -221,7 +221,7 @@ export function EngineScatterChart({
   const hoveredEngine = hoveredId ? valid.find((e) => e.id.value === hoveredId) ?? null : null;
 
   return (
-    <div className="panel-card p-3">
+    <div className="telemetry-panel p-3">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <span className="text-xs font-semibold uppercase tracking-wide text-slate-200">
           Propulsion Envelope: Vacuum Isp vs Thrust-to-Weight
@@ -328,7 +328,7 @@ export function SensitivityCurveChart({
 }: SensitivityCurveChartProps): React.ReactElement {
   if (points.length === 0) {
     return (
-      <div className="panel-card p-4 text-sm text-slate-300">
+      <div className="telemetry-panel p-4 text-sm text-slate-300">
         Run a sensitivity sweep to generate GLOW and flight cost trade curves.
       </div>
     );
@@ -354,7 +354,7 @@ export function SensitivityCurveChart({
   const yFracs = [0, 0.25, 0.5, 0.75, 1];
 
   return (
-    <div className="panel-card p-3">
+    <div className="telemetry-panel p-3">
       <div className="mb-2 flex items-center justify-between gap-2">
         <span className="text-xs font-bold uppercase tracking-wide text-slate-100">
           Trade Sensitivity: {sweepLabel}
@@ -452,7 +452,7 @@ export function ParetoFrontierChart({
     .join(" ");
 
   return (
-    <div className="panel-card p-3">
+    <div className="telemetry-panel p-3">
       <div className="mb-2 flex items-center justify-between gap-2">
         <span className="text-xs font-bold uppercase tracking-wide text-slate-100">
           GLOW vs Flight Cost Pareto Frontier

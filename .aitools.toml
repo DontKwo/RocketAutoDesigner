@@ -5,4 +5,5 @@ diff_only = true
 ui_evidence = "tests/ui_evidence.json"
 
 [ui]
-frameworks = ["web"]
+frameworks = ["web", "android"]
+evidence_path = "tests/ui_evidence.json"

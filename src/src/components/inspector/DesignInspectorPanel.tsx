@@ -365,7 +365,7 @@ export function DesignInspectorPanel({
   return (
     <div className="space-y-4">
       {/* Top Vehicle Summary Banner */}
-      <div className="panel-card p-4">
+      <div className="section-panel p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2">
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wide text-sky-300">
@@ -467,7 +467,7 @@ export function DesignInspectorPanel({
       )}
 
       {/* Side-by-Side Stage Comparison Table */}
-      <div className="panel-card overflow-hidden">
+      <div className="section-panel overflow-hidden">
         <div className="border-b border-slate-800 px-4 py-2.5">
           <h4 className="text-xs font-bold uppercase tracking-wide text-slate-200">
             Stage-by-Stage Engineering Breakdown
@@ -514,7 +514,7 @@ export function DesignInspectorPanel({
       </div>
 
       {/* Side-by-Side Engines & Boosters Table */}
-      <div className="panel-card overflow-hidden">
+      <div className="section-panel overflow-hidden">
         <div className="border-b border-slate-800 px-4 py-2.5">
           <h4 className="text-xs font-bold uppercase tracking-wide text-slate-200">
             Installed Engines &amp; Strap-On Boosters
@@ -675,7 +675,7 @@ export function DesignInspectorPanel({
 
       {/* Exchange Ratios & Optional Optimization Rejection Breakdown */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <div className="panel-card p-3.5">
+        <div className="section-panel p-3.5">
           <h4 className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-200">
             Design Sensitivity Exchange Ratios
           </h4>
@@ -708,11 +708,11 @@ export function DesignInspectorPanel({
         </div>
 
         {rejectionRows.length > 0 && (
-          <div className="panel-card p-3.5">
+          <div className="section-panel p-3.5">
             <h4 className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-200">
               Sweep Rejection Breakdown (Why Candidates Were Discarded)
             </h4>
-            <div className="max-h-56 space-y-1.5 overflow-y-auto pr-1 font-mono text-xs">
+            <div className="ui-rubber-scroll max-h-56 space-y-1.5 overflow-y-auto pr-1 font-mono text-xs">
               {rejectionRows.map((item) => (
                 <div key={item.reason} className="space-y-0.5">
                   <div className="flex justify-between text-slate-300">

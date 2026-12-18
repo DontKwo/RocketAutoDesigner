@@ -483,7 +483,7 @@ export function HeritageEnginesView({
             <div className="space-y-1.5 rounded border border-sky-700/60 bg-slate-950/90 p-2.5 text-xs text-slate-200">
               <div className="font-semibold text-sky-200">Why scale a &quot;rubber&quot; engine?</div>
               <p className="text-slate-300">
-                Real flight engines come in fixed thrust ratings, which can leave gaps during early launch-vehicle sizing. A rubber engine hypothetically scales a proven heritage engine (propellant, cycle, and combustion chemistry held constant) up or down in thrust and chamber pressure to explore custom propulsion sizes before hardware exists.
+                Production flight engines come in fixed thrust ratings, which can leave gaps during early launch-vehicle sizing. A rubber engine hypothetically scales a proven heritage engine (propellant, cycle, and combustion chemistry held constant) up or down in thrust and chamber pressure to explore custom propulsion sizes before hardware exists.
               </p>
               <p className="text-slate-300">
                 Changing the Baseline Engine automatically loads its baseline Vac Thrust and Pc. Adjust either input, inspect the Humble-scaled mass and Isp envelope, then save it to test inside Optimization Search or Sizing Studio.
@@ -491,7 +491,7 @@ export function HeritageEnginesView({
             </div>
           )}
           <p className="text-xs text-slate-400">
-            Select a heritage baseline to load its real thrust &amp; Pc, then scale thrust or chamber pressure.
+            Select a heritage baseline to load its baseline thrust &amp; Pc, then scale thrust or chamber pressure.
           </p>
           <div className="grid grid-cols-3 gap-2">
             <div>
@@ -758,7 +758,7 @@ export function HeritageEnginesView({
         {showSidebar && (
           <aside className="w-full lg:w-56 shrink-0 rounded-lg border border-slate-800 bg-slate-900/80 p-2.5 space-y-3">
             <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-sky-300">
+              <span className="text-xs font-bold tracking-tight text-sky-300">
                 Engine Filters
               </span>
               <div className="flex items-center gap-1">
@@ -902,7 +902,7 @@ export function HeritageEnginesView({
                 placeholder="Filter manufacturers..."
                 className="input-field w-full text-xs"
               />
-              <div className="max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
+              <div className="ui-rubber-scroll max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
                 {manufacturerCounts
                   .filter(([m]) => !manufSearch || m.toLowerCase().includes(manufSearch.toLowerCase()))
                   .map(([manuf, count]) => {
@@ -949,7 +949,7 @@ export function HeritageEnginesView({
                   </button>
                 )}
               </div>
-              <div className="max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
+              <div className="ui-rubber-scroll max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
                 {propellantCounts.map(([prop, count]) => {
                   const isChecked = selectedPropellants.includes(prop);
                   return (
@@ -994,7 +994,7 @@ export function HeritageEnginesView({
                   </button>
                 )}
               </div>
-              <div className="max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
+              <div className="ui-rubber-scroll max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
                 {cycleCounts.map(([cycle, count]) => {
                   const isChecked = selectedCycles.includes(cycle);
                   return (

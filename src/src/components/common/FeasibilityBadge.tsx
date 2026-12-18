@@ -99,11 +99,11 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
             maxHeight: "22rem",
             zIndex: 9999,
           }}
-          className="surface-card border border-slate-600 shadow-lg p-3 overflow-y-auto text-left"
+          className="surface-card ui-rubber-scroll border border-slate-600 shadow-lg p-3 overflow-y-auto text-left"
         >
           <div className="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-slate-700">
             <div>
-              <div className="text-xs font-bold uppercase tracking-wider text-slate-200">
+              <div className="text-xs font-bold tracking-tight text-slate-200">
                 Constraint Check Audit
               </div>
               {checks.length > 0 && (
@@ -169,7 +169,7 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
 
           {rejectionEntries.length > 0 && (
             <div className="mt-2 pt-2 border-t border-slate-700">
-              <div className="text-micro uppercase tracking-wider font-semibold text-amber-300 mb-1">
+              <div className="text-micro tracking-tight font-semibold text-amber-300 mb-1">
                 Rejected Sweep Candidates Breakdown
               </div>
               <div className="grid grid-cols-2 gap-1 text-micro">

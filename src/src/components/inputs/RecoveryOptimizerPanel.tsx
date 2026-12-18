@@ -196,7 +196,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
       <div className="rounded-lg border border-slate-800 bg-slate-950/70 p-3 space-y-3">
         <div className="flex flex-wrap items-center justify-between border-b border-slate-800 pb-2 gap-2">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-sky-300">
+            <span className="text-xs font-bold tracking-tight text-sky-300">
               Campaign Operations &amp; Fleet Economics
             </span>
             <p className="text-micro text-slate-400">
@@ -347,7 +347,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
         {showAdvancedFleet && (
           <div className="rounded-lg border border-slate-800/90 bg-slate-900/40 p-3 space-y-2.5">
             <div className="flex items-center justify-between border-b border-slate-800 pb-1.5">
-              <span className="text-micro font-bold uppercase tracking-wider text-amber-300">
+              <span className="text-micro font-bold tracking-tight text-amber-300">
                 Heritage Baseline Overrides &amp; Development Surcharges
               </span>
               <button
@@ -400,7 +400,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
       {!optimizerEnabled && (
         <div className="rounded-lg border border-amber-800/40 bg-slate-950/70 p-3 space-y-3">
           <div className="flex items-center justify-between border-b border-slate-800 pb-1.5">
-            <span className="text-xs font-bold uppercase tracking-wider text-amber-300">
+            <span className="text-xs font-bold tracking-tight text-amber-300">
               Manual Element Recoverability Matrix
             </span>
             <span className="text-micro text-slate-400">
@@ -761,8 +761,8 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
           )}
 
           {showTable && (
-            <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4">
-              <div role="dialog" aria-modal="true" className="panel-card w-full max-w-7xl max-h-[85vh] overflow-y-auto p-4 space-y-3">
+            <div className="ui-focus-scrim fixed inset-0 z-50 flex items-center justify-center p-4">
+              <div role="dialog" aria-modal="true" className="section-panel ui-mask-reveal ui-rubber-scroll w-full max-w-7xl max-h-[85vh] overflow-y-auto p-4 space-y-3">
                 <div className="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
                   <div>
                     <h3 className="text-sm font-bold text-slate-100">

@@ -28,7 +28,7 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
     <div className="surface-card p-3 space-y-3 border border-slate-700/80">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h4 className="text-xs font-bold uppercase tracking-wider text-cyan-300">
+          <h4 className="text-xs font-bold tracking-tight text-cyan-300">
             Advanced Physics, Structural, Packing & Cost Model Defaults
           </h4>
           <p className="text-xs text-slate-400">

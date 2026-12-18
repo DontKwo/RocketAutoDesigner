@@ -36,11 +36,11 @@ export function ProvenanceDrawer({
       : "bg-slate-600/30 text-slate-300 border-slate-500/40";
 
   return (
-    <div className="fixed inset-0 z-50 flex justify-end bg-slate-950/70 backdrop-blur-sm">
-      <aside className="flex h-full w-full max-w-lg flex-col border-l border-slate-800 bg-slate-900 shadow-2xl">
+    <div className="ui-focus-scrim fixed inset-0 z-50 flex justify-end">
+      <aside className="ui-mask-reveal flex h-full w-full max-w-lg flex-col border-l border-slate-800 bg-slate-900 shadow-2xl">
         <div className="flex items-center justify-between border-b border-slate-800 px-5 py-4">
           <div>
-            <div className="text-xs uppercase tracking-wider text-sky-400">Data Provenance Inspector</div>
+            <div className="text-xs font-semibold tracking-tight text-sky-400">Data Provenance Inspector</div>
             <h2 className="text-base font-bold text-slate-100">
               {target.entityName} - {target.fieldLabel}
             </h2>
@@ -50,7 +50,7 @@ export function ProvenanceDrawer({
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-5 space-y-5 text-sm">
+        <div className="ui-rubber-scroll flex-1 overflow-y-auto p-5 space-y-5 text-sm">
           <div className="rounded-lg border border-slate-800 bg-slate-950/70 p-4">
             <div className="flex items-center justify-between">
               <span className="text-xs text-slate-400">Canonical SI Value</span>
@@ -65,7 +65,7 @@ export function ProvenanceDrawer({
           </div>
 
           <section className="rounded-lg border border-slate-800 bg-slate-950/50 p-4 space-y-2">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-400">
+            <div className="flex items-center gap-2 text-xs font-semibold tracking-tight text-emerald-400">
               <BookOpen className="h-4 w-4" />
               <span>Section A: Cited Document Reference</span>
             </div>
@@ -77,7 +77,7 @@ export function ProvenanceDrawer({
                 {provenance.citation.page_number && <div><span className="text-slate-400">Reference:</span> Page {provenance.citation.page_number}{provenance.citation.table_or_figure ? `, ${provenance.citation.table_or_figure}` : ""}</div>}
                 {provenance.citation.as_of && <div><span className="text-slate-400">As of:</span> {provenance.citation.as_of}</div>}
                 {provenance.citation.excerpt && (
-                  <blockquote className="mt-2 rounded border-l-2 border-emerald-500 bg-slate-900 p-2 italic text-slate-300">
+                  <blockquote className="mt-2 rounded border border-slate-700 bg-slate-900 p-2 italic text-slate-300">
                     "{provenance.citation.excerpt}"
                   </blockquote>
                 )}
@@ -94,7 +94,7 @@ export function ProvenanceDrawer({
           </section>
 
           <section className="rounded-lg border border-slate-800 bg-slate-950/50 p-4 space-y-2">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-400">
+            <div className="flex items-center gap-2 text-xs font-semibold tracking-tight text-sky-400">
               <Calculator className="h-4 w-4" />
               <span>Section B: Derivation & Calculation Breakdown</span>
             </div>
@@ -125,7 +125,7 @@ export function ProvenanceDrawer({
           </section>
 
           <section className="rounded-lg border border-slate-800 bg-slate-950/50 p-4 space-y-3">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-400">
+            <div className="flex items-center gap-2 text-xs font-semibold tracking-tight text-amber-400">
               <ShieldCheck className="h-4 w-4" />
               <span>Section C: Confidence & Correction Proposal</span>
             </div>

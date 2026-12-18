@@ -845,7 +845,7 @@ export function HeritageVehiclesView({
         {showSidebar && (
           <aside className="w-full lg:w-56 shrink-0 rounded-lg border border-slate-800 bg-slate-900/80 p-2.5 space-y-3">
             <div className="flex items-center justify-between border-b border-slate-800 pb-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-sky-300">
+              <span className="text-xs font-bold tracking-tight text-sky-300">
                 Faceted Filters
               </span>
               <div className="flex items-center gap-1">
@@ -956,7 +956,7 @@ export function HeritageVehiclesView({
                 placeholder="Filter manufacturers..."
                 className="input-field w-full text-xs"
               />
-              <div className="max-h-40 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
+              <div className="ui-rubber-scroll max-h-40 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
                 {visibleManufacturers.map(([manuf, count]) => {
                   const isChecked = selectedManufacturers.includes(manuf);
                   return (
@@ -1001,7 +1001,7 @@ export function HeritageVehiclesView({
                   </button>
                 )}
               </div>
-              <div className="max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
+              <div className="ui-rubber-scroll max-h-36 overflow-y-auto space-y-1 pr-1 border border-slate-800 rounded p-1.5 bg-slate-950/40">
                 {countryCounts.map(([country, count]) => {
                   const isChecked = selectedCountries.includes(country);
                   return (
@@ -1133,43 +1133,43 @@ export function HeritageVehiclesView({
       {subView === "validation" && (
         <div className="space-y-3">
           {/* Executive Summary Badges */}
-          <div className="grid grid-cols-2 gap-2.5 md:grid-cols-3 lg:grid-cols-6">
-            <div className="panel-card p-3">
+          <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-6">
+            <div className="metric-tile p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">In-Sample Calibration</div>
               <div className="font-mono text-base font-bold text-sky-300">
                 {validation?.in_sample_structural_mape_pct ? `${validation.in_sample_structural_mape_pct.toFixed(2)}%` : "-"}
               </div>
               <div className="text-micro text-slate-500">Tuned coefficient baseline</div>
             </div>
-            <div className="panel-card p-3">
+            <div className="metric-tile p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">Outside calibration set</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.out_of_sample_structural_mape_pct ? `${validation.out_of_sample_structural_mape_pct.toFixed(2)}%` : "-"}
               </div>
               <div className="text-micro text-slate-500">Vehicles outside calibration set</div>
             </div>
-            <div className="panel-card p-3">
+            <div className="metric-tile p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">Structural Dry MdAPE</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.structural_mdape_pct ? `${validation.structural_mdape_pct.toFixed(2)}%` : "-"}
               </div>
               <div className="text-micro text-slate-500">Fleet median error</div>
             </div>
-            <div className="panel-card p-3">
+            <div className="metric-tile p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">Flight Price MAPE</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.cost_mape_pct ? `${validation.cost_mape_pct.toFixed(2)}%` : "-"}
               </div>
               <div className="text-micro text-slate-500">MdAPE: {validation?.cost_mdape_pct ? `${validation.cost_mdape_pct.toFixed(1)}%` : "-"}</div>
             </div>
-            <div className="panel-card p-3">
+            <div className="metric-tile p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">Program DDT&amp;E MAPE</div>
               <div className="font-mono text-base font-bold text-sky-300">
                 {validation?.ddte_mape_pct ? `${validation.ddte_mape_pct.toFixed(2)}%` : "-"}
               </div>
               <div className="text-micro text-slate-500">MdAPE: {validation?.ddte_mdape_pct ? `${validation.ddte_mdape_pct.toFixed(1)}%` : "-"}</div>
             </div>
-            <div className="panel-card p-3">
+            <div className="metric-tile p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">90% Confidence Interval</div>
               <div className="font-mono text-xs font-bold text-slate-200">
                 {validation?.p10_structural_error_pct !== undefined
@@ -1181,16 +1181,16 @@ export function HeritageVehiclesView({
           </div>
 
           {validationUnavailable ? (
-            <div className="panel-card p-6 text-center text-xs text-amber-300">
+            <div className="section-panel p-6 text-center text-xs text-amber-300">
               Validation data unavailable: the Rust core did not answer.
             </div>
           ) : validationLoading ? (
-            <div className="panel-card p-6 text-center text-xs text-slate-400">
+            <div className="section-panel p-6 text-center text-xs text-slate-400">
               Running bottom-up structural synthesis and TRANSCOST CER evaluations across operational fleet...
             </div>
           ) : (
-            <div className="panel-card overflow-hidden">
-              <div className=" overflow-auto">
+            <div className="section-panel overflow-hidden">
+              <div className="ui-rubber-scroll overflow-auto">
                 <table className="w-full border-collapse text-left text-xs">
                   <thead>
                     <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-micro uppercase text-slate-400">

@@ -468,7 +468,7 @@ export function OptimizationSearchView({
       {/* Left Column: Spacious Direct Mission & Vehicle Inputs */}
       <aside className="space-y-5">
         {/* Card 1: Payload & Vehicle Envelope */}
-        <section className="panel-card p-5 space-y-4">
+        <section className="section-panel p-5 space-y-4">
           <div className="flex items-start justify-between gap-3">
             <div className="flex-1">
               <h2 className="text-sm font-bold uppercase tracking-wide text-slate-100">
@@ -480,9 +480,10 @@ export function OptimizationSearchView({
               id="opt.run_search_btn"
               type="button"
               disabled={isSearching}
+              data-pulse={!isSearching ? "true" : "false"}
               title="Run combinatorial sizing across all enabled architecture classes (2-stage through 3.5-stage)."
               onClick={() => void runMultiArchSearch()}
-              className="btn-primary shrink-0 whitespace-nowrap px-4 py-2 text-xs font-semibold shadow-sm"
+              className="ui-pulse-confirm btn-primary shrink-0 whitespace-nowrap px-4 py-2 text-xs font-semibold shadow-sm"
             >
               {isSearching ? "Searching..." : "Run Search"}
             </button>
@@ -564,7 +565,7 @@ export function OptimizationSearchView({
         </section>
 
         {/* Card 2: Direct Elliptical Orbit Target */}
-        <section className="panel-card p-5 space-y-4">
+        <section className="section-panel p-5 space-y-4">
           <div className="flex items-center justify-between gap-2">
             <div>
               <h2 className="text-sm font-bold uppercase tracking-wide text-slate-100">
@@ -716,7 +717,7 @@ export function OptimizationSearchView({
         </section>
 
         {/* Card 3: Recovery Strategy Optimizer & Reusability Matrix */}
-        <section className="panel-card p-5 space-y-3">
+        <section className="section-panel p-5 space-y-3">
           <h2 className="text-sm font-bold uppercase tracking-wide text-slate-100">
             3. Recovery Strategy &amp; Reuse
           </h2>
@@ -731,7 +732,7 @@ export function OptimizationSearchView({
         </section>
 
         {/* Card 4: Optimization Balance, Mass Margin & Classes */}
-        <section className="panel-card p-5 space-y-4">
+        <section className="section-panel p-5 space-y-4">
           <h2 className="text-sm font-bold uppercase tracking-wide text-slate-100">
             4. Objective Balance &amp; Margin
           </h2>
@@ -916,7 +917,7 @@ export function OptimizationSearchView({
         )}
 
         {/* Top Summary Status Bar */}
-        <div className="panel-card px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div className="section-panel px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-300">
             <span className="font-semibold text-slate-100">
               {Math.round(convertFromSi(config.payload_mass_kg, "mass", unitSystem)).toLocaleString("en-US")} {mUnit} to{" "}
@@ -961,7 +962,7 @@ export function OptimizationSearchView({
             return (
               <div
                 key={def.key}
-                className={`panel-card p-5 transition flex flex-col justify-between gap-4 ${
+                className={`section-panel p-5 transition flex flex-col justify-between gap-4 ${
                   isSelected
                     ? "border-sky-500/80 ring-1 ring-sky-500/40 bg-slate-900"
                     : "hover:border-slate-700"
@@ -1103,7 +1104,7 @@ export function OptimizationSearchView({
 
         {/* Lower Section: Visual Comparison vs Detailed Tables */}
         {activeWinner && activeEntry && (
-          <section className="panel-card p-5 space-y-5">
+          <section className="section-panel p-5 space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
               <div>
                 <div className="flex flex-wrap items-center gap-2">
@@ -1248,7 +1249,7 @@ export function OptimizationSearchView({
                   <div className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-200">
                     Top Ranked Alternatives (Sorted by {glowWeightPct}% GLOW / {costWeightPct}% Cost)
                   </div>
-                  <div className="max-h-72 overflow-auto">
+                  <div className="ui-rubber-scroll max-h-72 overflow-auto">
                     <table className="w-full border-collapse text-left text-xs">
                       <thead className="bg-slate-900 text-slate-300 border-b border-slate-800">
                         <tr>

@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { copyFileSync, readFileSync, utimesSync } from "node:fs";
 import { build } from "esbuild";
 
 const cargoToml = readFileSync(new URL("../../src-tauri/Cargo.toml", import.meta.url), "utf8");
@@ -24,3 +24,7 @@ execFileSync(
   ["node_modules/tailwindcss/lib/cli.js", "-i", "src/theme.css", "-o", "dist/app.css", "--minify"],
   { stdio: "inherit" },
 );
+copyFileSync("manifest.json", "dist/manifest.json");
+const now = new Date();
+utimesSync("dist/index.html", now, now);
+utimesSync("dist/manifest.json", now, now);

@@ -29,6 +29,11 @@ dist/
 !src/dist/**
 src/dist-pages/
 src/src/wasm/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/
+android/app/release-keystore.jks
 build/
 *.tsbuildinfo
 *.exe
