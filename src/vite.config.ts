@@ -6,10 +6,19 @@ const cargoToml = readFileSync(new URL("../src-tauri/Cargo.toml", import.meta.ur
 const cargoVersion = cargoToml.match(/^version\s*=\s*"([^"]+)"/m)?.[1] ?? "0.0.0";
 const appVersion = process.env.ROCKETSIZER_VERSION || cargoVersion;
 
+const EMPTY_CATALOG_ID = "\0empty-catalog.js";
+
 const stripWasmCatalogFallback: Plugin = {
   name: "strip-wasm-catalog-fallback",
+  enforce: "pre",
+  resolveId(source: string): string | null {
+    if (process.env.VITE_WASM_DEMO === "true" && /core[\\/]data[\\/](vehicles|engines)\.json$/.test(source)) {
+      return EMPTY_CATALOG_ID;
+    }
+    return null;
+  },
   load(id: string): string | null {
-    if (process.env.VITE_WASM_DEMO === "true" && /core[\\/]data[\\/](vehicles|engines)\.json$/.test(id)) {
+    if (id === EMPTY_CATALOG_ID) {
       return "export default [];";
     }
     return null;
