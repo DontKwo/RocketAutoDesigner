@@ -385,9 +385,10 @@ export function SizingStudioView({
         <button
           id="sizing_studio.orbit_guide_btn"
           type="button"
+          data-pulse="true"
           title="Open standard orbit regime table (LEO, SSO, MEO, GTO, GEO) to auto-fill target orbit altitudes."
           onClick={() => setShowOrbitGuide(true)}
-          className="ml-auto inline-flex items-center gap-1.5 rounded-md border border-sky-500/50 bg-sky-500/15 px-3 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-500/25"
+          className="ui-pulse-confirm ml-auto inline-flex items-center gap-1.5 rounded-md border border-sky-500/50 bg-sky-500/15 px-3 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-500/25"
         >
           <span aria-hidden="true">?</span> Orbit Guide
         </button>
@@ -409,7 +410,7 @@ export function SizingStudioView({
             onInspectProvenance={onInspect}
           />
         ) : (
-          <div className="panel-card p-6 text-sm text-slate-300">Evaluating configuration...</div>
+          <div className="section-panel p-6 text-sm text-slate-300">Evaluating configuration...</div>
         ))}
 
       {subTab === "trajectory" && <TrajectoryAnalysisPanel config={config} unitSystem={unitSystem} />}
@@ -419,7 +420,7 @@ export function SizingStudioView({
     <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
       {/* Left Configuration Column */}
       <div className="space-y-3 lg:col-span-4">
-        <div className="panel-card space-y-2.5 p-3">
+        <div className="section-panel space-y-2.5 p-3">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2">
             <div>
               <h2 className="text-xs font-semibold uppercase tracking-wide text-sky-300">
@@ -717,7 +718,7 @@ export function SizingStudioView({
           </div>
         </div>
 
-        <div className="panel-card space-y-2.5 p-3">
+        <div className="section-panel space-y-2.5 p-3">
           <div className="flex items-center justify-between">
             <h2 className="text-xs font-semibold uppercase tracking-wide text-sky-300">
               Staging &amp; Propulsion
@@ -1074,7 +1075,7 @@ export function SizingStudioView({
           </div>
         </div>
 
-        <details className="panel-card p-3">
+        <details className="section-panel p-3">
           <summary className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white">
             Recovery Optimizer &amp; Stage Reusability
           </summary>
@@ -1090,7 +1091,7 @@ export function SizingStudioView({
           </div>
         </details>
 
-        <details className="panel-card p-3">
+        <details className="section-panel p-3">
           <summary className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white">
             Per-Stage Engine &amp; Fuel Filters
           </summary>
@@ -1103,7 +1104,7 @@ export function SizingStudioView({
           </div>
         </details>
 
-        <details className="panel-card p-3">
+        <details className="section-panel p-3">
           <summary className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white">
             Constraints &amp; Overrides
           </summary>
@@ -1118,7 +1119,7 @@ export function SizingStudioView({
           </div>
         </details>
 
-        <details className="panel-card p-3">
+        <details className="section-panel p-3">
           <summary className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white">
             Advanced Physics, Packing &amp; Cost Defaults
           </summary>
@@ -1180,7 +1181,7 @@ export function SizingStudioView({
           onResetLayout={() => setCustomPlacements(null)}
         />
 
-        <div className="panel-card space-y-2 p-3">
+        <div className="section-panel space-y-2 p-3">
           <div className="flex flex-wrap items-center justify-between gap-1.5 border-b border-slate-800 pb-1.5">
             <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-200">
               Sizing Output &amp; Cost

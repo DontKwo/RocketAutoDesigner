@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  AITOOLS_REF: ec16ecaabe532d93129e2e6332d7e21089b81e34
+  AITOOLS_REF: 5605573b3e279441ed69ba5f254563c19167073b
 
 jobs:
   lint-and-test:
@@ -266,8 +266,83 @@ jobs:
           uv run --no-project --with playwright python -m playwright install --with-deps chromium
           uv run --no-project --with playwright python tests/ui/smoke.py --binary /tmp/rs-bin/RocketSizer-Linux
 
+  build-android:
+    name: Build Android APK
+    needs: lint-and-test
+    runs-on: ubuntu-latest
+    env:
+      HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v7
+
+      - name: Install Rust Toolchain (WASM)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache WASM Dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build Rust Core to WebAssembly
+        run: wasm-pack build src-tauri/wasm --target web --out-dir ../../src/src/wasm
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Build Android Web Assets
+        run: |
+          cd src
+          npm ci
+          VITE_BASE_PATH=/ VITE_OUT_DIR=../android/app/src/main/assets VITE_WASM_DEMO=true npm run build
+          cp ../src-tauri/assets/icon.png ../android/app/src/main/assets/icon.png
+          cp manifest.json ../android/app/src/main/assets/manifest.json
+
+      - name: Setup Java JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.9.4"
+
+      - name: Build Android Release APK
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ "$HAS_KEYSTORE" = "true" ] && [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > android/app/release-keystore.jks
+            export ANDROID_KEYSTORE_PATH="release-keystore.jks"
+          fi
+          cd android
+          gradle assembleRelease
+          rm -f app/release-keystore.jks
+          mkdir -p ../build-apk
+          APK_SRC=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          cp "$APK_SRC" ../build-apk/RocketSizer-Android.apk
+
+      - name: Upload Android APK Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: android-package
+          path: build-apk/RocketSizer-Android.apk
+          if-no-files-found: error
+
   release:
-    needs: [lint-and-test, build-windows, build-macos, build-linux, ui-smoke]
+    needs: [lint-and-test, build-windows, build-macos, build-linux, build-android, ui-smoke]
     if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
     permissions:
       contents: write
@@ -289,7 +364,8 @@ jobs:
           cp artifacts/windows-package/RocketSizer-Windows.exe dist-release/
           cp artifacts/macos-package/RocketSizer-macOS.zip dist-release/
           cp artifacts/linux-package/RocketSizer-Linux.tar.gz dist-release/
-          (cd dist-release && sha256sum RocketSizer-Windows.exe RocketSizer-macOS.zip RocketSizer-Linux.tar.gz > SHA256SUMS.txt)
+          cp artifacts/android-package/RocketSizer-Android.apk dist-release/
+          (cd dist-release && sha256sum RocketSizer-Windows.exe RocketSizer-macOS.zip RocketSizer-Linux.tar.gz RocketSizer-Android.apk > SHA256SUMS.txt)
 
       - name: Generate SBOM
         uses: anchore/sbom-action@v0
@@ -316,6 +392,7 @@ jobs:
             dist-release/RocketSizer-Windows.exe
             dist-release/RocketSizer-macOS.zip
             dist-release/RocketSizer-Linux.tar.gz
+            dist-release/RocketSizer-Android.apk
             dist-release/SHA256SUMS.txt
             dist-release/RocketSizer-sbom.spdx.json
 

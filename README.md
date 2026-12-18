@@ -6,9 +6,9 @@
 
 **Size a launch vehicle for your payload and orbit in minutes.**
 
-[![Release](https://img.shields.io/github/v/release/DontKwo/RocketSizer?style=flat-square)](https://github.com/DontKwo/RocketSizer/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/DontKwo/RocketSizer/ci.yml?branch=main&style=flat-square)](https://github.com/DontKwo/RocketSizer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/DontKwo/RocketSizer?style=flat-square)](LICENSE) ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Web-informational?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/DontKwo/RocketSizer?style=flat-square)](https://github.com/DontKwo/RocketSizer/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/DontKwo/RocketSizer/ci.yml?branch=main&style=flat-square)](https://github.com/DontKwo/RocketSizer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/DontKwo/RocketSizer?style=flat-square)](LICENSE) ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20Web-informational?style=flat-square)
 
-Sizing a launch vehicle by hand means juggling staging splits, engine choices, tank masses and cost in a spreadsheet. RocketSizer takes a payload and a target orbit, searches 2-stage to 3.5-stage vehicles built from real engines, and shows the mass, layout and cost of each candidate, offline on your own machine. It is a conceptual tool: across the full catalog the median error against published figures is about 27% for structural dry mass and about 37% for launch cost; see [Model Validation](docs/MODEL_VALIDATION.md).
+Sizing a launch vehicle by hand means juggling staging splits, engine choices, tank masses and cost in a spreadsheet. RocketSizer takes a payload and a target orbit, searches 2-stage to 3.5-stage vehicles built from flight-proven engines, and shows the mass, layout and cost of each candidate, offline on your own machine. It is a conceptual tool: across the full catalog the median error against published figures is about 27% for structural dry mass and about 37% for launch cost; see [Model Validation](docs/MODEL_VALIDATION.md).
 
 **[Try it in your browser](https://dontkwo.github.io/RocketSizer/)**, nothing to install.
 
@@ -21,6 +21,7 @@ Sizing a launch vehicle by hand means juggling staging splits, engine choices, t
 | **Windows** | [RocketSizer-Windows.exe](https://github.com/DontKwo/RocketSizer/releases/latest/download/RocketSizer-Windows.exe) | [Windows Install Steps](docs/INSTALLATION.md#windows) |
 | **macOS** | [RocketSizer-macOS.zip](https://github.com/DontKwo/RocketSizer/releases/latest/download/RocketSizer-macOS.zip) | [macOS Install Steps](docs/INSTALLATION.md#macos) |
 | **Linux** | [RocketSizer-Linux.tar.gz](https://github.com/DontKwo/RocketSizer/releases/latest/download/RocketSizer-Linux.tar.gz) | [Linux Install Steps](docs/INSTALLATION.md#linux) |
+| **Android** | [RocketSizer-Android.apk](https://github.com/DontKwo/RocketSizer/releases/latest/download/RocketSizer-Android.apk) | [Android APK Install Guide](docs/APK_INSTALLATION.md) |
 
 Browse release notes on [All Releases](https://github.com/DontKwo/RocketSizer/releases/latest).
 
@@ -82,6 +83,7 @@ To simulate a rocket you will build and fly, use OpenRocket or RocketPy. Checked
 ### User Documentation
 - [User Guide](docs/USER_GUIDE.md)
 - [Desktop Installation Guide](docs/INSTALLATION.md)
+- [Android APK Installation Guide](docs/APK_INSTALLATION.md)
 - [Frequently Asked Questions](docs/FAQ.md)
 
 ### Developer Documentation
@@ -106,10 +108,7 @@ To simulate a rocket you will build and fly, use OpenRocket or RocketPy. Checked
 ---
 
 ## Acknowledgement
-
 Free and open source. If you use this code in a project, or build on a modified version, a credit to [DontKwo on GitHub](https://github.com/DontKwo) is much appreciated.
-
----
 
 ## Safety & Disclaimers
 

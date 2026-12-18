@@ -117,7 +117,7 @@ export function TrajectoryAnalysisPanel({
 
   if (isLoading && !simResult) {
     return (
-      <div className="panel-card p-6 text-center text-sm text-sky-300">
+      <div className="section-panel p-6 text-center text-sm text-sky-300">
         Integrating 2D RK4 gravity-turn ascent trajectory...
       </div>
     );
@@ -133,7 +133,7 @@ export function TrajectoryAnalysisPanel({
 
   if (!simResult || !series) {
     return (
-      <div className="panel-card p-4 text-xs text-slate-400">
+      <div className="section-panel p-4 text-xs text-slate-400">
         No trajectory profile available for this configuration.
       </div>
     );
@@ -148,7 +148,7 @@ export function TrajectoryAnalysisPanel({
 
   return (
     <div className="space-y-4">
-      <div className="panel-card p-4">
+      <div className="section-panel p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2">
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wide text-sky-300">
@@ -229,7 +229,7 @@ export function TrajectoryAnalysisPanel({
 
       {/* 2x2 SVG Telemetry Charts */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <div className="panel-card p-3">
+        <div className="telemetry-panel p-3">
           <div className="mb-1.5 flex items-center justify-between text-xs font-semibold text-slate-200">
             <span>Altitude ({altUnit}) &amp; Downrange ({drUnit}) vs Time</span>
             <span className="font-mono text-xs text-sky-300">
@@ -284,7 +284,7 @@ export function TrajectoryAnalysisPanel({
           </svg>
         </div>
 
-        <div className="panel-card p-3">
+        <div className="telemetry-panel p-3">
           <div className="mb-1.5 flex items-center justify-between text-xs font-semibold text-slate-200">
             <span>Inertial Velocity ({vUnit}) &amp; FPA (deg) vs Time</span>
             <span className="font-mono text-xs text-emerald-300">
@@ -342,7 +342,7 @@ export function TrajectoryAnalysisPanel({
           </svg>
         </div>
 
-        <div className="panel-card p-3">
+        <div className="telemetry-panel p-3">
           <div className="mb-1.5 flex items-center justify-between text-xs font-semibold text-slate-200">
             <span>Dynamic Pressure ({qUnit}) &amp; Mach Number vs Time</span>
             <span className="font-mono text-xs text-amber-300">
@@ -404,7 +404,7 @@ export function TrajectoryAnalysisPanel({
           </svg>
         </div>
 
-        <div className="panel-card p-3">
+        <div className="telemetry-panel p-3">
           <div className="mb-1.5 flex items-center justify-between text-xs font-semibold text-slate-200">
             <span>Axial Acceleration (g) &amp; Throttle (%) vs Time</span>
             <span className="font-mono text-xs text-sky-300">
@@ -461,7 +461,7 @@ export function TrajectoryAnalysisPanel({
       </div>
 
       {/* Ascent Event Timeline */}
-      <div className="panel-card overflow-hidden">
+      <div className="section-panel overflow-hidden">
         <div className="border-b border-slate-800 px-4 py-2.5">
           <h4 className="text-xs font-bold uppercase tracking-wide text-slate-200">
             Ascent Mission Event Timeline

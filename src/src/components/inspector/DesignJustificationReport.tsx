@@ -272,7 +272,7 @@ export function DesignJustificationReport({
   return (
     <div className="space-y-4 mt-4">
       {/* Header + Export Action */}
-      <div className="panel-card p-3.5 space-y-3">
+      <div className="section-panel p-3.5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-2.5">
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wide text-sky-300">
@@ -372,7 +372,7 @@ export function DesignJustificationReport({
       </div>
 
       {/* Table 1: Bottom-Up 19-Subsystem Structural Mass Estimator */}
-      <div className="panel-card p-3.5 space-y-2.5">
+      <div className="section-panel p-3.5 space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
@@ -465,7 +465,7 @@ export function DesignJustificationReport({
       </div>
 
       {/* Table 2: Direct Comparison Against Peer Heritage Vehicles */}
-      <div className="panel-card p-3.5 space-y-2.5">
+      <div className="section-panel p-3.5 space-y-2.5">
         <div>
           <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
             Table 2 - Direct Comparison vs Matched Peer Heritage Rockets ({report.category}-Class)
@@ -558,7 +558,7 @@ export function DesignJustificationReport({
       </div>
 
       {/* Table 3: In-App Heritage Validation Matrix */}
-      <div className="panel-card p-3.5 space-y-3">
+      <div className="section-panel p-3.5 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
@@ -652,7 +652,7 @@ export function DesignJustificationReport({
             Backend validation telemetry unavailable in standalone fallback mode. Run desktop app binary for full fleet validation.
           </div>
         ) : (
-          <div tabIndex={0} role="region" aria-label="Historical fleet validation table" className="max-h-96 overflow-auto rounded border border-slate-800">
+          <div tabIndex={0} role="region" aria-label="Historical fleet validation table" className="ui-rubber-scroll max-h-96 overflow-auto rounded border border-slate-800">
             <table className="w-full min-w-table-xl border-collapse text-left text-xs">
               <thead>
                 <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-micro uppercase text-slate-400">
@@ -737,7 +737,7 @@ export function DesignJustificationReport({
 
       {/* Table 4: Statistical Uncertainty Quantification & Confidence Intervals */}
       {result.uncertainty && (
-        <div className="panel-card p-3.5 space-y-3">
+        <div className="section-panel p-3.5 space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
@@ -827,7 +827,7 @@ export function DesignJustificationReport({
 
       {/* Engineering Scope and Conceptual Boundary Notice */}
       <div className="rounded-lg border border-amber-800/40 bg-amber-950/20 p-3.5 text-xs text-amber-200/90 space-y-1.5">
-        <div className="flex items-center gap-2 font-bold uppercase tracking-wider text-amber-300">
+        <div className="flex items-center gap-2 font-bold tracking-tight text-amber-300">
           <span>Engineering Fidelity Scope &amp; Conceptual Model Boundaries</span>
         </div>
         <p className="text-micro leading-relaxed text-amber-200/80">

@@ -387,7 +387,7 @@ export function VirtualCatalogTable<T>({
       <div
         ref={topBarRef}
         onScroll={handleTopScroll}
-        className="w-full overflow-x-scroll rounded border border-slate-800 bg-slate-900/60"
+        className="ui-rubber-scroll w-full overflow-x-scroll rounded border border-slate-800 bg-slate-900/60"
         style={{ height: 16 }}
         role="region"
         tabIndex={0}
@@ -399,7 +399,7 @@ export function VirtualCatalogTable<T>({
       <div
         ref={bodyRef}
         onScroll={handleBodyScroll}
-        className="max-h-panel-md overflow-auto rounded-lg border border-slate-700 bg-slate-950"
+        className="ui-rubber-scroll max-h-panel-md overflow-auto rounded-lg border border-slate-700 bg-slate-950"
       >
         {sortedRows.length === 0 ? (
           <div className="p-8 text-center text-sm text-slate-300">

@@ -111,7 +111,7 @@
       "test_node_id": "cdp::OrbitGuideModal::orbit_guide.apply",
       "sequence_number": 11,
       "screen_state_id": "OrbitGuideModal",
-      "source_hash": "958d0117354afe0c"
+      "source_hash": "22239832bf3c1bd0"
     },
     {
       "control_id": "opt.orbit_guide_btn",
@@ -241,7 +241,7 @@
       "test_node_id": "cdp::OptimizationSearchView::opt.run_search_btn",
       "sequence_number": 24,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "94b2d569d13336fc"
+      "source_hash": "4097a41516c06340"
     },
     {
       "control_id": "opt.auto_constraints",
@@ -1671,7 +1671,7 @@
       "test_node_id": "cdp::SizingStudioView::sizing_studio.orbit_guide_btn",
       "sequence_number": 167,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "b56d173e3867d246"
+      "source_hash": "8de32d8284caf725"
     },
     {
       "control_id": "sizing_studio.subtab",

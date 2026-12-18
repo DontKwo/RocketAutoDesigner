@@ -486,8 +486,8 @@ export function App(): React.ReactElement {
       />
 
       {showHelpModal && (
-        <div role="dialog" aria-modal="true" aria-labelledby="help-dialog-title" onMouseDown={(event) => { if (event.target === event.currentTarget) closeHelp(); }} className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
-          <div className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-xl border border-slate-700 bg-slate-900 p-5 shadow-2xl">
+        <div role="dialog" aria-modal="true" aria-labelledby="help-dialog-title" onMouseDown={(event) => { if (event.target === event.currentTarget) closeHelp(); }} className="ui-focus-scrim fixed inset-0 z-50 flex items-center justify-center p-4">
+          <div className="ui-mask-reveal ui-rubber-scroll max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-xl border border-slate-700 bg-slate-900 p-5 shadow-2xl">
             <div className="mb-3 flex items-center justify-between border-b border-slate-800 pb-2">
               <h2 id="help-dialog-title" className="text-base font-bold text-sky-300">RocketSizer In-App Quick Start Guide</h2>
               <button id="header.help_close_btn" type="button" autoFocus onClick={closeHelp} aria-label="Close Quick Start Guide" title={TOOLTIP_REGISTRY["header.help_close_btn"]} className="rounded p-2 text-slate-400 hover:bg-slate-800 hover:text-white">

@@ -120,7 +120,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
     <div className="surface-card p-3 space-y-3 border border-slate-700/80">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h4 className="text-xs font-bold uppercase tracking-wider text-cyan-300">
+          <h4 className="text-xs font-bold tracking-tight text-cyan-300">
             Per-Stage Engine, Fuel & Cycle Whitelists
           </h4>
           <p className="text-xs text-slate-400">
@@ -309,7 +309,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
           </div>
         )}
 
-        <div className="max-h-40 overflow-y-auto grid grid-cols-2 gap-1.5 pr-1">
+        <div className="ui-rubber-scroll max-h-40 overflow-y-auto grid grid-cols-2 gap-1.5 pr-1">
           {filteredEngines.map((eng) => {
             const selected = activeEnginesList.includes(eng.id.value);
             return (
