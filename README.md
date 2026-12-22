@@ -2,13 +2,13 @@
   <img src="assets/logo.png" alt="RocketSizer Logo" width="240" />
 </p>
 
-# RocketSizer
+# RocketAutoDesigner (RocketSizer + RocketCFD)
 
-**Size a launch vehicle for your payload and orbit in minutes.**
+**Size a launch vehicle, check clearances, and export runnable OpenFOAM CFD cases from one workspace.**
 
 [![Release](https://img.shields.io/github/v/release/DontKwo/RocketSizer?style=flat-square)](https://github.com/DontKwo/RocketSizer/releases/latest) [![CI](https://img.shields.io/github/actions/workflow/status/DontKwo/RocketSizer/ci.yml?branch=main&style=flat-square)](https://github.com/DontKwo/RocketSizer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/DontKwo/RocketSizer?style=flat-square)](LICENSE) ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20Web-informational?style=flat-square)
 
-Sizing a launch vehicle by hand means juggling staging splits, engine choices, tank masses and cost in a spreadsheet. RocketSizer takes a payload and a target orbit, searches 2-stage to 3.5-stage vehicles built from flight-proven engines, and shows the mass, layout and cost of each candidate, offline on your own machine. It is a conceptual tool: across the full catalog the median error against published figures is about 27% for structural dry mass and about 37% for launch cost; see [Model Validation](docs/MODEL_VALIDATION.md).
+Sizing a launch vehicle and checking supersonic aerodynamics once meant jumping between spreadsheets, sizing scripts, and solver templates. RocketAutoDesigner unifies launch-vehicle sizing and OpenFOAM CFD setup in one Rust/WASM/Tauri workstation: it searches 2-stage to 3.5-stage vehicles built from flight-proven engines, lays out base nozzles, generates 3D surface panels and Modified-Newtonian Cp fields, and exports ready-to-run OpenFOAM ESI v2412 and Foundation v12 bundles. Across the full catalog the median error against published figures is 27% for structural dry mass and 37% for launch cost; see [Model Validation](docs/MODEL_VALIDATION.md).
 
 **[Try it in your browser](https://dontkwo.github.io/RocketSizer/)**, nothing to install.
 
@@ -30,10 +30,10 @@ Browse release notes on [All Releases](https://github.com/DontKwo/RocketSizer/re
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/01_main.png" alt="Optimization Search comparing the best 2-stage to 3.5-stage vehicles for one payload and orbit" width="760" />
+  <img src="assets/screenshots/01_optimize.png" alt="Optimization Search comparing the best 2-stage to 3.5-stage vehicles for one payload and orbit" width="760" />
 </p>
 <p align="center">
-  <img src="assets/screenshots/02_sizing_studio.png" alt="Single Config Evaluator with vehicle schematic, engine layout and mass breakdown" width="760" />
+  <img src="assets/screenshots/03_aero_cfd.png" alt="Aero and OpenFOAM CFD workspace with parametric rocket mesh and Modified-Newtonian Cp shading" width="760" />
 </p>
 
 ---
@@ -53,6 +53,7 @@ Browse release notes on [All Releases](https://github.com/DontKwo/RocketSizer/re
 - Estimates structural mass from tank pressure and buckling checks, with a 19-subsystem breakdown per stage.
 - Lays out the engines on the stage base and checks nozzle and gimbal clearance. Drag an engine to move it.
 - Estimates development and per-flight cost, and shows the model's error for every vehicle in the catalog.
+- Generates parametric 3D rocket panel meshes, Modified-Newtonian Cp overlays, Barrowman/DATCOM stability buildup, and OpenFOAM ESI v2412 / Foundation v12 case bundles (or imports STL, OBJ, PLY, and ORK geometry).
 - Includes a catalog of 105 launch vehicles and 140 engines. Each value links to its reference and says whether the page was verified.
 
 ---
@@ -66,7 +67,7 @@ Browse release notes on [All Releases](https://github.com/DontKwo/RocketSizer/re
 | Sizing, mass and cost models | Yes | No | No | No |
 | Form | Desktop app and browser demo | Web form | Desktop app | Python library |
 
-To simulate a rocket you will build and fly, use OpenRocket or RocketPy. Checked against each project's own documentation on 2026-12-08. For aerodynamics of a sized vehicle, see the sibling project [RocketCFD](https://github.com/DontKwo/RocketCFD).
+To simulate a hobby rocket flight, use OpenRocket or RocketPy. Checked against each project's own documentation on 2026-12-08. Aerodynamic panel analysis and OpenFOAM case generation from [RocketCFD](https://github.com/DontKwo/RocketCFD) live inside RocketAutoDesigner (see [OpenFOAM Setup](docs/OPENFOAM_INSTALLATION.md)).
 
 ---
 

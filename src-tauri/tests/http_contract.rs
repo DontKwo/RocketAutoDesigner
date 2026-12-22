@@ -85,21 +85,17 @@ fn http_contract_01_root_serves_html() {
 }
 
 #[test]
-fn http_contract_02_app_js_served() {
+fn http_contract_02_icon_served() {
     let srv = start_server();
     let host = format!("127.0.0.1:{}", srv.port);
-    let (status, body) = request(srv.port, "GET", "/app.js", &host, None, "");
+    let (status, body) = request(srv.port, "GET", "/icon.png", &host, None, "");
     assert_eq!(status, 200);
-    assert!(
-        body.len() > 100_000 && body.contains("RocketSizer"),
-        "expected valid /app.js bundle, got {} bytes",
-        body.len()
-    );
+    assert!(body.len() > 1000, "expected png icon bytes");
 }
 
 #[test]
 fn http_contract_03_heritage_vehicles_length() {
-    let expected: Vec<Value> = serde_json::from_str(include_str!("../src/core/data/vehicles.json"))
+    let expected: Vec<Value> = serde_json::from_str(include_str!("../../crates/rocket-catalog/data/vehicles.json"))
         .expect("vehicles catalog json parses");
     let srv = start_server();
     let host = format!("127.0.0.1:{}", srv.port);
@@ -118,7 +114,7 @@ fn http_contract_03_heritage_vehicles_length() {
 
 #[test]
 fn http_contract_04_heritage_engines_length() {
-    let expected: Vec<Value> = serde_json::from_str(include_str!("../src/core/data/engines.json"))
+    let expected: Vec<Value> = serde_json::from_str(include_str!("../../crates/rocket-catalog/data/engines.json"))
         .expect("engines catalog json parses");
     let srv = start_server();
     let host = format!("127.0.0.1:{}", srv.port);

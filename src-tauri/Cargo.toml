@@ -1,38 +1,23 @@
-[workspace]
-members = ["tauri_macro", "."]
-exclude = ["wasm"]
-resolver = "2"
-
 [package]
-name = "rocket_sizer_core"
-version = "0.2.0"
+name = "rocket_sizer_desktop"
+version = "0.3.0"
 edition = "2021"
 license = "MIT"
 repository = "https://github.com/DontKwo/RocketSizer"
-description = "RocketSizer Rust numerical aerospace core and Tauri command layer"
-
-[lib]
-name = "rocket_sizer_core"
-path = "src/lib.rs"
+description = "RocketAutoDesigner native Tauri v2 desktop application unifying RocketSizer and RocketCFD."
 
 [[bin]]
 name = "rocket_sizer_desktop"
 path = "src/main.rs"
 
 [dependencies]
-serde = { version = "=1.0.230", features = ["derive"] }
-serde_json = "=1.0.157"
-tauri = { package = "tauri_macro", path = "tauri_macro" }
+adt-tauri-host = { git = "https://github.com/DontKwo/ai-dev-tools.git", tag = "v0.5.0" }
+rocket-aero = { path = "../crates/rocket-aero" }
+rocket-catalog = { path = "../crates/rocket-catalog" }
+rocket-cfd = { path = "../crates/rocket-cfd" }
+rocket-sizing = { path = "../crates/rocket-sizing" }
+serde_json = "1"
+tauri = { version = "2", features = [] }
 
-[profile.dev]
-opt-level = 2
-
-[profile.test]
-opt-level = 2
-
-[profile.release]
-opt-level = 3
-lto = "thin"
-codegen-units = 1
-strip = "symbols"
-panic = "abort"
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

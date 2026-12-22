@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rocket-physics",
+    "crates/rocket-catalog",
+    "crates/rocket-sizing",
+    "crates/rocket-aero",
+    "crates/rocket-cfd",
+    "crates/rocket-wasm",
+    "crates/rocket-cli",
+    "src-tauri",
+]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true

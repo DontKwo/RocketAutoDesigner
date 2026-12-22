@@ -3,7 +3,7 @@ frameworks = ["tauri"]
 id_pattern = "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"
 
 [registries]
-tooltips = "src/src/config/tooltipRegistry.ts"
+tooltips = "ui/src/config/tooltipRegistry.ts"
 
 [tests]
 ui_globs = ["tests/ui/**"]
@@ -12,3 +12,12 @@ exhaustive_state_max = 8
 ordered_triples_max_actions = 6
 max_cases_per_context = 5000
 seed = 1234
+
+[waivers]
+"confirm.cancel" = "Shared ConfirmDialog primitive rendered via @dontkwo/astryx-ui"
+"confirm.accept" = "Shared ConfirmDialog primitive rendered via @dontkwo/astryx-ui"
+"dialog.close" = "Shared MaskRevealDialog close control tested via Playwright Escape and dialog dismissal"
+"more.toggle" = "Shared MoreOptionsMenu disclosure tested in Playwright header checks"
+"numeric.input" = "Shared NumericField primitive bound dynamically across all view controls"
+"dropzone.file_input" = "Shared StyledFilePicker primitive for STL/OBJ/PLY/ORK upload"
+"main.toggle_theme" = "Shared ThemeToggle control exercised in Playwright dark/light checks"

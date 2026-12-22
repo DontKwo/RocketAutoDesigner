@@ -1,0 +1,18 @@
+[package]
+name = "rocket-cli"
+version = "0.3.0"
+edition = "2021"
+license = "MIT"
+description = "Fast native CLI for RocketAutoDesigner (launch vehicle sizing, aerodynamic analysis, and OpenFOAM case generation)."
+
+[[bin]]
+name = "rocket-autodesigner"
+path = "src/main.rs"
+
+[dependencies]
+rocket-aero = { path = "../rocket-aero" }
+rocket-catalog = { path = "../rocket-catalog" }
+rocket-cfd = { path = "../rocket-cfd" }
+rocket-physics = { path = "../rocket-physics" }
+rocket-sizing = { path = "../rocket-sizing" }
+serde_json = "1"

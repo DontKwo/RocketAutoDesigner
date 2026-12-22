@@ -1,0 +1,17 @@
+[package]
+name = "rocket-cfd"
+version = "0.3.0"
+edition = "2021"
+license = "MIT"
+description = "OpenFOAM v2412/Foundation case generator, ZIP bundler, results parser, TACC SLURM scripts, and local WSL/Docker runner."
+
+[dependencies]
+base64 = "0.22"
+regex = "1"
+rocket-aero = { path = "../rocket-aero" }
+rocket-catalog = { path = "../rocket-catalog" }
+rocket-physics = { path = "../rocket-physics" }
+rocket-sizing = { path = "../rocket-sizing" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }

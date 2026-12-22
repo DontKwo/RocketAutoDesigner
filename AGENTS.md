@@ -4,14 +4,15 @@ Operational invariants and architecture summary for `RocketSizer`.
 
 ## Architecture
 
-- **Rust Core & Local HTTP Host (`src-tauri/`)**: Launch vehicle sizing, staging mass balances, 2-DOF gravity-turn trajectory integration, structural hoop/buckling checks, 2D nozzle circle packing, and TRANSCOST/PCEC cost modeling exposed via embedded loopback server in [main.rs](src-tauri/src/main.rs). Supports `--self-test` and `--no-browser`.
-- **Frontend UI (`src/`)**: React 19, TypeScript, Vite, Tailwind CSS, TanStack Table v8, and Recharts. Prebuilt assets under `src/dist/` are embedded into the Rust executable at compile time.
+- **Rust Core Crates (`crates/rocket-*`)**: `rocket-physics`, `rocket-catalog` (embedded verified catalogs), `rocket-sizing` (staging/trajectory/cost/packing), `rocket-aero` (3D surface panels, Modified-Newtonian Cp, Barrowman/DATCOM, CAD/ORK import), `rocket-cfd` (OpenFOAM ESI/Foundation case builder & residual parser), `rocket-wasm`, and `rocket-cli` (`rocket-autodesigner`).
+- **Desktop Host (`src-tauri/`)**: Tauri v2 + embedded loopback HTTP API (`server.rs`) for `rocket_sizer_desktop`. Supports `--self-test`, `--mode cfd`, and `--headless-server`.
+- **Frontend UI (`ui/`)**: Astryx React 19, TypeScript, StyleX, Vite, and Three.js. Compiled desktop/web bundle built in `ui/dist/` and WebAssembly worker in `target/wasm-pkg/`.
 - **Heritage Data (`data/`)**: Verified JSON catalogs under `data/vehicles/`, `data/engines/`, and `data/citations/`.
 
 ## Verification Commands
 
-- Rust core tests & self-test: `cargo test --manifest-path src-tauri/Cargo.toml`
-- Frontend TypeScript check & desktop bundle: `cd src && npx tsc --noEmit && npm run build:desktop`
+- Rust workspace tests & self-test: `cargo test --workspace --release` and `rocket-autodesigner --self-test`
+- Frontend TypeScript check & build: `npm --prefix ui run build && npm --prefix ui test`
 - Strict lint & link check: `ai_linter.py . --level strict --full` and `link_checker.py .`
 
 ## Coding & Documentation Rules

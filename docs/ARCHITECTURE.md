@@ -38,37 +38,32 @@ RocketSizer is an aerospace engineering workstation for rapid launch vehicle arc
 
 ## 2. System Architecture & Tech Stack
 
-The desktop build is a single Rust binary. It serves the embedded UI over HTTP on 127.0.0.1 and opens it in an app-mode window of the installed Chromium-based browser. It does not use the Tauri runtime; the `src-tauri` folder name and the `#[tauri::command]` attributes are historical and the attribute expands to nothing.
+The desktop build compiles a workspace of focused Rust crates (`rocket-physics`, `rocket-catalog`, `rocket-sizing`, `rocket-aero`, `rocket-cfd`, `rocket-wasm`, and `rocket-cli`) plus a native Tauri v2 desktop host (`src-tauri`) with an embedded loopback HTTP API (`server.rs`) for headless and browser fallback modes.
 
 ```
 +---------------------------------------------------------------------------------+
-|                                Tauri v2 Shell                                   |
+|                   Tauri v2 Native Shell / WebAssembly Worker                    |
 +---------------------------------------------------------------------------------+
-|  React 19 / TypeScript 5 Frontend                                               |
-|  - UI Primitives: Tailwind CSS, Radix UI / shadcn/ui, Lucide Icons              |
-|  - Virtual Data Grids: TanStack Table v8 + TanStack Virtual                     |
-|  - Visualizers: Native SVG with Pan/Zoom, Canvas 2D engine base renderer       |
-|  - Analytical Plots: Recharts / Plotly.js for sensitivity curves and Pareto     |
+|  Astryx React 19 / TypeScript 5 + StyleX Frontend (`ui/`)                       |
+|  - Workspaces: Optimize, Studio, Aero & CFD, Heritage, Scale & Trade            |
+|  - 3D Viewport: Three.js WebGL surface meshes with Modified-Newtonian Cp        |
+|  - Visualizers: Calibrated SVG schematics, nozzle base layouts, SVG charts      |
 |  - Presentation Layer: Metric <-> Imperial dynamic unit converter               |
 +---------------------------------------+-----------------------------------------+
-                                        | Tauri IPC (Binary Serde Protocol)
+                                        | JSON Dispatch (IPC / HTTP / WASM)
 +---------------------------------------+-----------------------------------------+
-|  Rust Numerical Core (rocket_sizer_core)                                        |
-|  - Combinatorial Optimizer & Pareto Frontier Solver                             |
-|  - Multistage Ascent Event Simulator (Fairing, Max-Q, G-Throttle)               |
-|  - Multi-Mode Booster Reusability Allocator (RTLS, ASDS, Parachute)             |
-|  - Pressure Vessel Hoop Stress & Material Buckling Solver                       |
-|  - Concentric Circle-Packing & TVC Clearance Geometry Engine                   |
-|  - Parametric Cost Model (TRANSCOST / NASA PCEC)                                |
-|  - Serde In-Memory Data Store for Heritage Vehicles & Engines                   |
+|  Unified Rust Workspace (`crates/rocket-*`)                                     |
+|  - rocket-physics & rocket-catalog: ISA atmosphere, gas dynamics, verified data |
+|  - rocket-sizing: Multistage optimizer, 2-DOF ascent, hoop/buckling, cost       |
+|  - rocket-aero: Surface-of-revolution panels, Barrowman/DATCOM, CAD/ORK import  |
+|  - rocket-cfd: OpenFOAM ESI v2412 & Foundation v12 case ZIP builder & parser    |
 +---------------------------------------------------------------------------------+
 ```
 
 ### 2.1 Technology Rationale
-- **Tauri v2 + Rust**: Standalone native desktop binary without Chromium overhead (15 MB executable, under 60 MB idle RAM). Rust executes multi-variable combinatorial sizing loops and geometry packing checks across 100,000 combinations in under 50 milliseconds.
-- **React 19 + TypeScript**: Strong component typing, component state management, and virtualized rendering of large data tables without UI lag.
-- **TanStack Table v8**: Powers advanced multi-column sorting, custom range/text filters, column pinning, and dynamic visibility toggles across 50+ data attributes.
-- **Pure SVG Visualizers**: Crisp rendering at all zoom levels on 4K monitors, printable vector outputs, and straightforward DOM export to standalone `.svg` or high-resolution `.png`.
+- **Tauri v2 + Rust Workspace**: Compact native binary without Chromium bloat. Rust executes combinatorial sizing sweeps, base packing geometry checks, and OpenFOAM surface generation in milliseconds.
+- **Astryx React 19 + StyleX (`ui/`)**: Shared token system across dark and light themes, wheel-safe numeric inputs, Fitts-compliant touch targets, and responsive layouts.
+- **Three.js + Pure SVG Visualizers**: Interactive 3D Cp surface shading alongside printable crisp orthographic and trajectory SVG diagrams.
 
 ## 3. Data Provenance & Heritage Schemas
 

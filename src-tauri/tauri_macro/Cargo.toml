@@ -1,8 +1,0 @@
-[package]
-name = "tauri_macro"
-version = "0.2.0"
-edition = "2021"
-
-[lib]
-proc-macro = true
-path = "src/lib.rs"

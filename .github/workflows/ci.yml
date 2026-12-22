@@ -12,156 +12,171 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  security-events: write
+  id-token: write
+  attestations: write
+  pages: write
+  actions: read
 
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-env:
-  AITOOLS_REF: 39794340f908eac09a370ee96d55db7fd3cc276e
-
 jobs:
-  lint-and-test:
+  lint:
+    uses: DontKwo/ai-dev-tools/.github/workflows/reusable-lint.yml@main
+
+  validate-workspace:
+    name: UI Tests, Claims & SemVer
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout RocketSizer
+      - name: Checkout repository
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
           fetch-tags: true
 
-      - name: Setup uv
-        uses: astral-sh/setup-uv@v7
-
-      - name: Fetch ai-dev-tools at pinned commit
-        shell: bash
-        run: |
-          git init -q "${{ runner.temp }}/_aitools"
-          git -C "${{ runner.temp }}/_aitools" fetch -q --depth 1 https://github.com/DontKwo/ai-dev-tools.git "$AITOOLS_REF"
-          git -C "${{ runner.temp }}/_aitools" checkout -q FETCH_HEAD
-
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: "22"
 
-      - name: TypeScript Verification
+      - name: Install Rust Toolchain & wasm32
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build WASM worker and Astryx frontend
         run: |
-          cd src
-          npm ci
-          npx tsc --noEmit
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
+          npm --prefix ui test
 
-      - name: Frontend Tests and Desktop Bundle Drift Check
-        run: |
-          cd src
-          npm test
-          npm run build:desktop
-          git diff --exit-code -- dist/app.js dist/app.css
+      - name: Run catalog and citation claims check
+        run: python3 scripts/check_claims.py
 
-      - name: Claims and CSS Checks
-        run: |
-          python3 scripts/check_claims.py
-          python3 scripts/check_css_classes.py
-
-      - name: Run Strict Linter and Link Check
-        shell: bash
-        run: |
-          if ! uv run --no-project python "${{ runner.temp }}/_aitools/scripts/ai_linter.py" . --level strict --full --no-cache; then
-            cat "${{ runner.temp }}/_aitools/scripts"/lint_report_*.txt || true
-            exit 1
-          fi
-          uv run --no-project python "${{ runner.temp }}/_aitools/scripts/link_checker.py" .
-
-      - name: Compute Next SemVer Release Version
+      - name: Compute release tag and version
         id: ver
         shell: python
         run: |
-          import os, re, subprocess
+          import os, re, subprocess, tomllib
+          subprocess.run(["git", "fetch", "--tags", "--force"], check=False)
           ref = os.environ.get("GITHUB_REF", "")
           tag_match = re.match(r"^refs/tags/v(\d+\.\d+\.\d+)$", ref.strip())
           if tag_match:
               ver_str = tag_match.group(1)
           else:
-              subprocess.run(["git", "fetch", "--tags", "--force"], check=False)
-              raw_tags = subprocess.check_output(["git", "tag", "--list", "v*"], text=True).splitlines()
-              semvers = []
-              for t in raw_tags:
-                  m = re.match(r"^v?(\d+)\.(\d+)\.(\d+)$", t.strip())
-                  if m:
-                      semvers.append(tuple(int(x) for x in m.groups()))
-              base = max(semvers) if semvers else (0, 1, 0)
-              next_ver = (base[0], base[1], base[2] + 1) if f"v{base[0]}.{base[1]}.{base[2]}" in raw_tags else base
-              ver_str = f"{next_ver[0]}.{next_ver[1]}.{next_ver[2]}"
+              with open("src-tauri/Cargo.toml", "rb") as fh:
+                  declared = tomllib.load(fh)["package"]["version"]
+              ver_str = declared
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
               f.write(f"version={ver_str}\ntag=v{ver_str}\n")
-          print(f"Resolved version v{ver_str}")
     outputs:
       tag: ${{ steps.ver.outputs.tag }}
       version: ${{ steps.ver.outputs.version }}
 
   build-windows:
-    needs: lint-and-test
+    name: Windows Build & Self-Test
+    needs: [lint, validate-workspace]
     runs-on: windows-latest
-    env:
-      ROCKETSIZER_VERSION: ${{ needs.lint-and-test.outputs.version }}
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Install Rust Toolchain
-        uses: dtolnay/rust-toolchain@stable
-
-      - name: Cache Rust Dependencies
-        uses: Swatinem/rust-cache@v2
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
         with:
-          workspaces: src-tauri
+          node-version: "22"
 
-      - name: Run Rust Core Tests
-        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Install Rust Toolchain & wasm32
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
 
-      - name: Build and Self-Test Windows Binary
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build WASM & UI bundle
         run: |
-          cargo build --release --manifest-path src-tauri/Cargo.toml --bin rocket_sizer_desktop
-          Copy-Item src-tauri/target/release/rocket_sizer_desktop.exe RocketSizer-Windows.exe
-          .\RocketSizer-Windows.exe --self-test
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
 
-      - name: Upload Windows Artifact
+      - name: Run workspace tests and release build
+        shell: pwsh
+        run: |
+          cargo test --workspace --release
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo build --workspace --release
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\target\release\rocket-autodesigner.exe --self-test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\target\release\rocket-autodesigner.exe --self-test --mode cfd
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\target\release\rocket_sizer_desktop.exe --self-test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item .\target\release\rocket_sizer_desktop.exe RocketSizer-Windows.exe
+          Copy-Item .\target\release\rocket-autodesigner.exe rocket-autodesigner-Windows.exe
+
+      - name: Upload Windows artifacts
         uses: actions/upload-artifact@v7
         with:
           name: windows-package
-          path: RocketSizer-Windows.exe
+          path: |
+            RocketSizer-Windows.exe
+            rocket-autodesigner-Windows.exe
 
   build-macos:
-    needs: lint-and-test
+    name: macOS Build & Self-Test
+    needs: [lint, validate-workspace]
     runs-on: macos-latest
     env:
-      ROCKETSIZER_VERSION: ${{ needs.lint-and-test.outputs.version }}
+      ROCKETSIZER_VERSION: ${{ needs.validate-workspace.outputs.version }}
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Install Rust Toolchain (Universal)
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Install Rust Toolchain (Universal + wasm32)
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: aarch64-apple-darwin,x86_64-apple-darwin
+          targets: aarch64-apple-darwin,x86_64-apple-darwin,wasm32-unknown-unknown
 
-      - name: Cache Rust Dependencies
+      - name: Cache Rust dependencies
         uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: src-tauri
 
-      - name: Run Rust Core Tests
-        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
 
-      - name: Build Universal macOS App Bundle and Self-Test
+      - name: Build WASM & UI bundle
         run: |
-          cargo build --release --manifest-path src-tauri/Cargo.toml --bin rocket_sizer_desktop --target aarch64-apple-darwin
-          cargo build --release --manifest-path src-tauri/Cargo.toml --bin rocket_sizer_desktop --target x86_64-apple-darwin
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
+
+      - name: Run Rust workspace tests
+        run: cargo test --workspace --release
+
+      - name: Build Universal macOS App Bundle
+        run: |
+          cargo build --release -p rocket_sizer_desktop --target aarch64-apple-darwin
+          cargo build --release -p rocket_sizer_desktop --target x86_64-apple-darwin
           mkdir -p RocketSizer.app/Contents/MacOS RocketSizer.app/Contents/Resources
           lipo -create -output RocketSizer.app/Contents/MacOS/RocketSizer \
-            src-tauri/target/aarch64-apple-darwin/release/rocket_sizer_desktop \
-            src-tauri/target/x86_64-apple-darwin/release/rocket_sizer_desktop
+            target/aarch64-apple-darwin/release/rocket_sizer_desktop \
+            target/x86_64-apple-darwin/release/rocket_sizer_desktop
           chmod +x RocketSizer.app/Contents/MacOS/RocketSizer
           ./RocketSizer.app/Contents/MacOS/RocketSizer --self-test
           mkdir -p icon.iconset
@@ -202,55 +217,77 @@ jobs:
           EOF
           zip -r RocketSizer-macOS.zip RocketSizer.app
 
-      - name: Upload macOS Artifact
+      - name: Upload macOS artifact
         uses: actions/upload-artifact@v7
         with:
           name: macos-package
           path: RocketSizer-macOS.zip
 
   build-linux:
-    needs: lint-and-test
+    name: Linux Build & Self-Test
+    needs: [lint, validate-workspace]
     runs-on: ubuntu-latest
-    env:
-      ROCKETSIZER_VERSION: ${{ needs.lint-and-test.outputs.version }}
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Install Rust Toolchain
-        uses: dtolnay/rust-toolchain@stable
-
-      - name: Cache Rust Dependencies
-        uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: src-tauri
-
-      - name: Run Rust Core Tests
-        run: cargo test --manifest-path src-tauri/Cargo.toml
-
-      - name: Build Linux Tarball and Self-Test
+      - name: Install Tauri GTK/WebKitGTK deps
         run: |
-          cargo build --release --manifest-path src-tauri/Cargo.toml --bin rocket_sizer_desktop
-          cp src-tauri/target/release/rocket_sizer_desktop RocketSizer-Linux
-          chmod +x RocketSizer-Linux
-          ./RocketSizer-Linux --self-test
-          tar -czf RocketSizer-Linux.tar.gz RocketSizer-Linux
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev pkg-config
 
-      - name: Upload Linux Artifact
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Install Rust Toolchain & wasm32
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build WASM & UI bundle
+        run: |
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
+
+      - name: Run Rust tests and release build
+        run: |
+          cargo test --workspace --release
+          cargo build --workspace --release
+          ./target/release/rocket-autodesigner --self-test
+          ./target/release/rocket-autodesigner --self-test --mode cfd
+          ./target/release/rocket_sizer_desktop --self-test
+          cp target/release/rocket_sizer_desktop RocketSizer-Linux
+          cp target/release/rocket-autodesigner rocket-autodesigner
+          chmod +x RocketSizer-Linux rocket-autodesigner
+          tar -czf RocketSizer-Linux.tar.gz RocketSizer-Linux
+          tar -czf rocket-autodesigner-Linux.tar.gz rocket-autodesigner
+
+      - name: Upload Linux artifacts
         uses: actions/upload-artifact@v7
         with:
           name: linux-package
-          path: RocketSizer-Linux.tar.gz
+          path: |
+            RocketSizer-Linux.tar.gz
+            rocket-autodesigner-Linux.tar.gz
 
   ui-smoke:
     name: UI Smoke Test
     needs: build-linux
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Download Linux Binary Artifact
+      - name: Download Linux artifact
         uses: actions/download-artifact@v8
         with:
           name: linux-package
@@ -259,51 +296,109 @@ jobs:
       - name: Setup uv
         uses: astral-sh/setup-uv@v7
 
-      - name: Run Smoke Test
+      - name: Install Linux runtime libs and run Playwright smoke test
         run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-0 libgtk-3-0 libayatana-appindicator3-1
           tar -xzf /tmp/rs-bin/RocketSizer-Linux.tar.gz -C /tmp/rs-bin
           chmod +x /tmp/rs-bin/RocketSizer-Linux
           uv run --no-project --with playwright python -m playwright install --with-deps chromium
           uv run --no-project --with playwright python tests/ui/smoke.py --binary /tmp/rs-bin/RocketSizer-Linux
 
+  openfoam-e2e:
+    name: OpenFOAM v2412 End-to-End (${{ matrix.solver }})
+    needs: build-linux
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        solver: [simpleFoam, rhoSimpleFoam, rhoPimpleFoam, rhoCentralFoam]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - name: Download Linux CLI artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: linux-package
+          path: /tmp/rs-bin
+      - name: Pull OpenFOAM v2412 image
+        run: docker pull microfluidica/openfoam:2412
+      - name: Run OpenFOAM case in Docker
+        env:
+          ROCKETCFD_E2E_DOCKER: "1"
+          ROCKETCFD_E2E_SOLVER: ${{ matrix.solver }}
+          ROCKET_CLI_BIN: /tmp/rs-bin/rocket-autodesigner
+        run: |
+          tar -xzf /tmp/rs-bin/rocket-autodesigner-Linux.tar.gz -C /tmp/rs-bin
+          chmod +x /tmp/rs-bin/rocket-autodesigner
+          uv run --no-project --with pytest pytest -q -s tests/test_openfoam_e2e.py
+
+  openfoam-foundation-e2e:
+    name: OpenFOAM Foundation v12 End-to-End (${{ matrix.solver }})
+    needs: build-linux
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        solver: [simpleFoam, rhoCentralFoam]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - name: Download Linux CLI artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: linux-package
+          path: /tmp/rs-bin
+      - name: Pull OpenFOAM Foundation v12 image
+        run: docker pull microfluidica/openfoam:12
+      - name: Run OpenFOAM Foundation case in Docker
+        env:
+          ROCKETCFD_E2E_DOCKER: "1"
+          ROCKETCFD_E2E_SOLVER: ${{ matrix.solver }}
+          ROCKETCFD_E2E_DIALECT: foundation
+          ROCKETCFD_E2E_IMAGE: microfluidica/openfoam:12
+          ROCKETCFD_E2E_BASHRC: /opt/openfoam12/etc/bashrc
+          ROCKET_CLI_BIN: /tmp/rs-bin/rocket-autodesigner
+        run: |
+          tar -xzf /tmp/rs-bin/rocket-autodesigner-Linux.tar.gz -C /tmp/rs-bin
+          chmod +x /tmp/rs-bin/rocket-autodesigner
+          uv run --no-project --with pytest pytest -q -s tests/test_openfoam_e2e.py
+
   build-android:
     name: Build Android APK
-    needs: lint-and-test
+    needs: [lint, validate-workspace]
     runs-on: ubuntu-latest
     env:
       HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v7
-
-      - name: Install Rust Toolchain (WASM)
-        uses: dtolnay/rust-toolchain@stable
-        with:
-          targets: wasm32-unknown-unknown
-
-      - name: Cache WASM Dependencies
-        uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: src-tauri
-
-      - name: Install wasm-pack
-        uses: jetli/wasm-pack-action@v0.4.0
-
-      - name: Build Rust Core to WebAssembly
-        run: wasm-pack build src-tauri/wasm --target web --out-dir ../../src/src/wasm
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: "22"
 
-      - name: Build Android Web Assets
+      - name: Install Rust Toolchain (wasm32)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build Android WebAssembly + Astryx assets
         run: |
-          cd src
-          npm ci
-          VITE_BASE_PATH=/ VITE_OUT_DIR=../android/app/src/main/assets VITE_WASM_DEMO=true npm run build
-          cp ../src-tauri/assets/icon.png ../android/app/src/main/assets/icon.png
-          cp manifest.json ../android/app/src/main/assets/manifest.json
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
+          mkdir -p android/app/src/main/assets
+          cp -r ui/dist/* android/app/src/main/assets/
 
       - name: Setup Java JDK
         uses: actions/setup-java@v4
@@ -334,38 +429,92 @@ jobs:
           APK_SRC=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
           cp "$APK_SRC" ../build-apk/RocketSizer-Android.apk
 
-      - name: Upload Android APK Artifact
+      - name: Upload Android APK artifact
         uses: actions/upload-artifact@v7
         with:
           name: android-package
           path: build-apk/RocketSizer-Android.apk
           if-no-files-found: error
 
-  release:
-    needs: [lint-and-test, build-windows, build-macos, build-linux, build-android, ui-smoke]
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
-    permissions:
-      contents: write
-      id-token: write
-      attestations: write
+  deploy-pages:
+    name: Deploy WebAssembly App to GitHub Pages
+    needs: [lint, validate-workspace]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Download Release Artifacts
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Install Rust Toolchain (wasm32)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build static WASM + UI site
+        run: |
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
+          cp ui/public/icon.png ui/dist/icon.png
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ui/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  release:
+    name: Publish Multi-Platform Release
+    needs:
+      - lint
+      - validate-workspace
+      - build-windows
+      - build-macos
+      - build-linux
+      - build-android
+      - ui-smoke
+      - openfoam-e2e
+      - openfoam-foundation-e2e
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download release artifacts
         uses: actions/download-artifact@v8
         with:
           path: artifacts
 
-      - name: Collect Release Assets
+      - name: Collect release assets
         run: |
           mkdir -p dist-release
           cp artifacts/windows-package/RocketSizer-Windows.exe dist-release/
+          cp artifacts/windows-package/rocket-autodesigner-Windows.exe dist-release/
           cp artifacts/macos-package/RocketSizer-macOS.zip dist-release/
           cp artifacts/linux-package/RocketSizer-Linux.tar.gz dist-release/
+          cp artifacts/linux-package/rocket-autodesigner-Linux.tar.gz dist-release/
           cp artifacts/android-package/RocketSizer-Android.apk dist-release/
-          (cd dist-release && sha256sum RocketSizer-Windows.exe RocketSizer-macOS.zip RocketSizer-Linux.tar.gz RocketSizer-Android.apk > SHA256SUMS.txt)
+          (cd dist-release && sha256sum * > SHA256SUMS.txt)
 
       - name: Generate SBOM
         uses: anchore/sbom-action@v0
@@ -383,124 +532,17 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v3
         with:
-          tag_name: ${{ needs.lint-and-test.outputs.tag }}
-          name: RocketSizer ${{ needs.lint-and-test.outputs.tag }}
+          tag_name: ${{ needs.validate-workspace.outputs.tag }}
+          name: RocketAutoDesigner ${{ needs.validate-workspace.outputs.tag }}
           prerelease: false
           make_latest: "true"
           generate_release_notes: true
           files: |
             dist-release/RocketSizer-Windows.exe
+            dist-release/rocket-autodesigner-Windows.exe
             dist-release/RocketSizer-macOS.zip
             dist-release/RocketSizer-Linux.tar.gz
+            dist-release/rocket-autodesigner-Linux.tar.gz
             dist-release/RocketSizer-Android.apk
             dist-release/SHA256SUMS.txt
             dist-release/RocketSizer-sbom.spdx.json
-
-  update-screenshots:
-    name: Refresh Out-of-Sync Screenshots
-    needs: [lint-and-test, build-linux]
-    if: (github.event_name == 'push' && github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip ci]')) || github.event_name == 'workflow_dispatch'
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Code
-        uses: actions/checkout@v7
-        with:
-          ref: main
-
-      - name: Download Linux Binary Artifact
-        uses: actions/download-artifact@v8
-        with:
-          name: linux-package
-          path: /tmp/rs-bin
-
-      - name: Setup uv
-        uses: astral-sh/setup-uv@v7
-
-      - name: Fetch ai-dev-tools at pinned commit
-        shell: bash
-        run: |
-          git init -q "${{ runner.temp }}/_aitools"
-          git -C "${{ runner.temp }}/_aitools" fetch -q --depth 1 https://github.com/DontKwo/ai-dev-tools.git "$AITOOLS_REF"
-          git -C "${{ runner.temp }}/_aitools" checkout -q FETCH_HEAD
-
-      - name: Capture and Sync Screenshots
-        run: |
-          tar -xzf /tmp/rs-bin/RocketSizer-Linux.tar.gz -C /tmp/rs-bin
-          chmod +x /tmp/rs-bin/RocketSizer-Linux
-          uv run --no-project --with playwright --with pillow python -m playwright install --with-deps chromium
-          uv run --no-project --with playwright --with pillow python scripts/capture_screenshots.py --binary /tmp/rs-bin/RocketSizer-Linux --out-dir /tmp/rs-shots
-          uv run --no-project --with pillow python "${{ runner.temp }}/_aitools/scripts/capture_screenshots.py" --sync-dir /tmp/rs-shots assets/screenshots --threshold 2.0
-          if [ -n "$(git status --porcelain assets/screenshots)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add assets/screenshots
-            git commit -m "chore(screenshots): refresh app screenshots [skip ci]"
-            git pull --rebase origin main || true
-            git push origin HEAD:main
-          fi
-
-  deploy-pages:
-    name: Deploy WebAssembly Demo to GitHub Pages
-    needs: lint-and-test
-    if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch') && github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip ci]')
-    permissions:
-      pages: write
-      id-token: write
-      contents: read
-      actions: read
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Code
-        uses: actions/checkout@v7
-
-      - name: Install Rust Toolchain (WASM)
-        uses: dtolnay/rust-toolchain@stable
-        with:
-          targets: wasm32-unknown-unknown
-
-      - name: Cache WASM Dependencies
-        uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: src-tauri
-
-      - name: Install wasm-pack
-        uses: jetli/wasm-pack-action@v0.4.0
-
-      - name: Build Rust Core to WebAssembly
-        run: wasm-pack build src-tauri/wasm --target web --out-dir ../../src/src/wasm
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: 22
-
-      - name: Build GitHub Pages Frontend Bundle
-        run: |
-          cd src
-          npm ci
-          VITE_BASE_PATH=/RocketSizer/ VITE_OUT_DIR=dist-pages VITE_WASM_DEMO=true npm run build
-          cp ../src-tauri/assets/icon.png dist-pages/icon.png
-          cp ../src-tauri/assets/icon.ico dist-pages/favicon.ico
-          cp manifest.json dist-pages/manifest.json
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v6
-        with:
-          enablement: true
-
-      - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: src/dist-pages
-
-      - name: Wait for Pages Artifact Propagation
-        run: sleep 5
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5

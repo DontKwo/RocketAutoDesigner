@@ -25,10 +25,11 @@ src-tauri/target/
 node_modules/
 **/node_modules/
 dist/
-!src/dist/
-!src/dist/**
-src/dist-pages/
-src/src/wasm/
+**/dist/
+target/
+**/target/
+wasm-pkg/
+**/wasm-pkg/
 android/.gradle/
 android/build/
 android/app/build/
