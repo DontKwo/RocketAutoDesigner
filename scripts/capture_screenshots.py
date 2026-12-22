@@ -1,4 +1,4 @@
-"""Capture crisp 1440x900 UI screenshots for RocketSizer."""
+"""Capture crisp 1280x800, light-mode, and 360x780 UI screenshots for RocketAutoDesigner."""
 
 from __future__ import annotations
 
@@ -13,8 +13,8 @@ from playwright.sync_api import sync_playwright
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 SEARCH_DONE = (
-    "() => { const t = document.body.innerText; "
-    "return !t.includes('Searching') && /[1-9][0-9]* feasible of [1-9][0-9]* evaluated/.test(t); }"
+    "() => document.body.innerText.includes('Evaluated Combinations') "
+    "&& !document.body.innerText.includes('Searching...')"
 )
 
 
@@ -23,12 +23,12 @@ def _find_binary(explicit: Path | None) -> Path:
         resolved = explicit.expanduser().resolve()
         if resolved.is_file():
             return resolved
-        raise FileNotFoundError(f"RocketSizer binary not found at {resolved}")
+        raise FileNotFoundError(f"RocketAutoDesigner binary not found at {resolved}")
     candidates = [
-        REPO_DIR / "src-tauri" / "target" / "release" / "rocket_sizer_desktop.exe",
-        REPO_DIR / "src-tauri" / "target" / "release" / "rocket_sizer_desktop",
-        REPO_DIR / "src-tauri" / "target" / "debug" / "rocket_sizer_desktop.exe",
-        REPO_DIR / "src-tauri" / "target" / "debug" / "rocket_sizer_desktop",
+        REPO_DIR / "target" / "release" / "rocket_sizer_desktop.exe",
+        REPO_DIR / "target" / "release" / "rocket_sizer_desktop",
+        REPO_DIR / "target" / "debug" / "rocket_sizer_desktop.exe",
+        REPO_DIR / "target" / "debug" / "rocket_sizer_desktop",
     ]
     for candidate in candidates:
         if candidate.is_file():
@@ -59,38 +59,55 @@ def start_headless_server(binary: Path) -> tuple[subprocess.Popen[str], str]:
         if line.startswith("READY "):
             return proc, line.split(" ", 1)[1].strip().rstrip("/")
     proc.terminate()
-    raise RuntimeError("RocketSizer headless server failed to emit READY URL.")
+    raise RuntimeError("RocketAutoDesigner headless server failed to emit READY URL.")
 
 
 def capture_screenshots(out_dir: Path, binary: Path) -> None:
-    """Launch headless RocketSizer desktop backend and capture viewport screenshots."""
+    """Launch headless RocketAutoDesigner backend and capture multi-viewport screenshots."""
     out_resolved = out_dir.expanduser().resolve()
     out_resolved.mkdir(parents=True, exist_ok=True)
     proc, url = start_headless_server(binary)
     try:
         with sync_playwright() as pw:
             browser = launch_browser(pw)
-            context = browser.new_context(viewport={"width": 1440, "height": 900}, device_scale_factor=1)
-            page = context.new_page()
-            page.add_init_script("localStorage.setItem('rocketsizer.unit_system','metric')")
-            page.goto(url, wait_until="networkidle")
-            page.wait_for_selector("#opt\\.run_search_btn", timeout=25000)
+            ctx = browser.new_context(viewport={"width": 1280, "height": 800}, device_scale_factor=1)
+            page = ctx.new_page()
+            page.goto(url, wait_until="domcontentloaded")
+            page.wait_for_selector("[data-testid='opt.run_search']", timeout=25000)
+            page.click("[data-testid='opt.run_search']")
             page.wait_for_function(SEARCH_DONE, timeout=180000)
+            page.wait_for_timeout(600)
+            page.screenshot(path=str(out_resolved / "01_optimize.png"), full_page=False)
+
+            page.click("[id='nav.studio']")
             page.wait_for_timeout(900)
-            page.screenshot(path=str(out_resolved / "01_main.png"), full_page=False)
+            page.screenshot(path=str(out_resolved / "02_studio.png"), full_page=False)
 
-            page.locator("header button", has_text="Single Config Evaluator").click()
-            page.wait_for_timeout(1200)
-            page.screenshot(path=str(out_resolved / "02_sizing_studio.png"), full_page=False)
+            page.click("[id='nav.cfd']")
+            page.wait_for_timeout(1400)
+            page.screenshot(path=str(out_resolved / "03_aero_cfd.png"), full_page=False)
 
-            page.locator("header button", has_text="Heritage Vehicles").click()
-            page.wait_for_timeout(2000)
-            page.screenshot(path=str(out_resolved / "03_heritage_vehicles.png"), full_page=False)
+            page.click("[id='nav.heritage']")
+            page.wait_for_timeout(900)
+            page.screenshot(path=str(out_resolved / "04_heritage.png"), full_page=False)
 
-            page.locator("header button", has_text="Heritage Engines").click()
-            page.wait_for_timeout(2000)
-            page.screenshot(path=str(out_resolved / "04_heritage_engines.png"), full_page=False)
-            context.close()
+            page.click("[id='nav.trade']")
+            page.wait_for_timeout(900)
+            page.screenshot(path=str(out_resolved / "05_scale_trade.png"), full_page=False)
+
+            page.click("[id='nav.cfd']")
+            page.click("[data-testid='main.toggle_theme']")
+            page.wait_for_timeout(600)
+            page.screenshot(path=str(out_resolved / "06_aero_cfd_light.png"), full_page=False)
+            ctx.close()
+
+            mob_ctx = browser.new_context(viewport={"width": 360, "height": 780}, device_scale_factor=1)
+            mob_page = mob_ctx.new_page()
+            mob_page.goto(url, wait_until="domcontentloaded")
+            mob_page.wait_for_selector("[data-testid='opt.run_search']", timeout=25000)
+            mob_page.wait_for_timeout(700)
+            mob_page.screenshot(path=str(out_resolved / "07_mobile_dark.png"), full_page=False)
+            mob_ctx.close()
             browser.close()
     finally:
         proc.terminate()
@@ -101,7 +118,8 @@ def capture_screenshots(out_dir: Path, binary: Path) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Capture RocketSizer desktop UI screenshots.")
+    """Parse CLI args and write visual verification screenshots."""
+    parser = argparse.ArgumentParser(description="Capture RocketAutoDesigner desktop UI screenshots.")
     parser.add_argument("--out-dir", type=Path, default=REPO_DIR / "assets" / "screenshots")
     parser.add_argument("--binary", type=Path, default=None, help="Path to rocket_sizer_desktop executable")
     args = parser.parse_args()

@@ -1,26 +1,35 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "RocketSizer",
-  "version": "0.2.0",
-  "identifier": "com.rocketsizer.desktop",
+  "productName": "RocketAutoDesigner",
+  "version": "0.3.0",
+  "identifier": "com.dontkwo.rocketautodesigner",
   "build": {
-    "beforeDevCommand": "npm --prefix ../src run dev",
+    "beforeDevCommand": "npm --prefix ../ui run dev",
     "devUrl": "http://localhost:5173",
-    "beforeBuildCommand": "npm --prefix ../src run build",
-    "frontendDist": "../src/dist"
+    "beforeBuildCommand": "npm --prefix ../ui run build",
+    "frontendDist": "../ui/dist"
   },
   "app": {
+    "withGlobalTauri": true,
     "windows": [
       {
-        "title": "RocketSizer",
+        "title": "RocketAutoDesigner",
         "width": 1440,
         "height": 900,
-        "minWidth": 1100,
-        "minHeight": 700
+        "minWidth": 360,
+        "minHeight": 540,
+        "resizable": true
       }
     ],
     "security": {
-      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'"
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:"
     }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "assets/icon.ico",
+      "assets/icon.png"
+    ]
   }
 }

@@ -15,15 +15,18 @@ For building from source or running the benchmark suite, see the [Developer Guid
 
 ## Workspace views and workflows
 
-RocketSizer provides five workspaces plus an in-app **Guide** modal and **Preset** loader in the top header bar.
+RocketAutoDesigner provides five integrated workspaces plus quick guides and unit/currency controls in the top toolbar (`Optimize`, `Studio`, `Aero & CFD`, `Heritage`, and `Scale & Trade`).
 
 ### Top header controls
 
-- Preset selector: Immediately loads verified starting architectures (`Default 2-Stage`, `Falcon 9 Block 5`, `Electron Light`, `Saturn V`, `SLS Block 1`, `Vulcan Centaur VC6L`, `Blue Origin New Glenn`, and `Starship Super Heavy`).
-- Live telemetry pill: Displays GLOW, usable payload, estimated flight cost, and overall constraint feasibility (`FEASIBLE` vs `VIOLATIONS`) in real time.
-- Currency year picker: Adjusts parametric costs and historical launch prices across economic years (FY2010 to FY2026).
-- Unit system toggle: Switches every input, chart, table, and schematic callout between Metric (SI) and Imperial (US) units with zero recalculation lag.
-- Guide button: Opens the built-in Quick Start walkthrough directly inside the application.
+- Disclosure toolbar (`More options`): Holds the verified vehicle preset selector, Metric/Imperial unit toggle, currency inflation year selector (`2026` / `2020`), design JSON saver, Presets Guide, and Orbit Regimes guide.
+- Theme toggle: Switches cleanly between dark and light design-system themes with preserved contrast.
+
+### Aero & CFD workspace
+
+- Parametric geometry & CAD/ORK import: Adjust nosecone (`Tangent Ogive`, `Conic`, `Von Karman`, `LV-Haack`), fin planform, and boattail, click **From Sizer** to project the active launch vehicle stage directly into aero panels, or upload `.stl`, `.obj`, `.ply`, and OpenRocket `.ork` files.
+- 3D Viewport & 2D Orthographic: Inspect Modified-Newtonian $C_p$, axial stations, or wireframe mesh in interactive Three.js, plus orthographic profile SVG drawings.
+- Flight & OpenFOAM setup: Computes Mach, Reynolds, Sutherland viscosity, $y^+$ prism layer thickness, Barrowman $X_{cp}$ / $C_N$, DATCOM $C_{D0}$, and exports runnable OpenFOAM **ESI v2412** or **Foundation v12** `.zip` bundles alongside TACC SLURM scripts and embedded solver residual benchmarks.
 
 ### Optimization search & single config evaluator (Sizing studio)
 

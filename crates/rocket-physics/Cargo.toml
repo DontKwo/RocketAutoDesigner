@@ -1,0 +1,9 @@
+[package]
+name = "rocket-physics"
+version = "0.3.0"
+edition = "2021"
+license = "MIT"
+description = "Unified atmospheric, gas dynamics, and orbital mechanics primitives."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

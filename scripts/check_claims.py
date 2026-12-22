@@ -8,9 +8,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EMBEDDED = ROOT / "src-tauri" / "src" / "core" / "data"
+EMBEDDED = ROOT / "crates" / "rocket-catalog" / "data"
 SPLIT = ROOT / "data"
-COUNT_FILES = ["README.md", "docs/FAQ.md", "docs/USER_GUIDE.md", "src/index.html", "src/dist/index.html"]
+COUNT_FILES = ["README.md", "docs/FAQ.md", "docs/USER_GUIDE.md", "ui/index.html"]
 COUNT_PATTERNS = {"vehicles": r"\b(\d+) launch vehicles\b", "engines": r"\b(\d+) (?:rocket )?engines\b"}
 README_METRIC_KEYS: list[str] = ["structural_mdape_pct", "cost_mdape_pct"]
 Record = dict[str, object]
@@ -23,7 +23,7 @@ def read(rel: str) -> str:
 
 def load_embedded(kind: str) -> dict[str, Record]:
     """Load embedded catalog records keyed by id value."""
-    return {rec["id"]["value"]: rec for rec in json.loads(read(f"src-tauri/src/core/data/{kind}.json"))}
+    return {rec["id"]["value"]: rec for rec in json.loads(read(f"crates/rocket-catalog/data/{kind}.json"))}
 
 
 def check_split(kind: str, embedded: dict[str, Record], write: bool) -> list[str]:

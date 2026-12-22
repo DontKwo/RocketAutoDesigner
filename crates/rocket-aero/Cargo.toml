@@ -1,0 +1,14 @@
+[package]
+name = "rocket-aero"
+version = "0.3.0"
+edition = "2021"
+license = "MIT"
+description = "Aerodynamic panel geometry, STL/OBJ/PLY/ORK importers, Barrowman/DATCOM stability, and solver selection."
+
+[dependencies]
+quick-xml = "0.37"
+rocket-catalog = { path = "../rocket-catalog" }
+rocket-physics = { path = "../rocket-physics" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
