@@ -137,7 +137,7 @@ jobs:
   build-macos:
     name: macOS Build & Self-Test
     needs: [lint, validate-workspace]
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     env:
       ROCKETSIZER_VERSION: ${{ needs.validate-workspace.outputs.version }}
     steps:
