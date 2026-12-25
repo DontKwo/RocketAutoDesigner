@@ -21,7 +21,7 @@ use rocket_physics::{
 use rocket_sizing::api::evaluate_manual_architecture;
 use serde_json::Value;
 
-const GOLDEN_JSON: &str = include_str!("fixtures/rocketcfd_golden.json");
+const GOLDEN_JSON: &str = include_str!("fixtures/aero_cfd_golden.json");
 
 fn golden() -> Value {
     serde_json::from_str(GOLDEN_JSON).expect("golden json parses")
@@ -187,7 +187,7 @@ fn parity_05_validation_tacc_openfoam_export_and_sizer_bridge() {
 
     let tacc_script = generate_slurm_script(
         "rocket_cfd_case",
-        "/scratch/rocketcfd/rocket_cfd_case",
+        "/scratch/rocket_autodesigner/rocket_cfd_case",
         "rhoCentralFoam",
         &TaccSettings {
             host: "ls6.tacc.utexas.edu".to_string(),

@@ -2,7 +2,7 @@
 profile = "strict"
 level = "strict"
 diff_only = true
-ui_evidence = "tests/ui_evidence.json"
+evidence_path = "tests/ui_evidence.json"
 
 [ui]
 frameworks = ["web", "android"]

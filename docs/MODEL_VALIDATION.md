@@ -41,7 +41,7 @@ This document provides mathematical formulations, validation methodologies, hist
 
 ## 1. Executive Summary
 
-RocketSizer implements physics-based, bottom-up engineering models to size multi-stage launch vehicles, estimate structural masses, compute development and flight costs, simulate ascent trajectories, and pack clustered engine bases.
+RocketAutoDesigner implements physics-based, bottom-up engineering models to size multi-stage launch vehicles, estimate structural masses, compute development and flight costs, simulate ascent trajectories, and pack clustered engine bases.
 
 To evaluate numerical accuracy, predictions are compared against published flight figures across all 105 vehicles in the catalog (`docs/validation_metrics.json`) and against the 16-vehicle tuned benchmark fleet:
 - **Full-Catalog Structural Metrics (105 vehicles):** Structural dry mass MAPE is **37.99%** with a Median Absolute Percentage Error (MdAPE) of **27.14%** (P10 to P90 range: **-37.1% to +58.5%**).
@@ -50,7 +50,7 @@ To evaluate numerical accuracy, predictions are compared against published fligh
 - **Tuned 16-Vehicle Benchmark Fleet Fit:** Across the 16 vehicles in `BENCHMARK_VEHICLE_IDS`, in-fit structural dry mass MAPE is **14.47%**, launch cost MAPE is **1.59%**, and DDT&E MAPE is **5.81%**.
 - **Combinatorial Search Performance (Release, Falcon 9 10 t LEO):** Upper-stage caching, base-packing precomputation, booster mass/core-burn bounds, and fast infeasible pruning reduced 2-stage search from **1,104 ms -> 147 ms** (7.5x) and 2.5-stage search from **8,035 ms -> 1,386 ms** (5.8x).
 - **Preset Feasibility:** All 7 built-in vehicle presets (Saturn V, Falcon 9 Block 5, Electron, SLS Block 1, Vulcan Centaur VC6L, New Glenn, and Starship) evaluate as **100% feasible** with zero constraint violations.
-- **Scope Boundary:** RocketSizer is conceptual sizing and trade-study software. It excludes 3D Finite Element Analysis (FEA), 6-DOF closed-loop guidance, and solid grain burn regression geometry. It does not certify flight hardware.
+- **Scope Boundary:** RocketAutoDesigner is conceptual sizing and trade-study software. It excludes 3D Finite Element Analysis (FEA), 6-DOF closed-loop guidance, and solid grain burn regression geometry. It does not certify flight hardware.
 
 ---
 
@@ -323,7 +323,7 @@ To maintain consistency when comparing historical launch costs to numerical pred
 
 1. **Dedicated Flight Scope vs Rideshare Allocations:**
    - Benchmark validation targets full dedicated launch vehicle procurement.
-   - Rideshare slots (such as SpaceX Transporter ESPA rings or Electron rideshare adapters) combine multiple payloads and distribute fixed operational overhead. Comparing single-payload rideshare ticket prices to full dedicated vehicle recurring costs produces false variance. RocketSizer validates against dedicated mission procurement prices.
+   - Rideshare slots (such as SpaceX Transporter ESPA rings or Electron rideshare adapters) combine multiple payloads and distribute fixed operational overhead. Comparing single-payload rideshare ticket prices to full dedicated vehicle recurring costs produces false variance. RocketAutoDesigner validates against dedicated mission procurement prices.
 
 2. **FY2026 Dollar Conversions:**
    - Historical program financials span decades, from Apollo-era Saturn V data (1969) to current commercial pricing.
@@ -331,13 +331,13 @@ To maintain consistency when comparing historical launch costs to numerical pred
 
 3. **Commercial List Price vs Internal Marginal Flight Cost:**
    - Commercial offerings incorporate corporate gross margins (typically 20% to 35%), payload integration fees, mission-unique engineering, range safety fees, and capital amortization.
-   - RocketSizer reports both internal stage fabrication and refurbishment costs, and projected commercial market price.
+   - RocketAutoDesigner reports both internal stage fabrication and refurbishment costs, and projected commercial market price.
 
 ---
 
 ### 3.5 Statistical Uncertainty Quantification Framework
 
-Preliminary sizing models operate with parameter uncertainty. RocketSizer propagates statistical input dispersions to compute design confidence bounds:
+Preliminary sizing models operate with parameter uncertainty. RocketAutoDesigner propagates statistical input dispersions to compute design confidence bounds:
 
 1. **AIAA S-020 Mass Growth Allowances (MGA):**
    - Conceptual dry mass estimates receive an asymmetric dispersion envelope ranging from -5% to +15% based on maturity level.
@@ -389,7 +389,7 @@ All 7 pre-configured architectures evaluate with full numerical closure and zero
 
 ## 5. Model Scope, Boundaries, and Limitations
 
-RocketSizer is designed for conceptual sizing, preliminary architecture trade studies, and rapid feasibility exploration. It is not a flight certification authority or detailed engineering release tool. Engineering assumptions and boundaries include:
+RocketAutoDesigner is designed for conceptual sizing, preliminary architecture trade studies, and rapid feasibility exploration. It is not a flight certification authority or detailed engineering release tool. Engineering assumptions and boundaries include:
 
 1. **Conceptual Design Scope vs Flight Certification:**
    - The solver generates preliminary mass balances, stage configurations, and parametric cost distributions for system-level trade studies. Detailed design phases require multi-disciplinary finite-element analysis and wind-tunnel calibration.

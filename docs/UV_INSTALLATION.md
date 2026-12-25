@@ -1,6 +1,6 @@
 # Developer uv Installation Guide
 
-> **For Everyday Users**: You do **not** need `uv`, Rust, Node.js, or command-line tools to use `RocketSizer`. Download the standalone binary from the [Download Table](../README.md#download).
+> **For Everyday Users**: You do **not** need `uv`, Rust, Node.js, or command-line tools to use `RocketAutoDesigner`. Download the standalone binary from the [Download Table](../README.md#download).
 
 Developers running the repository's strict linter and Markdown link validation tools (`ai-dev-tools`) use [Astral `uv`](https://docs.astral.sh/uv/).
 

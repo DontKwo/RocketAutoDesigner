@@ -12,7 +12,7 @@ function ensureWasm(): Promise<void> {
   if (!wasmReady) {
     wasmReady = initWasm().then(() => undefined);
   }
-  return wasmReady;
+  return wasmReady ?? initWasm().then(() => undefined);
 }
 
 self.onmessage = async (event: MessageEvent<WorkerRequest>): Promise<void> => {

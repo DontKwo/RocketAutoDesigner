@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
-import { AppShell, ErrorBanner, ThemeToggle, ToolbarWithDisclosure } from "@dontkwo/astryx-ui";
+import { AppShell, ErrorBanner, StyledFilePicker, ThemeToggle, ToolbarWithDisclosure } from "@dontkwo/astryx-ui";
 import {
   evaluateManualArchitecture,
   getHeritageEngines,
@@ -103,6 +103,21 @@ export default function App(): React.ReactElement {
     URL.revokeObjectURL(url);
   };
 
+  const handleLoadDesignFile = async (file: File): Promise<void> => {
+    try {
+      const parsed = JSON.parse(await file.text()) as { config?: VehicleConfiguration } & Partial<VehicleConfiguration>;
+      const next = parsed.config ?? (parsed.stages && parsed.orbit ? (parsed as VehicleConfiguration) : null);
+      if (!next) {
+        setErrorMsg("Unsupported vehicle JSON schema.");
+        return;
+      }
+      setConfig(next);
+      setErrorMsg(null);
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to load vehicle JSON.");
+    }
+  };
+
   const navButtons = (
     <nav aria-label="Primary workspaces" style={s.navGroup}>
       {(
@@ -164,6 +179,13 @@ export default function App(): React.ReactElement {
       <button id="header.save_json" type="button" style={s.secondaryBtn} onClick={handleSaveDesign}>
         Save JSON
       </button>
+      <StyledFilePicker
+        label="Open JSON"
+        accept=".json,application/json"
+        onSelectFile={(file: File) => {
+          void handleLoadDesignFile(file);
+        }}
+      />
       <button id="header.help_btn" type="button" style={s.secondaryBtn} onClick={() => setHelpOpen(true)}>
         Presets Guide
       </button>

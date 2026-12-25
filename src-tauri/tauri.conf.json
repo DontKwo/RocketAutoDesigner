@@ -4,8 +4,6 @@
   "version": "0.3.0",
   "identifier": "com.dontkwo.rocketautodesigner",
   "build": {
-    "beforeDevCommand": "npm --prefix ../ui run dev",
-    "devUrl": "http://localhost:5173",
     "beforeBuildCommand": "npm --prefix ../ui run build",
     "frontendDist": "../ui/dist"
   },

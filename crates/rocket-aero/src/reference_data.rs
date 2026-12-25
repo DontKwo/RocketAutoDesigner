@@ -89,7 +89,7 @@ pub fn calc_slender_cone_wave_drag_cd(half_angle_deg: f64, mach: f64) -> f64 {
     4.0 * theta * theta / (mach * mach - 1.0).max(0.01).sqrt()
 }
 
-/// Generate validation reference table and 10 deg cone wave-drag curve matching RocketCFD baseline.
+/// Generate validation reference table and 10 deg cone wave-drag curve matching reference baseline.
 pub fn build_validation_benchmarks(mach_in: f64, reynolds_in: f64) -> ValidationPayload {
     let mach_eval = mach_in.clamp(0.2, 4.0);
     let re_eval = reynolds_in.max(1.0e4);

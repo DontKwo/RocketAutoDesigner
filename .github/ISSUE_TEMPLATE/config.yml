@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Question or idea
-    url: https://github.com/DontKwo/RocketSizer/discussions
+    url: https://github.com/DontKwo/RocketAutoDesigner/discussions
     about: Ask questions and share ideas in Discussions.
   - name: Security issue
-    url: https://github.com/DontKwo/RocketSizer/security/advisories/new
+    url: https://github.com/DontKwo/RocketAutoDesigner/security/advisories/new
     about: Report vulnerabilities privately.

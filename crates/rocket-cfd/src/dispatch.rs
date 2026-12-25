@@ -205,7 +205,7 @@ impl Default for CfdTaccArgs {
     fn default() -> Self {
         Self {
             job_name: "rocket_cfd".to_string(),
-            remote_case_dir: "/scratch/rocketcfd/case_01".to_string(),
+            remote_case_dir: "/scratch/rocket_autodesigner/case_01".to_string(),
             application: "rhoCentralFoam".to_string(),
             settings: TaccSettings::default(),
         }
@@ -226,7 +226,7 @@ fn parse_body<T: for<'de> Deserialize<'de>>(body: &str) -> Result<T, String> {
     }
 }
 
-/// Dispatch all RocketSizing + RocketCFD API commands from JSON inputs.
+/// Dispatch all RocketAutoDesigner sizing and CFD API commands from JSON inputs.
 pub fn dispatch_api(cmd: &str, body_json: &str) -> Result<String, String> {
     match cmd {
         "get_heritage_vehicles" => to_json(get_heritage_vehicles()),

@@ -25,15 +25,15 @@ def _find_binary(explicit: Path | None) -> Path:
             return resolved
         raise FileNotFoundError(f"RocketAutoDesigner binary not found at {resolved}")
     candidates = [
-        REPO_DIR / "target" / "release" / "rocket_sizer_desktop.exe",
-        REPO_DIR / "target" / "release" / "rocket_sizer_desktop",
-        REPO_DIR / "target" / "debug" / "rocket_sizer_desktop.exe",
-        REPO_DIR / "target" / "debug" / "rocket_sizer_desktop",
+        REPO_DIR / "target" / "release" / "rocket_auto_designer_desktop.exe",
+        REPO_DIR / "target" / "release" / "rocket_auto_designer_desktop",
+        REPO_DIR / "target" / "debug" / "rocket_auto_designer_desktop.exe",
+        REPO_DIR / "target" / "debug" / "rocket_auto_designer_desktop",
     ]
     for candidate in candidates:
         if candidate.is_file():
             return candidate
-    raise FileNotFoundError("Compiled rocket_sizer_desktop binary not found; build with cargo first.")
+    raise FileNotFoundError("Compiled rocket_auto_designer_desktop binary not found; build with cargo first.")
 
 
 def launch_browser(pw: Any) -> Any:
@@ -45,7 +45,7 @@ def launch_browser(pw: Any) -> Any:
 
 
 def start_headless_server(binary: Path) -> tuple[subprocess.Popen[str], str]:
-    """Start rocket_sizer_desktop headless server and return (process, base_url)."""
+    """Start rocket_auto_designer_desktop headless server and return (process, base_url)."""
     proc = subprocess.Popen(  # noqa: 32
         [str(binary), "--headless-server"],
         cwd=str(REPO_DIR),
@@ -121,7 +121,7 @@ def main() -> int:
     """Parse CLI args and write visual verification screenshots."""
     parser = argparse.ArgumentParser(description="Capture RocketAutoDesigner desktop UI screenshots.")
     parser.add_argument("--out-dir", type=Path, default=REPO_DIR / "assets" / "screenshots")
-    parser.add_argument("--binary", type=Path, default=None, help="Path to rocket_sizer_desktop executable")
+    parser.add_argument("--binary", type=Path, default=None, help="Path to rocket_auto_designer_desktop executable")
     args = parser.parse_args()
     binary = _find_binary(args.binary)
     capture_screenshots(args.out_dir, binary)

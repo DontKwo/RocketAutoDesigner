@@ -19,7 +19,7 @@ fn print_help() {
         String::new(),
         "OPTIONS:".to_string(),
         "  --help                 Print help information and exit".to_string(),
-        "  --self-test            Run fast smoke verification across Sizer and CFD".to_string(),
+        "  --self-test            Run fast smoke verification across sizing and CFD".to_string(),
         "  --mode cfd             Target aerodynamic and OpenFOAM CFD subsystem".to_string(),
         "  --export-case <DIR>    Export runnable OpenFOAM case bundle to directory".to_string(),
         "  --parse-results <DIR>  Parse solved OpenFOAM results directory to JSON".to_string(),
@@ -52,7 +52,7 @@ fn run_self_test(cfd_focus: bool) -> Result<(), String> {
 
     if cfd_focus {
         println!(
-            "SELF_TEST_OK rocketcfd {} panels={} solver={} mach={:.4}",
+            "SELF_TEST_OK rocketautodesigner-cfd {} panels={} solver={} mach={:.4}",
             env!("CARGO_PKG_VERSION"),
             panel.panel_count(),
             cond.condition.solver,

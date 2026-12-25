@@ -1,7 +1,7 @@
 {
   "run_id": "pw-rocketautodesigner-v0.3",
   "framework": "tauri",
-  "commit": "df3080142499c90999bb24eafa4237522599bd12",
+  "commit": "5a9dc7ad6f7a1b89fc699d4f78575b1970b8100c",
   "interactions": [
     {
       "control_id": "opt.run_search",
@@ -54,12 +54,32 @@
       "source_hash": "750c1dd37069f00b"
     },
     {
-      "control_id": "opt.include_3stage",
+      "control_id": "opt.strategy",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 6,
+      "screen_state_id": "OptimizationView",
+      "source_hash": "447edbc3e315ca59"
+    },
+    {
+      "control_id": "opt.strategy",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 7,
+      "screen_state_id": "OptimizationView",
+      "source_hash": "447edbc3e315ca59"
+    },
+    {
+      "control_id": "opt.include_3stage",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 8,
       "screen_state_id": "OptimizationView",
       "source_hash": "c6c78e8371069b2a"
     },
@@ -69,7 +89,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 7,
+      "sequence_number": 9,
       "screen_state_id": "OptimizationView",
       "source_hash": "c6c78e8371069b2a"
     },
@@ -79,7 +99,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 8,
+      "sequence_number": 10,
       "screen_state_id": "OptimizationView",
       "source_hash": "37f5a9f32b63e136"
     },
@@ -89,7 +109,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 9,
+      "sequence_number": 11,
       "screen_state_id": "OptimizationView",
       "source_hash": "37f5a9f32b63e136"
     },
@@ -99,7 +119,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 10,
+      "sequence_number": 12,
       "screen_state_id": "OptimizationView",
       "source_hash": "bf589a4d6490d479"
     },
@@ -109,7 +129,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 11,
+      "sequence_number": 13,
       "screen_state_id": "OrbitGuideModal",
       "source_hash": "6fa54cc40d127701"
     },
@@ -119,7 +139,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 12,
+      "sequence_number": 14,
       "screen_state_id": "Header",
       "source_hash": "081453468a0aeed5"
     },
@@ -129,7 +149,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 13,
+      "sequence_number": 15,
       "screen_state_id": "Header",
       "source_hash": "081453468a0aeed5"
     },
@@ -139,7 +159,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 14,
+      "sequence_number": 16,
       "screen_state_id": "Header",
       "source_hash": "13316f22173b39ed"
     },
@@ -149,7 +169,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 15,
+      "sequence_number": 17,
       "screen_state_id": "Header",
       "source_hash": "13316f22173b39ed"
     },
@@ -159,7 +179,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 16,
+      "sequence_number": 18,
       "screen_state_id": "Header",
       "source_hash": "7e34e532109fa9de"
     },
@@ -169,7 +189,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 17,
+      "sequence_number": 19,
       "screen_state_id": "Header",
       "source_hash": "7e34e532109fa9de"
     },
@@ -179,7 +199,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 18,
+      "sequence_number": 20,
       "screen_state_id": "Header",
       "source_hash": "a353d87e491638fd"
     },
@@ -189,7 +209,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 19,
+      "sequence_number": 21,
       "screen_state_id": "QuickGuideModal",
       "source_hash": "df866a3940f201db"
     },
@@ -199,7 +219,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 20,
+      "sequence_number": 22,
       "screen_state_id": "Header",
       "source_hash": "515f0cfe24f9bba4"
     },
@@ -209,7 +229,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 21,
+      "sequence_number": 23,
       "screen_state_id": "Header",
       "source_hash": "62536ef20f0c66a7"
     },
@@ -219,7 +239,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 22,
+      "sequence_number": 24,
       "screen_state_id": "OptimizationView",
       "source_hash": "dc002c9b507d99d5"
     },
@@ -229,7 +249,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 23,
+      "sequence_number": 25,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -239,7 +259,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 24,
+      "sequence_number": 26,
       "screen_state_id": "SingleConfigView",
       "source_hash": "9d51c7fba2b5afac"
     },
@@ -249,29 +269,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 25,
-      "screen_state_id": "SingleConfigView",
-      "source_hash": "8485b758c05c2906"
-    },
-    {
-      "control_id": "studio.subtab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 26,
-      "screen_state_id": "SingleConfigView",
-      "source_hash": "0053d7658b2cc466"
-    },
-    {
-      "control_id": "studio.subtab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 27,
       "screen_state_id": "SingleConfigView",
-      "source_hash": "0053d7658b2cc466"
+      "source_hash": "8485b758c05c2906"
     },
     {
       "control_id": "studio.subtab",
@@ -284,12 +284,32 @@
       "source_hash": "0053d7658b2cc466"
     },
     {
-      "control_id": "studio.mode_2stage",
+      "control_id": "studio.subtab",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 29,
+      "screen_state_id": "SingleConfigView",
+      "source_hash": "0053d7658b2cc466"
+    },
+    {
+      "control_id": "studio.subtab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 30,
+      "screen_state_id": "SingleConfigView",
+      "source_hash": "0053d7658b2cc466"
+    },
+    {
+      "control_id": "studio.mode_2stage",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 31,
       "screen_state_id": "SingleConfigView",
       "source_hash": "3d767fed2acb9511"
     },
@@ -299,7 +319,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 30,
+      "sequence_number": 32,
       "screen_state_id": "SingleConfigView",
       "source_hash": "6198a64f0b9d869b"
     },
@@ -309,7 +329,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 31,
+      "sequence_number": 33,
       "screen_state_id": "SingleConfigView",
       "source_hash": "32b655c69ab73bdd"
     },
@@ -319,7 +339,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 32,
+      "sequence_number": 34,
       "screen_state_id": "SingleConfigView",
       "source_hash": "32b655c69ab73bdd"
     },
@@ -329,7 +349,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 33,
+      "sequence_number": 35,
       "screen_state_id": "SingleConfigView",
       "source_hash": "0b3bd008c9986cc5"
     },
@@ -339,7 +359,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 34,
+      "sequence_number": 36,
       "screen_state_id": "SingleConfigView",
       "source_hash": "ddf61b2f4f219246"
     },
@@ -349,7 +369,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 35,
+      "sequence_number": 37,
       "screen_state_id": "SingleConfigView",
       "source_hash": "4c7641fb386264cc"
     },
@@ -359,7 +379,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 36,
+      "sequence_number": 38,
       "screen_state_id": "AeroCfdView",
       "source_hash": "39a94d5d9e236b40"
     },
@@ -369,9 +389,39 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 37,
+      "sequence_number": 39,
       "screen_state_id": "AeroCfdView",
       "source_hash": "3ba6ce1daf5f0692"
+    },
+    {
+      "control_id": "cfd.boattail_en",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 40,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "d34382a73422b05c"
+    },
+    {
+      "control_id": "cfd.boattail_en",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 41,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "d34382a73422b05c"
+    },
+    {
+      "control_id": "cfd.save_json",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 42,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "074924af2b871f03"
     },
     {
       "control_id": "cfd.mesh",
@@ -379,7 +429,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 38,
+      "sequence_number": 43,
       "screen_state_id": "AeroCfdView",
       "source_hash": "b2941bc8b60ffd14"
     },
@@ -389,7 +439,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 39,
+      "sequence_number": 44,
       "screen_state_id": "AeroCfdView",
       "source_hash": "6467d05d80df4eaa"
     },
@@ -399,7 +449,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 40,
+      "sequence_number": 45,
       "screen_state_id": "AeroCfdView",
       "source_hash": "5ab44e6ee389d0cb"
     },
@@ -409,7 +459,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 41,
+      "sequence_number": 46,
       "screen_state_id": "AeroCfdView",
       "source_hash": "b84349e380c1f6de"
     },
@@ -419,59 +469,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 42,
-      "screen_state_id": "AeroCfdView",
-      "source_hash": "0ea4ce557d9e6eef"
-    },
-    {
-      "control_id": "cfd.subtab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 43,
-      "screen_state_id": "AeroCfdView",
-      "source_hash": "17beb309df88f7c8"
-    },
-    {
-      "control_id": "cfd.subtab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 44,
-      "screen_state_id": "AeroCfdView",
-      "source_hash": "17beb309df88f7c8"
-    },
-    {
-      "control_id": "cfd.subtab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 45,
-      "screen_state_id": "AeroCfdView",
-      "source_hash": "17beb309df88f7c8"
-    },
-    {
-      "control_id": "cfd.sample_select",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 46,
-      "screen_state_id": "AeroCfdView",
-      "source_hash": "422f56a6a6d2d106"
-    },
-    {
-      "control_id": "cfd.load_sample",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 47,
       "screen_state_id": "AeroCfdView",
-      "source_hash": "2e16d2f8ab073c10"
+      "source_hash": "0ea4ce557d9e6eef"
     },
     {
       "control_id": "cfd.subtab",
@@ -484,44 +484,44 @@
       "source_hash": "17beb309df88f7c8"
     },
     {
-      "control_id": "cfd.tacc_host",
-      "input_kind": "keyboard",
+      "control_id": "cfd.subtab",
+      "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 49,
       "screen_state_id": "AeroCfdView",
-      "source_hash": "97a3e6424020c888"
+      "source_hash": "17beb309df88f7c8"
     },
     {
-      "control_id": "cfd.tacc_alloc",
-      "input_kind": "keyboard",
+      "control_id": "cfd.subtab",
+      "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 50,
       "screen_state_id": "AeroCfdView",
-      "source_hash": "71c46ba319a9094b"
+      "source_hash": "17beb309df88f7c8"
     },
     {
-      "control_id": "cfd.gen_tacc",
+      "control_id": "cfd.sample_select",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 51,
       "screen_state_id": "AeroCfdView",
-      "source_hash": "7dd35a0c131b120c"
+      "source_hash": "422f56a6a6d2d106"
     },
     {
-      "control_id": "cfd.export_zip",
+      "control_id": "cfd.load_sample",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
       "sequence_number": 52,
       "screen_state_id": "AeroCfdView",
-      "source_hash": "978aef8d850c8b97"
+      "source_hash": "2e16d2f8ab073c10"
     },
     {
       "control_id": "cfd.subtab",
@@ -534,12 +534,62 @@
       "source_hash": "17beb309df88f7c8"
     },
     {
+      "control_id": "cfd.tacc_host",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 54,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "97a3e6424020c888"
+    },
+    {
+      "control_id": "cfd.tacc_alloc",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 55,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "71c46ba319a9094b"
+    },
+    {
+      "control_id": "cfd.gen_tacc",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 56,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "7dd35a0c131b120c"
+    },
+    {
+      "control_id": "cfd.export_zip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 57,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "978aef8d850c8b97"
+    },
+    {
+      "control_id": "cfd.subtab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/smoke.py::desktop_checks",
+      "sequence_number": 58,
+      "screen_state_id": "AeroCfdView",
+      "source_hash": "17beb309df88f7c8"
+    },
+    {
       "control_id": "nav.tab",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 54,
+      "sequence_number": 59,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -549,7 +599,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 55,
+      "sequence_number": 60,
       "screen_state_id": "HeritageView",
       "source_hash": "b95c88c1e304af74"
     },
@@ -559,7 +609,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 56,
+      "sequence_number": 61,
       "screen_state_id": "HeritageView",
       "source_hash": "b95c88c1e304af74"
     },
@@ -569,7 +619,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 57,
+      "sequence_number": 62,
       "screen_state_id": "HeritageView",
       "source_hash": "d8f424c73a4f9a87"
     },
@@ -579,7 +629,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 58,
+      "sequence_number": 63,
       "screen_state_id": "HeritageView",
       "source_hash": "0f4a69b405558494"
     },
@@ -589,7 +639,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 59,
+      "sequence_number": 64,
       "screen_state_id": "HeritageView",
       "source_hash": "379077b9de29c1ec"
     },
@@ -599,7 +649,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 60,
+      "sequence_number": 65,
       "screen_state_id": "HeritageView",
       "source_hash": "e86528d275548176"
     },
@@ -609,7 +659,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 61,
+      "sequence_number": 66,
       "screen_state_id": "HeritageView",
       "source_hash": "17bbcfe1bd0375f4"
     },
@@ -619,7 +669,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 62,
+      "sequence_number": 67,
       "screen_state_id": "HeritageView",
       "source_hash": "afbca04eb6c34880"
     },
@@ -629,7 +679,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 63,
+      "sequence_number": 68,
       "screen_state_id": "HeritageView",
       "source_hash": "72cf0c789d4a95a1"
     },
@@ -639,7 +689,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 64,
+      "sequence_number": 69,
       "screen_state_id": "HeritageView",
       "source_hash": "72cf0c789d4a95a1"
     },
@@ -649,7 +699,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 65,
+      "sequence_number": 70,
       "screen_state_id": "HeritageView",
       "source_hash": "783b005dd22020d7"
     },
@@ -659,7 +709,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 66,
+      "sequence_number": 71,
       "screen_state_id": "HeritageView",
       "source_hash": "b95c88c1e304af74"
     },
@@ -669,7 +719,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 67,
+      "sequence_number": 72,
       "screen_state_id": "HeritageView",
       "source_hash": "b41262e07b18a70b"
     },
@@ -679,7 +729,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 68,
+      "sequence_number": 73,
       "screen_state_id": "ProvenanceModal",
       "source_hash": "55df48f79481f1d0"
     },
@@ -689,7 +739,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 69,
+      "sequence_number": 74,
       "screen_state_id": "HeritageView",
       "source_hash": "b95c88c1e304af74"
     },
@@ -699,7 +749,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 70,
+      "sequence_number": 75,
       "screen_state_id": "HeritageView",
       "source_hash": "c4957552b9338326"
     },
@@ -709,7 +759,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 71,
+      "sequence_number": 76,
       "screen_state_id": "HeritageView",
       "source_hash": "5d2e20cbfcd443e2"
     },
@@ -719,7 +769,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 72,
+      "sequence_number": 77,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -729,7 +779,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 73,
+      "sequence_number": 78,
       "screen_state_id": "ScaleAndTradeView",
       "source_hash": "cae3a24198cb6ec0"
     },
@@ -739,7 +789,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 74,
+      "sequence_number": 79,
       "screen_state_id": "ScaleAndTradeView",
       "source_hash": "b04818e0da2f576e"
     },
@@ -749,7 +799,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 75,
+      "sequence_number": 80,
       "screen_state_id": "ScaleAndTradeView",
       "source_hash": "7c5232789688297c"
     },
@@ -759,7 +809,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 76,
+      "sequence_number": 81,
       "screen_state_id": "ScaleAndTradeView",
       "source_hash": "d6a1a8270ce99279"
     },
@@ -769,7 +819,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 77,
+      "sequence_number": 82,
       "screen_state_id": "ScaleAndTradeView",
       "source_hash": "b1e1346abb8e7613"
     },
@@ -779,7 +829,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 78,
+      "sequence_number": 83,
       "screen_state_id": "ScaleAndTradeView",
       "source_hash": "a9df523968bb85d3"
     },
@@ -789,7 +839,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 79,
+      "sequence_number": 84,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -799,7 +849,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 80,
+      "sequence_number": 85,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -809,7 +859,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 81,
+      "sequence_number": 86,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -819,7 +869,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 82,
+      "sequence_number": 87,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     },
@@ -829,7 +879,7 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "tests/ui/smoke.py::desktop_checks",
-      "sequence_number": 83,
+      "sequence_number": 88,
       "screen_state_id": "Header",
       "source_hash": "750c1dd37069f00b"
     }

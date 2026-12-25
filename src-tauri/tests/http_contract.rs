@@ -17,7 +17,7 @@ impl Drop for Server {
 }
 
 fn start_server() -> Server {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_rocket_sizer_desktop"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_rocket_auto_designer_desktop"))
         .arg("--headless-server")
         .stdout(Stdio::piped())
         .spawn()

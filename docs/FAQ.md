@@ -1,14 +1,14 @@
 # Frequently Asked Questions
 
-Answers to common questions about installing and using RocketSizer.
+Answers to common questions about installing and using RocketAutoDesigner.
 
-## What fidelity level do RocketSizer estimates have?
+## What fidelity level do RocketAutoDesigner estimates have?
 
-RocketSizer uses 2-DOF gravity-turn trajectory integration, thin-wall hoop/buckling checks, 2D circle-packing geometry, and TRANSCOST / NASA PCEC parametric cost curves. Results are intended for rapid conceptual sizing and trade studies and must not be used for certified aerospace hardware design or flight-safety qualification.
+RocketAutoDesigner uses 2-DOF gravity-turn trajectory integration, thin-wall hoop/buckling checks, 2D circle-packing geometry, and TRANSCOST / NASA PCEC parametric cost curves, plus Modified-Newtonian Cp and Barrowman/DATCOM aerodynamic panels. Results are intended for rapid conceptual sizing and trade studies and must not be used for certified aerospace hardware design or flight-safety qualification.
 
 ## Why do Windows SmartScreen or macOS Gatekeeper show security warnings?
 
-RocketSizer builds are distributed independently without paid code-signing certificates. Always download from [Official Releases](https://github.com/DontKwo/RocketSizer/releases/latest) and review [Desktop Installation Guide](INSTALLATION.md) before launching.
+RocketAutoDesigner builds are distributed independently without paid code-signing certificates. Always download from [Official Releases](https://github.com/DontKwo/RocketAutoDesigner/releases/latest) and review [Desktop Installation Guide](INSTALLATION.md) before launching.
 
 ## Where do heritage vehicle and engine specifications come from?
 
@@ -20,7 +20,7 @@ Across the full catalog of 105 vehicles, the median error against published figu
 
 ## Why does it say "page not verified"?
 
-RocketSizer separates three provenance states (`primary_source`, `record_reference`, and `derived_estimate`): values currently marked as cited reference (page not verified) name a public document, but the exact page and quote still need human confirmation before promotion to a verified primary source. See [Provenance Guide](PROVENANCE_GUIDE.md).
+RocketAutoDesigner separates three provenance states (`primary_source`, `record_reference`, and `derived_estimate`): values currently marked as cited reference (page not verified) name a public document, but the exact page and quote still need human confirmation before promotion to a verified primary source. See [Provenance Guide](PROVENANCE_GUIDE.md).
 
 ## Is the data export controlled?
 

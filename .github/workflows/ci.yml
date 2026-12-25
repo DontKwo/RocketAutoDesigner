@@ -121,9 +121,9 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           .\target\release\rocket-autodesigner.exe --self-test --mode cfd
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          .\target\release\rocket_sizer_desktop.exe --self-test
+          .\target\release\rocket_auto_designer_desktop.exe --self-test
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Copy-Item .\target\release\rocket_sizer_desktop.exe RocketSizer-Windows.exe
+          Copy-Item .\target\release\rocket_auto_designer_desktop.exe RocketAutoDesigner-Windows.exe
           Copy-Item .\target\release\rocket-autodesigner.exe rocket-autodesigner-Windows.exe
 
       - name: Upload Windows artifacts
@@ -131,7 +131,7 @@ jobs:
         with:
           name: windows-package
           path: |
-            RocketSizer-Windows.exe
+            RocketAutoDesigner-Windows.exe
             rocket-autodesigner-Windows.exe
 
   build-macos:
@@ -139,7 +139,7 @@ jobs:
     needs: [lint, validate-workspace]
     runs-on: macos-15-intel
     env:
-      ROCKETSIZER_VERSION: ${{ needs.validate-workspace.outputs.version }}
+      ROCKETAUTODESIGNER_VERSION: ${{ needs.validate-workspace.outputs.version }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -171,39 +171,39 @@ jobs:
 
       - name: Build Universal macOS App Bundle
         run: |
-          cargo build --release -p rocket_sizer_desktop --target aarch64-apple-darwin
-          cargo build --release -p rocket_sizer_desktop --target x86_64-apple-darwin
-          mkdir -p RocketSizer.app/Contents/MacOS RocketSizer.app/Contents/Resources
-          lipo -create -output RocketSizer.app/Contents/MacOS/RocketSizer \
-            target/aarch64-apple-darwin/release/rocket_sizer_desktop \
-            target/x86_64-apple-darwin/release/rocket_sizer_desktop
-          chmod +x RocketSizer.app/Contents/MacOS/RocketSizer
-          ./RocketSizer.app/Contents/MacOS/RocketSizer --self-test
+          cargo build --release -p rocket_auto_designer_desktop --target aarch64-apple-darwin
+          cargo build --release -p rocket_auto_designer_desktop --target x86_64-apple-darwin
+          mkdir -p RocketAutoDesigner.app/Contents/MacOS RocketAutoDesigner.app/Contents/Resources
+          lipo -create -output RocketAutoDesigner.app/Contents/MacOS/RocketAutoDesigner \
+            target/aarch64-apple-darwin/release/rocket_auto_designer_desktop \
+            target/x86_64-apple-darwin/release/rocket_auto_designer_desktop
+          chmod +x RocketAutoDesigner.app/Contents/MacOS/RocketAutoDesigner
+          ./RocketAutoDesigner.app/Contents/MacOS/RocketAutoDesigner --self-test
           mkdir -p icon.iconset
           for sz in 16 32 128 256 512; do
             sips -z "$sz" "$sz" src-tauri/assets/icon.png --out "icon.iconset/icon_${sz}x${sz}.png" >/dev/null
             sz2=$((sz * 2))
             sips -z "$sz2" "$sz2" src-tauri/assets/icon.png --out "icon.iconset/icon_${sz}x${sz}@2x.png" >/dev/null
           done
-          iconutil -c icns icon.iconset -o RocketSizer.app/Contents/Resources/icon.icns
+          iconutil -c icns icon.iconset -o RocketAutoDesigner.app/Contents/Resources/icon.icns
           rm -rf icon.iconset
-          cat <<EOF > RocketSizer.app/Contents/Info.plist
+          cat <<EOF > RocketAutoDesigner.app/Contents/Info.plist
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0">
           <dict>
             <key>CFBundleName</key>
-            <string>RocketSizer</string>
+            <string>RocketAutoDesigner</string>
             <key>CFBundleDisplayName</key>
-            <string>RocketSizer</string>
+            <string>RocketAutoDesigner</string>
             <key>CFBundleIdentifier</key>
-            <string>io.github.dontkwo.rocketsizer</string>
+            <string>io.github.dontkwo.rocketautodesigner</string>
             <key>CFBundleVersion</key>
-            <string>${{ env.ROCKETSIZER_VERSION }}</string>
+            <string>${{ env.ROCKETAUTODESIGNER_VERSION }}</string>
             <key>CFBundleShortVersionString</key>
-            <string>${{ env.ROCKETSIZER_VERSION }}</string>
+            <string>${{ env.ROCKETAUTODESIGNER_VERSION }}</string>
             <key>CFBundleExecutable</key>
-            <string>RocketSizer</string>
+            <string>RocketAutoDesigner</string>
             <key>CFBundleIconFile</key>
             <string>icon.icns</string>
             <key>CFBundlePackageType</key>
@@ -215,13 +215,13 @@ jobs:
           </dict>
           </plist>
           EOF
-          zip -r RocketSizer-macOS.zip RocketSizer.app
+          zip -r RocketAutoDesigner-macOS.zip RocketAutoDesigner.app
 
       - name: Upload macOS artifact
         uses: actions/upload-artifact@v7
         with:
           name: macos-package
-          path: RocketSizer-macOS.zip
+          path: RocketAutoDesigner-macOS.zip
 
   build-linux:
     name: Linux Build & Self-Test
@@ -264,11 +264,11 @@ jobs:
           cargo build --workspace --release
           ./target/release/rocket-autodesigner --self-test
           ./target/release/rocket-autodesigner --self-test --mode cfd
-          ./target/release/rocket_sizer_desktop --self-test
-          cp target/release/rocket_sizer_desktop RocketSizer-Linux
+          ./target/release/rocket_auto_designer_desktop --self-test
+          cp target/release/rocket_auto_designer_desktop RocketAutoDesigner-Linux
           cp target/release/rocket-autodesigner rocket-autodesigner
-          chmod +x RocketSizer-Linux rocket-autodesigner
-          tar -czf RocketSizer-Linux.tar.gz RocketSizer-Linux
+          chmod +x RocketAutoDesigner-Linux rocket-autodesigner
+          tar -czf RocketAutoDesigner-Linux.tar.gz RocketAutoDesigner-Linux
           tar -czf rocket-autodesigner-Linux.tar.gz rocket-autodesigner
 
       - name: Upload Linux artifacts
@@ -276,7 +276,7 @@ jobs:
         with:
           name: linux-package
           path: |
-            RocketSizer-Linux.tar.gz
+            RocketAutoDesigner-Linux.tar.gz
             rocket-autodesigner-Linux.tar.gz
 
   ui-smoke:
@@ -300,10 +300,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-0 libgtk-3-0 libayatana-appindicator3-1
-          tar -xzf /tmp/rs-bin/RocketSizer-Linux.tar.gz -C /tmp/rs-bin
-          chmod +x /tmp/rs-bin/RocketSizer-Linux
+          tar -xzf /tmp/rs-bin/RocketAutoDesigner-Linux.tar.gz -C /tmp/rs-bin
+          chmod +x /tmp/rs-bin/RocketAutoDesigner-Linux
           uv run --no-project --with playwright python -m playwright install --with-deps chromium
-          uv run --no-project --with playwright python tests/ui/smoke.py --binary /tmp/rs-bin/RocketSizer-Linux
+          uv run --no-project --with playwright python tests/ui/smoke.py --binary /tmp/rs-bin/RocketAutoDesigner-Linux
 
   openfoam-e2e:
     name: OpenFOAM v2412 End-to-End (${{ matrix.solver }})
@@ -326,8 +326,8 @@ jobs:
         run: docker pull microfluidica/openfoam:2412
       - name: Run OpenFOAM case in Docker
         env:
-          ROCKETCFD_E2E_DOCKER: "1"
-          ROCKETCFD_E2E_SOLVER: ${{ matrix.solver }}
+          ROCKETAUTODESIGNER_E2E_DOCKER: "1"
+          ROCKETAUTODESIGNER_E2E_SOLVER: ${{ matrix.solver }}
           ROCKET_CLI_BIN: /tmp/rs-bin/rocket-autodesigner
         run: |
           tar -xzf /tmp/rs-bin/rocket-autodesigner-Linux.tar.gz -C /tmp/rs-bin
@@ -355,11 +355,11 @@ jobs:
         run: docker pull microfluidica/openfoam:12
       - name: Run OpenFOAM Foundation case in Docker
         env:
-          ROCKETCFD_E2E_DOCKER: "1"
-          ROCKETCFD_E2E_SOLVER: ${{ matrix.solver }}
-          ROCKETCFD_E2E_DIALECT: foundation
-          ROCKETCFD_E2E_IMAGE: microfluidica/openfoam:12
-          ROCKETCFD_E2E_BASHRC: /opt/openfoam12/etc/bashrc
+          ROCKETAUTODESIGNER_E2E_DOCKER: "1"
+          ROCKETAUTODESIGNER_E2E_SOLVER: ${{ matrix.solver }}
+          ROCKETAUTODESIGNER_E2E_DIALECT: foundation
+          ROCKETAUTODESIGNER_E2E_IMAGE: microfluidica/openfoam:12
+          ROCKETAUTODESIGNER_E2E_BASHRC: /opt/openfoam12/etc/bashrc
           ROCKET_CLI_BIN: /tmp/rs-bin/rocket-autodesigner
         run: |
           tar -xzf /tmp/rs-bin/rocket-autodesigner-Linux.tar.gz -C /tmp/rs-bin
@@ -427,13 +427,13 @@ jobs:
           rm -f app/release-keystore.jks
           mkdir -p ../build-apk
           APK_SRC=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
-          cp "$APK_SRC" ../build-apk/RocketSizer-Android.apk
+          cp "$APK_SRC" ../build-apk/RocketAutoDesigner-Android.apk
 
       - name: Upload Android APK artifact
         uses: actions/upload-artifact@v7
         with:
           name: android-package
-          path: build-apk/RocketSizer-Android.apk
+          path: build-apk/RocketAutoDesigner-Android.apk
           if-no-files-found: error
 
   deploy-pages:
@@ -508,12 +508,12 @@ jobs:
       - name: Collect release assets
         run: |
           mkdir -p dist-release
-          cp artifacts/windows-package/RocketSizer-Windows.exe dist-release/
+          cp artifacts/windows-package/RocketAutoDesigner-Windows.exe dist-release/
           cp artifacts/windows-package/rocket-autodesigner-Windows.exe dist-release/
-          cp artifacts/macos-package/RocketSizer-macOS.zip dist-release/
-          cp artifacts/linux-package/RocketSizer-Linux.tar.gz dist-release/
+          cp artifacts/macos-package/RocketAutoDesigner-macOS.zip dist-release/
+          cp artifacts/linux-package/RocketAutoDesigner-Linux.tar.gz dist-release/
           cp artifacts/linux-package/rocket-autodesigner-Linux.tar.gz dist-release/
-          cp artifacts/android-package/RocketSizer-Android.apk dist-release/
+          cp artifacts/android-package/RocketAutoDesigner-Android.apk dist-release/
           (cd dist-release && sha256sum * > SHA256SUMS.txt)
 
       - name: Generate SBOM
@@ -521,7 +521,7 @@ jobs:
         with:
           path: .
           format: spdx-json
-          output-file: dist-release/RocketSizer-sbom.spdx.json
+          output-file: dist-release/RocketAutoDesigner-sbom.spdx.json
           upload-artifact: false
 
       - name: Attest build provenance
@@ -538,11 +538,11 @@ jobs:
           make_latest: "true"
           generate_release_notes: true
           files: |
-            dist-release/RocketSizer-Windows.exe
+            dist-release/RocketAutoDesigner-Windows.exe
             dist-release/rocket-autodesigner-Windows.exe
-            dist-release/RocketSizer-macOS.zip
-            dist-release/RocketSizer-Linux.tar.gz
+            dist-release/RocketAutoDesigner-macOS.zip
+            dist-release/RocketAutoDesigner-Linux.tar.gz
             dist-release/rocket-autodesigner-Linux.tar.gz
-            dist-release/RocketSizer-Android.apk
+            dist-release/RocketAutoDesigner-Android.apk
             dist-release/SHA256SUMS.txt
-            dist-release/RocketSizer-sbom.spdx.json
+            dist-release/RocketAutoDesigner-sbom.spdx.json

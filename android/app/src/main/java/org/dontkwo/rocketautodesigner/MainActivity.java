@@ -1,4 +1,4 @@
-package org.dontkwo.rocketsizer;
+package org.dontkwo.rocketautodesigner;
 
 import android.annotation.SuppressLint;
 import android.content.Intent;

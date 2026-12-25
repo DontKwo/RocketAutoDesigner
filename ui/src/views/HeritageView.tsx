@@ -157,7 +157,7 @@ export function HeritageView({
                             style={s.secondaryBtn}
                             onClick={() => onSelectVehicleAsPreset(v)}
                           >
-                            Seed Sizer
+                            Load into Studio
                           </button>
                         </td>
                       </tr>

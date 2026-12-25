@@ -1,13 +1,13 @@
-# User Guide for RocketSizer
+# User Guide for RocketAutoDesigner
 
-RocketSizer is a self-contained launch vehicle conceptual design, sizing, cataloging, and trade study application powered by a Rust numerical core and embedded React/TypeScript interface.
+RocketAutoDesigner is a self-contained launch vehicle conceptual design, sizing, aerodynamic panel analysis, OpenFOAM CFD, cataloging, and trade study application powered by a Rust numerical core and embedded React/TypeScript interface.
 
 ## Launching the application
 
 ### Standalone desktop application
 
-1. Download the executable for your platform from [Latest Releases](https://github.com/DontKwo/RocketSizer/releases/latest) (`RocketSizer-Windows.exe`, `RocketSizer-macOS.zip`, or `RocketSizer-Linux.tar.gz`) and follow the [Desktop Installation Guide](INSTALLATION.md).
-2. Double-click or launch RocketSizer. It starts its embedded local API backend and opens a dedicated desktop window automatically without separate browser extensions or servers.
+1. Download the executable for your platform from [Latest Releases](https://github.com/DontKwo/RocketAutoDesigner/releases/latest) (`RocketAutoDesigner-Windows.exe`, `RocketAutoDesigner-macOS.zip`, or `RocketAutoDesigner-Linux.tar.gz`) and follow the [Desktop Installation Guide](INSTALLATION.md).
+2. Double-click or launch RocketAutoDesigner. It starts its embedded local API backend and opens a dedicated desktop window automatically without separate browser extensions or servers.
 
 For building from source or running the benchmark suite, see the [Developer Guide](DEVELOPMENT.md).
 
@@ -24,7 +24,7 @@ RocketAutoDesigner provides five integrated workspaces plus quick guides and uni
 
 ### Aero & CFD workspace
 
-- Parametric geometry & CAD/ORK import: Adjust nosecone (`Tangent Ogive`, `Conic`, `Von Karman`, `LV-Haack`), fin planform, and boattail, click **From Sizer** to project the active launch vehicle stage directly into aero panels, or upload `.stl`, `.obj`, `.ply`, and OpenRocket `.ork` files.
+- Parametric geometry & CAD/ORK import: Adjust nosecone (`Tangent Ogive`, `Conic`, `Von Karman`, `LV-Haack`), fin planform, and boattail, click **From Vehicle Studio** to project the active launch vehicle stage directly into aero panels, or upload `.stl`, `.obj`, `.ply`, and OpenRocket `.ork` files.
 - 3D Viewport & 2D Orthographic: Inspect Modified-Newtonian $C_p$, axial stations, or wireframe mesh in interactive Three.js, plus orthographic profile SVG drawings.
 - Flight & OpenFOAM setup: Computes Mach, Reynolds, Sutherland viscosity, $y^+$ prism layer thickness, Barrowman $X_{cp}$ / $C_N$, DATCOM $C_{D0}$, and exports runnable OpenFOAM **ESI v2412** or **Foundation v12** `.zip` bundles alongside TACC SLURM scripts and embedded solver residual benchmarks.
 

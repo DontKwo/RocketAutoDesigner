@@ -87,6 +87,50 @@ export function AeroCfdView({ theme, externalGeometry, onImportFromSizer }: Aero
   const [desktopProbe, setDesktopProbe] = useState<{ wslDistros: string[]; openfoamBashrc: string | null; dockerAvailable: boolean } | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
+  const handleSaveCfdJson = (): void => {
+    const payload = {
+      schema: "rocketautodesigner.cfd.v1",
+      geom,
+      altitudeM,
+      velocityMps,
+      alphaDeg,
+      meshPreset,
+      turbulence,
+      dialect,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `cfd_${geom.noseconeShape}_M${(condResp?.condition.mach ?? 1).toFixed(2)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const handleLoadCfdJson = async (file: File): Promise<void> => {
+    try {
+      const parsed = JSON.parse(await file.text()) as {
+        geom?: GeometryParams;
+        altitudeM?: number;
+        velocityMps?: number;
+        alphaDeg?: number;
+        meshPreset?: MeshPreset;
+        turbulence?: TurbulenceModel;
+        dialect?: OpenFoamDialect;
+      };
+      if (parsed.geom) setGeom(parsed.geom);
+      if (typeof parsed.altitudeM === "number") setAltitudeM(parsed.altitudeM);
+      if (typeof parsed.velocityMps === "number") setVelocityMps(parsed.velocityMps);
+      if (typeof parsed.alphaDeg === "number") setAlphaDeg(parsed.alphaDeg);
+      if (parsed.meshPreset) setMeshPreset(parsed.meshPreset);
+      if (parsed.turbulence) setTurbulence(parsed.turbulence);
+      if (parsed.dialect) setDialect(parsed.dialect);
+      setErrorMsg(null);
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed reading CFD setup JSON.");
+    }
+  };
+
   useEffect(() => {
     void cfdGetDefaults()
       .then((def) => {
@@ -195,7 +239,7 @@ export function AeroCfdView({ theme, externalGeometry, onImportFromSizer }: Aero
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem", marginBottom: "0.75rem" }}>
           <h2 style={s.sectionTitle}>Airframe Geometry</h2>
           <button id="cfd.import_sizer" type="button" style={s.secondaryBtn} onClick={onImportFromSizer}>
-            From Sizer
+            From Vehicle Studio
           </button>
         </div>
 
@@ -269,6 +313,61 @@ export function AeroCfdView({ theme, externalGeometry, onImportFromSizer }: Aero
               onChange={(val: number) => setGeom({ ...geom, finSpan: val })}
             />
           </div>
+        </div>
+
+        <details style={{ ...s.subCard, marginTop: "0.75rem" }}>
+          <summary style={{ cursor: "pointer", fontWeight: 600, fontSize: "0.875rem" }}>
+            Advanced Fin &amp; Boattail Geometry
+          </summary>
+          <div style={{ ...s.formGrid, marginTop: "0.6rem" }}>
+            <div style={s.fieldWrap}>
+              <label htmlFor="cfd.fin_root" style={s.fieldLabel}>Fin Root Chord (m)</label>
+              <WheelSafeNumberInput id="cfd.fin_root" ariaLabel="Fin Root Chord Meters" step={0.01} value={geom.finRootChord} min={0.02} onChange={(val: number) => setGeom({ ...geom, finRootChord: val })} />
+            </div>
+            <div style={s.fieldWrap}>
+              <label htmlFor="cfd.fin_tip" style={s.fieldLabel}>Fin Tip Chord (m)</label>
+              <WheelSafeNumberInput id="cfd.fin_tip" ariaLabel="Fin Tip Chord Meters" step={0.01} value={geom.finTipChord} min={0.01} onChange={(val: number) => setGeom({ ...geom, finTipChord: val })} />
+            </div>
+            <div style={s.fieldWrap}>
+              <label htmlFor="cfd.fin_sweep" style={s.fieldLabel}>Fin Sweep (m)</label>
+              <WheelSafeNumberInput id="cfd.fin_sweep" ariaLabel="Fin Sweep Meters" step={0.01} value={geom.finSweep} min={0} onChange={(val: number) => setGeom({ ...geom, finSweep: val })} />
+            </div>
+            <div style={s.fieldWrap}>
+              <label htmlFor="cfd.fin_thick" style={s.fieldLabel}>Fin Thickness (m)</label>
+              <WheelSafeNumberInput id="cfd.fin_thick" ariaLabel="Fin Thickness Meters" step={0.001} value={geom.finThickness} min={0.001} onChange={(val: number) => setGeom({ ...geom, finThickness: val })} />
+            </div>
+            <div style={s.fieldWrap}>
+              <label style={s.optionRow}>
+                <input id="cfd.boattail_en" type="checkbox" checked={geom.boattailEnabled} onChange={(e) => setGeom({ ...geom, boattailEnabled: e.target.checked })} />
+                <span>Enable Boattail</span>
+              </label>
+            </div>
+            {geom.boattailEnabled && (
+              <>
+                <div style={s.fieldWrap}>
+                  <label htmlFor="cfd.bt_len" style={s.fieldLabel}>Boattail Length (m)</label>
+                  <WheelSafeNumberInput id="cfd.bt_len" ariaLabel="Boattail Length Meters" step={0.01} value={geom.boattailLength} min={0.02} onChange={(val: number) => setGeom({ ...geom, boattailLength: val })} />
+                </div>
+                <div style={s.fieldWrap}>
+                  <label htmlFor="cfd.bt_aft" style={s.fieldLabel}>Boattail Aft Dia (m)</label>
+                  <WheelSafeNumberInput id="cfd.bt_aft" ariaLabel="Boattail Aft Diameter Meters" step={0.01} value={geom.boattailAftDiameter} min={0.02} onChange={(val: number) => setGeom({ ...geom, boattailAftDiameter: val })} />
+                </div>
+              </>
+            )}
+          </div>
+        </details>
+
+        <div style={{ display: "flex", gap: "0.5rem", marginTop: "0.75rem", flexWrap: "wrap", alignItems: "center" }}>
+          <button id="cfd.save_json" type="button" style={s.secondaryBtn} onClick={handleSaveCfdJson}>
+            Save CFD JSON
+          </button>
+          <StyledFilePicker
+            label="Open CFD JSON"
+            accept=".json,application/json"
+            onSelectFile={(file: File) => {
+              void handleLoadCfdJson(file);
+            }}
+          />
         </div>
 
         <div style={{ marginTop: "0.75rem" }}>

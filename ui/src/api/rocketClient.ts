@@ -337,7 +337,7 @@ export async function cfdGenerateTaccScript(
 ): Promise<{ ok: boolean; script: string }> {
   return callBackend("cfd_tacc_script", {
     jobName: "rocket_cfd_case",
-    remoteCaseDir: "/scratch/rocketcfd/rocket_cfd_case",
+    remoteCaseDir: "/scratch/rocketautodesigner/case_01",
     application,
     settings: { host, allocation, nodes, tasksPerNode, walltime },
   });

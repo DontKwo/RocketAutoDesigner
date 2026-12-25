@@ -10,10 +10,10 @@ BEGIN
   BEGIN
     BLOCK "040904B0"
     BEGIN
-      VALUE "ProductName", "RocketSizer"
-      VALUE "FileDescription", "RocketSizer launch vehicle conceptual design workstation"
-      VALUE "InternalName", "RocketSizer"
-      VALUE "OriginalFilename", "RocketSizer.exe"
+      VALUE "ProductName", "RocketAutoDesigner"
+      VALUE "FileDescription", "RocketAutoDesigner launch vehicle conceptual design and CFD workstation"
+      VALUE "InternalName", "RocketAutoDesigner"
+      VALUE "OriginalFilename", "RocketAutoDesigner-Windows.exe"
       VALUE "FileVersion", "0.1.0"
       VALUE "ProductVersion", "0.1.0"
     END

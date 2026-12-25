@@ -1,6 +1,6 @@
 # Developer Guide
 
-Build, test, lint, and package RocketSizer from source across Windows, macOS, and Linux.
+Build, test, lint, and package RocketAutoDesigner from source across Windows, macOS, and Linux.
 
 ## Prerequisites
 
@@ -19,7 +19,7 @@ npm --prefix ui run build
 cargo test --workspace --release
 cargo build --workspace --release
 .\target\release\rocket-autodesigner.exe --self-test
-.\target\release\rocket_sizer_desktop.exe --self-test
+.\target\release\rocket_auto_designer_desktop.exe --self-test
 ```
 
 ---
@@ -33,7 +33,7 @@ npm --prefix ui run build
 cargo test --workspace --release
 cargo build --workspace --release
 ./target/release/rocket-autodesigner --self-test
-./target/release/rocket_sizer_desktop --self-test
+./target/release/rocket_auto_designer_desktop --self-test
 ```
 
 ---
@@ -47,7 +47,7 @@ npm --prefix ui run build
 cargo test --workspace --release
 cargo build --workspace --release
 ./target/release/rocket-autodesigner --self-test
-./target/release/rocket_sizer_desktop --self-test
+./target/release/rocket_auto_designer_desktop --self-test
 ```
 
 ---
@@ -58,7 +58,7 @@ Run the desktop HTTP backend without opening a browser window in one terminal, a
 
 ```bash
 # Terminal 1 (from repo root)
-cargo run --bin rocket_sizer_desktop -- --headless-server
+cargo run --bin rocket_auto_designer_desktop -- --headless-server
 
 # Terminal 2
 npm --prefix ui run dev

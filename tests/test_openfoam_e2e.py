@@ -11,8 +11,8 @@ import subprocess
 import pytest
 
 pytestmark = pytest.mark.skipif(
-    os.environ.get("ROCKETCFD_E2E_DOCKER") != "1",
-    reason="Set ROCKETCFD_E2E_DOCKER=1 with Docker running to execute OpenFOAM container E2E proof.",
+    os.environ.get("ROCKETAUTODESIGNER_E2E_DOCKER") != "1",
+    reason="Set ROCKETAUTODESIGNER_E2E_DOCKER=1 with Docker running to execute OpenFOAM container E2E proof.",
 )
 
 _SOLVER_MATRIX: dict[str, tuple[float, int, float]] = {
@@ -37,13 +37,13 @@ def _find_cli_binary() -> Path:
 
 def test_openfoam_docker_e2e(tmp_path: Path) -> None:
     """Export an OpenFOAM case with rocket-autodesigner, run in Docker, and parse aerodynamic coefficients."""
-    solver = os.environ.get("ROCKETCFD_E2E_SOLVER", "simpleFoam").strip() or "simpleFoam"
+    solver = os.environ.get("ROCKETAUTODESIGNER_E2E_SOLVER", "simpleFoam").strip() or "simpleFoam"
     if solver not in _SOLVER_MATRIX:
         raise ValueError(f"Unsupported E2E solver '{solver}'.")
     velocity_mps, max_iters, flow_through = _SOLVER_MATRIX[solver]
-    dialect = os.environ.get("ROCKETCFD_E2E_DIALECT", "esi").strip() or "esi"
-    image = os.environ.get("ROCKETCFD_E2E_IMAGE", "microfluidica/openfoam:2412").strip()
-    bashrc = os.environ.get("ROCKETCFD_E2E_BASHRC", "/usr/lib/openfoam/openfoam2412/etc/bashrc").strip()
+    dialect = os.environ.get("ROCKETAUTODESIGNER_E2E_DIALECT", "esi").strip() or "esi"
+    image = os.environ.get("ROCKETAUTODESIGNER_E2E_IMAGE", "microfluidica/openfoam:2412").strip()
+    bashrc = os.environ.get("ROCKETAUTODESIGNER_E2E_BASHRC", "/usr/lib/openfoam/openfoam2412/etc/bashrc").strip()
 
     cli = _find_cli_binary()
     case_dir = tmp_path / f"case_{dialect}_{solver}"

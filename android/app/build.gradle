@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'org.dontkwo.rocketsizer'
+    namespace 'org.dontkwo.rocketautodesigner'
     compileSdk 35
 
     defaultConfig {
-        applicationId "org.dontkwo.rocketsizer"
+        applicationId "org.dontkwo.rocketautodesigner"
         minSdk 24
         targetSdk 34
         versionCode 300

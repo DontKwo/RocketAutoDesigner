@@ -3,7 +3,7 @@
 ## [0.3.0] - 2026-12-22
 
 ### Added
-- Unified `RocketAutoDesigner` workspace merging `RocketSizer` and `RocketCFD` across `rocket-physics`, `rocket-catalog`, `rocket-sizing`, `rocket-aero`, `rocket-cfd`, `rocket-wasm`, and `rocket-cli` (`rocket-autodesigner`).
+- Unified `RocketAutoDesigner` workspace across `rocket-physics`, `rocket-catalog`, `rocket-sizing`, `rocket-aero`, `rocket-cfd`, `rocket-wasm`, and `rocket-cli` (`rocket-autodesigner`).
 - Integrated **Aero & CFD** workspace with interactive Three.js 3D viewport, Modified-Newtonian Cp shading, CAD/ORK import, Barrowman/DATCOM stability buildup, OpenFOAM ESI v2412 / Foundation v12 ZIP bundle export, residual parser, and TACC SLURM script generation.
 - Astryx React 19 + StyleX design-system frontend replacing Tailwind CSS and duplicated TypeScript fallback solvers.
 

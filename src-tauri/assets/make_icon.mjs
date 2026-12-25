@@ -1,4 +1,4 @@
-// Renders the RocketSizer icon (icon.ico + icon.png) with a supersampled shape rasterizer.
+// Renders the RocketAutoDesigner icon (icon.ico + icon.png) with a supersampled shape rasterizer.
 import { deflateSync } from "node:zlib";
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";

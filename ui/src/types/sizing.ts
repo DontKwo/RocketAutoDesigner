@@ -474,8 +474,8 @@ export interface TrajectorySimulationResult {
   sim_duration_ms: number;
 }
 
-export interface RocketSizerDesignFileV1 {
-  schema: "rocketsizer.design.v1";
+export interface RocketAutoDesignerFileV1 {
+  schema: "rocketautodesigner.v1";
   saved_at_iso: string;
   project_title: string;
   unit_system: "metric" | "imperial";

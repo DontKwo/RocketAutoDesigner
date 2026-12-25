@@ -1,4 +1,4 @@
-"""Generate the 1280x640 RocketSizer Open Graph social preview PNG."""
+"""Generate the 1280x640 RocketAutoDesigner Open Graph social preview PNG."""
 
 from __future__ import annotations
 
@@ -53,7 +53,7 @@ body{{width:1280px;height:640px;overflow:hidden;font-family:-apple-system,BlinkM
   <div class="left">
     <div class="brand">
       <img class="icon" src="data:image/png;base64,{icon_b64}" alt="">
-      <div class="name">RocketSizer</div>
+      <div class="name">RocketAutoDesigner</div>
     </div>
     <p class="hero">Size a launch vehicle for your payload and orbit.</p>
     <div class="chips">
@@ -61,7 +61,7 @@ body{{width:1280px;height:640px;overflow:hidden;font-family:-apple-system,BlinkM
       <span class="chip">Runs offline</span>
       <span class="chip">MIT</span>
     </div>
-    <div class="url"><span class="dot"></span>dontkwo.github.io/RocketSizer</div>
+    <div class="url"><span class="dot"></span>dontkwo.github.io/RocketAutoDesigner</div>
   </div>
   <div class="right">
     <div class="frame">

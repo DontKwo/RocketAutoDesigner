@@ -1,11 +1,11 @@
 # AI Agent Operational Reference
 
-Operational invariants and architecture summary for `RocketSizer`.
+Operational invariants and architecture summary for `RocketAutoDesigner`.
 
 ## Architecture
 
 - **Rust Core Crates (`crates/rocket-*`)**: `rocket-physics`, `rocket-catalog` (embedded verified catalogs), `rocket-sizing` (staging/trajectory/cost/packing), `rocket-aero` (3D surface panels, Modified-Newtonian Cp, Barrowman/DATCOM, CAD/ORK import), `rocket-cfd` (OpenFOAM ESI/Foundation case builder & residual parser), `rocket-wasm`, and `rocket-cli` (`rocket-autodesigner`).
-- **Desktop Host (`src-tauri/`)**: Tauri v2 + embedded loopback HTTP API (`server.rs`) for `rocket_sizer_desktop`. Supports `--self-test`, `--mode cfd`, and `--headless-server`.
+- **Desktop Host (`src-tauri/`)**: Tauri v2 + embedded loopback HTTP API (`server.rs`) for `rocket_auto_designer_desktop`. Supports `--self-test`, `--mode cfd`, and `--headless-server`.
 - **Frontend UI (`ui/`)**: Astryx React 19, TypeScript, StyleX, Vite, and Three.js. Compiled desktop/web bundle built in `ui/dist/` and WebAssembly worker in `target/wasm-pkg/`.
 - **Heritage Data (`data/`)**: Verified JSON catalogs under `data/vehicles/`, `data/engines/`, and `data/citations/`.
 

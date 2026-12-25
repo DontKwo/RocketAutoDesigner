@@ -4,7 +4,13 @@ import { adjustInflationUsd, convertFromSi, convertToSi, formatValueWithUnit, un
 import { runCombinatorialSizing } from "../api/rocketClient";
 import { computeEllipticalOrbitMetrics } from "../config/presets";
 import { s } from "../styles";
-import type { SizingRequest, SizingSweepResponse, VehicleConfiguration, VehicleSizingResult } from "../types/sizing";
+import type {
+  OptimizationStrategy,
+  SizingRequest,
+  SizingSweepResponse,
+  VehicleConfiguration,
+  VehicleSizingResult,
+} from "../types/sizing";
 import { SvgChart } from "../components/common/SvgChart";
 
 interface OptimizationViewProps {
@@ -32,6 +38,8 @@ export function OptimizationView({
 }: OptimizationViewProps): React.ReactElement {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [strategy, setStrategy] = useState<OptimizationStrategy>("minimize_cost");
+  const [dvGridSteps, setDvGridSteps] = useState(5);
   const [include3Stage, setInclude3Stage] = useState(true);
   const [includeBoosters, setIncludeBoosters] = useState(true);
 
@@ -43,13 +51,13 @@ export function OptimizationView({
     try {
       const req: SizingRequest = {
         base_config: config,
-        strategy: "minimize_cost",
+        strategy,
         glow_weight: 0.4,
         cost_weight: 0.5,
         dry_mass_weight: 0.1,
         allow_same_engine_stages: true,
         include_boosters: includeBoosters,
-        dv_grid_steps: 5,
+        dv_grid_steps: dvGridSteps,
         max_results: 48,
       };
       const res = await runCombinatorialSizing(req);
@@ -94,8 +102,12 @@ export function OptimizationView({
     const specs: Array<{ label: string; stages: number; booster: boolean }> = [
       { label: "2-Stage Core + Upper", stages: 2, booster: false },
       { label: "2.5-Stage Core + Boosters", stages: 2, booster: true },
-      { label: "3-Stage Heavy Core", stages: 3, booster: false },
-      { label: "3.5-Stage Super Heavy", stages: 3, booster: true },
+      ...(include3Stage
+        ? [
+            { label: "3-Stage Heavy Core", stages: 3, booster: false },
+            { label: "3.5-Stage Super Heavy", stages: 3, booster: true },
+          ]
+        : []),
     ];
     for (const spec of specs) {
       const match = candidates.find(
@@ -107,7 +119,7 @@ export function OptimizationView({
       out.push({ label: "Best Overall Architecture", res: sweep.best_result });
     }
     return out;
-  }, [candidates, sweep]);
+  }, [candidates, include3Stage, sweep]);
 
   const leftControls = (
     <div style={s.pageStack}>
@@ -280,6 +292,33 @@ export function OptimizationView({
           Search Architecture Options
         </summary>
         <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", marginTop: "0.75rem" }}>
+          <div style={s.formGrid}>
+            <div style={s.fieldWrap}>
+              <label htmlFor="opt.strategy" style={s.fieldLabel}>Objective</label>
+              <select
+                id="opt.strategy"
+                style={s.input}
+                value={strategy}
+                onChange={(e) => setStrategy(e.target.value as OptimizationStrategy)}
+              >
+                <option value="minimize_cost">Minimize Flight Cost</option>
+                <option value="minimize_glow">Minimize GLOW</option>
+                <option value="balanced_trade">Balanced Mass / Cost</option>
+                <option value="pareto_frontier">Pareto Frontier</option>
+              </select>
+            </div>
+            <div style={s.fieldWrap}>
+              <label htmlFor="opt.dv_grid_steps" style={s.fieldLabel}>Delta-V Grid Steps</label>
+              <WheelSafeNumberInput
+                id="opt.dv_grid_steps"
+                ariaLabel="Delta-V Grid Steps"
+                value={dvGridSteps}
+                min={3}
+                max={12}
+                onChange={(val: number) => setDvGridSteps(Math.max(3, Math.min(12, Math.round(val))))}
+              />
+            </div>
+          </div>
           <label style={s.optionRow}>
             <input id="opt.include_3stage" type="checkbox" checked={include3Stage} onChange={(e) => setInclude3Stage(e.target.checked)} />
             <span>Include 3-Stage Configurations</span>

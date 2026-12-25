@@ -21,7 +21,7 @@ impl Default for TaccSettings {
             host: "ls6.tacc.utexas.edu".to_string(),
             username: "user".to_string(),
             allocation: "TG-AST0001".to_string(),
-            remote_case_root: "/scratch/rocketcfd".to_string(),
+            remote_case_root: "/scratch/rocket_autodesigner".to_string(),
             openfoam_module: "openfoam/2412".to_string(),
             queue: "normal".to_string(),
             nodes: 1,

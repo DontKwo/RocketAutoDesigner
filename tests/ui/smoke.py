@@ -3,19 +3,48 @@
 from __future__ import annotations
 
 import argparse
+from functools import partial
 import hashlib
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import importlib
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
+import threading
 import urllib.request
 
 from playwright.sync_api import Page, sync_playwright
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from capture_screenshots import SEARCH_DONE, launch_browser, start_headless_server  # noqa: E402
+
+class _QuietDistHandler(SimpleHTTPRequestHandler):
+    extensions_map = {
+        **SimpleHTTPRequestHandler.extensions_map,
+        ".wasm": "application/wasm",
+        ".js": "application/javascript; charset=utf-8",
+        ".mjs": "application/javascript; charset=utf-8",
+        ".css": "text/css; charset=utf-8",
+        ".svg": "image/svg+xml",
+    }
+
+    def log_message(self, format: str, *args: object) -> None:
+        _ = (format, args)
+
+    def do_POST(self) -> None:  # noqa: N802
+        self.send_response(404)
+        self.end_headers()
+
+
+def start_dist_server(ui_dist: Path) -> tuple[ThreadingHTTPServer, str]:
+    handler = partial(_QuietDistHandler, directory=str(ui_dist))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    return server, f"http://127.0.0.1:{server.server_address[1]}/"
 
 NAV_TABS = ["nav.optimize", "nav.studio", "nav.cfd", "nav.heritage", "nav.trade"]
 UNLABELLED = (
@@ -138,6 +167,9 @@ def exercise_optimize_and_header(page: Page, rec: EvidenceRecorder) -> None:
         rec.click(page, "nav.optimize", "Header")
 
     page.locator("summary", has_text="Search Architecture Options").first.click()
+    if page.locator("[id='opt.strategy']").count() > 0:
+        rec.select_value(page, "opt.strategy", "minimize_glow", "OptimizationView")
+        rec.select_value(page, "opt.strategy", "minimize_cost", "OptimizationView")
     rec.click(page, "opt.include_3stage", "OptimizationView")
     rec.click(page, "opt.include_3stage", "OptimizationView")
     rec.click(page, "opt.include_boosters", "OptimizationView")
@@ -202,6 +234,12 @@ def exercise_studio_and_cfd(page: Page, rec: EvidenceRecorder) -> None:
 
     rec.click(page, "cfd.import_sizer", "AeroCfdView")
     rec.select_value(page, "cfd.nosecone", "von_karman", "AeroCfdView")
+    if page.locator("[id='cfd.boattail_en']").count() > 0:
+        page.locator("summary", has_text="Advanced Fin").first.click()
+        rec.click(page, "cfd.boattail_en", "AeroCfdView")
+        rec.click(page, "cfd.boattail_en", "AeroCfdView")
+    if page.locator("[id='cfd.save_json']").count() > 0:
+        rec.click(page, "cfd.save_json", "AeroCfdView")
     rec.select_value(page, "cfd.mesh", "Medium", "AeroCfdView")
     rec.select_value(page, "cfd.dialect", "esi", "AeroCfdView")
     rec.select_value(page, "cfd.turb", "kOmegaSST", "AeroCfdView")
@@ -224,15 +262,21 @@ def exercise_studio_and_cfd(page: Page, rec: EvidenceRecorder) -> None:
     rec.click(page, "cfd.subtab_viewport", "AeroCfdView")
 
 
-def exercise_heritage_and_trade(page: Page, base_url: str, rec: EvidenceRecorder) -> None:
+def exercise_heritage_and_trade(page: Page, base_url: str, rec: EvidenceRecorder, use_wasm_only: bool = False) -> None:
     """Exercise Heritage Catalog, Model Validation, and Scale & Trade tabs."""
-    vehicles = api_count(base_url, "get_heritage_vehicles")
-    engines = api_count(base_url, "get_heritage_engines")
     rec.click(page, "nav.heritage", "Header")
-    page.wait_for_timeout(450)
+    page.wait_for_timeout(600)
     body = page.inner_text("body")
-    check("vehicle catalog button shows full count", f"Vehicles ({vehicles})" in body)
-    check("engine catalog button shows full count", f"Engines ({engines})" in body)
+    if use_wasm_only:
+        veh_m = re.search(r"Vehicles \((\d+)\)", body)
+        eng_m = re.search(r"Engines \((\d+)\)", body)
+        check("vehicle catalog button shows full count", bool(veh_m and int(veh_m.group(1)) >= 100), body[:120])
+        check("engine catalog button shows full count", bool(eng_m and int(eng_m.group(1)) >= 130), body[:120])
+    else:
+        vehicles = api_count(base_url, "get_heritage_vehicles")
+        engines = api_count(base_url, "get_heritage_engines")
+        check("vehicle catalog button shows full count", f"Vehicles ({vehicles})" in body)
+        check("engine catalog button shows full count", f"Engines ({engines})" in body)
     rec.fill_value(page, "heritage.search_input", "Falcon", "HeritageView")
     page.wait_for_timeout(200)
     check("vehicle search filters rows", "Falcon" in page.inner_text("body"))
@@ -286,10 +330,18 @@ def exercise_heritage_and_trade(page: Page, base_url: str, rec: EvidenceRecorder
     rec.click(page, "trade.tab_lineup", "ScaleAndTradeView")
 
 
-def desktop_checks(page: Page, base_url: str, rec: EvidenceRecorder) -> None:
+def desktop_checks(page: Page, base_url: str, rec: EvidenceRecorder, use_wasm_only: bool = False) -> None:
     """Run interactive UI checks across all 5 RocketAutoDesigner workspaces."""
     errors: list[str] = []
-    page.on("console", lambda msg: errors.append(msg.text) if msg.type == "error" else None)
+
+    def _on_console(msg: object) -> None:
+        if getattr(msg, "type", "") == "error":
+            text = str(getattr(msg, "text", ""))
+            if use_wasm_only and "404" in text:
+                return
+            errors.append(text)
+
+    page.on("console", _on_console)
     page.on("pageerror", lambda exc: errors.append(str(exc)))
     page.goto(base_url, wait_until="domcontentloaded")
     page.wait_for_selector("[data-testid='opt.run_search']", timeout=15000)
@@ -297,7 +349,7 @@ def desktop_checks(page: Page, base_url: str, rec: EvidenceRecorder) -> None:
     check("one h1", page.locator("h1").count() == 1)
     exercise_optimize_and_header(page, rec)
     exercise_studio_and_cfd(page, rec)
-    exercise_heritage_and_trade(page, base_url, rec)
+    exercise_heritage_and_trade(page, base_url, rec, use_wasm_only=use_wasm_only)
 
     for testid in NAV_TABS:
         rec.click(page, testid, "Header")
@@ -331,25 +383,38 @@ def viewport_checks(browser: object, base_url: str, width: int, height: int) -> 
 def main() -> int:
     """Start desktop headless server, execute smoke checks, optionally write evidence, and exit cleanly."""
     parser = argparse.ArgumentParser()
-    parser.add_argument("--binary", required=True)
+    parser.add_argument("--binary", default="")
+    parser.add_argument("--ui-dist", default="")
     parser.add_argument("--write-evidence", action="store_true")
     args = parser.parse_args()
     recorder = EvidenceRecorder()
-    proc, base_url = start_headless_server(Path(args.binary))
+    use_wasm_only = bool(args.ui_dist) and not args.binary
+    if use_wasm_only:
+        dist_srv, base_url = start_dist_server(Path(args.ui_dist))
+        proc = None
+    else:
+        if not args.binary:
+            raise SystemExit("Pass --binary or --ui-dist")
+        dist_srv = None
+        proc, base_url = start_headless_server(Path(args.binary))
     try:
         with sync_playwright() as pw:
             browser = launch_browser(pw)
-            desktop_checks(browser.new_page(viewport={"width": 1280, "height": 800}), base_url, recorder)
+            desktop_checks(browser.new_page(viewport={"width": 1280, "height": 800}), base_url, recorder, use_wasm_only=use_wasm_only)
             for width, height in ((1920, 1080), (768, 1024), (360, 780)):
                 viewport_checks(browser, base_url, width, height)
             browser.close()
     finally:
-        proc.terminate()
-        try:
-            proc.wait(timeout=5)
-        except subprocess.TimeoutExpired:
-            proc.kill()
-            proc.wait(timeout=5)
+        if dist_srv is not None:
+            dist_srv.shutdown()
+            dist_srv.server_close()
+        if proc is not None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait(timeout=5)
     if args.write_evidence:
         root_dir = Path(__file__).resolve().parents[2]
         recorder.attach_manifest_hashes(root_dir)

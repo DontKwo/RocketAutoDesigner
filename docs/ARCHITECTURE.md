@@ -4,7 +4,7 @@ A desktop launch vehicle conceptual sizing, heritage cataloging, and interactive
 
 ## 0. Rules of Engagement & Implementation Philosophy
 
-This document defines the complete architecture, mathematical models, data schemas, visual layouts, and implementation roadmap for RocketSizer.
+This document defines the complete architecture, mathematical models, data schemas, visual layouts, and implementation roadmap for RocketAutoDesigner.
 
 1. **Physical & Mathematical Rigor**: Every equation decomposes into named intermediate terms with physical units. No hidden heuristics or arbitrary magic constants.
 2. **Data Provenance**: Every number in the heritage tables links to a primary verified citation (document title, author, year, page number, URL) or an explicit mathematical derivation.
@@ -14,7 +14,7 @@ This document defines the complete architecture, mathematical models, data schem
 
 ## 1. Product Summary & Feature Scope
 
-RocketSizer is an aerospace engineering workstation for rapid launch vehicle architecture evaluation, parametric trade studies, and heritage rocket/engine intelligence.
+RocketAutoDesigner is an aerospace engineering workstation for rapid launch vehicle architecture evaluation, parametric trade studies, aerodynamic panel analysis, OpenFOAM CFD case setup, and heritage rocket/engine intelligence.
 
 ### 1.1 Core Capabilities
 - Hybrid Sizing Engine: Explores discrete engine combinations, booster stages, and propellant types via combinatorial search, while offering an interactive manual sandbox where every parameter can be modified with real-time recalculation.
@@ -284,7 +284,7 @@ Standard Mission Presets:
 - TMI (Trans-Mars Injection): $\Delta V = 12,850\text{ m/s}$ (42,159 ft/s).
 
 ### 4.2 Event-Based Ascent Milestones
-RocketSizer decomposes each stage into discrete in-flight flight events:
+RocketAutoDesigner decomposes each stage into discrete in-flight flight events:
 
 1. **Fairing Jettison Sub-Phasing**:
 The upper stage burn is split into two distinct mass integration regimes:
@@ -350,7 +350,7 @@ The solver models both primary separation architectures:
 
 ## 5. Structural Mechanics & Material Sizing
 
-RocketSizer pairs empirical mass fraction baselines with a physics-based pressure vessel structural model.
+RocketAutoDesigner pairs empirical mass fraction baselines with a physics-based pressure vessel structural model.
 
 ### 5.1 Pressure Vessel Wall Thickness & Hoop Stress
 Tank barrel wall thickness $t_{\text{wall}}$ is calculated from maximum expected operating pressure (MEOP), hydrostatic liquid head, and material yield strength:
@@ -403,7 +403,7 @@ The sizing engine flags stages with insufficient propellant margin for long-dura
 
 ## 6. Propulsion & "Rubber Engine" Parametric Scaling
 
-RocketSizer enables both discrete heritage engine selection and parametric scaling of custom ("rubber") engines.
+RocketAutoDesigner enables both discrete heritage engine selection and parametric scaling of custom ("rubber") engines.
 
 ### 6.1 Rubber Engine Scaling Laws
 When rubber engine mode is active, the user specifies desired thrust $T_{\text{target}}$ and propellant cycle family. The engine calculates all physical properties using aerospace scaling exponents:
@@ -451,7 +451,7 @@ $$C_{D,0} \approx \frac{0.80}{\lambda^{1.65}} + C_{f, \text{skin}} \cdot \left(\
 
 ## 8. Parametric Cost Model
 
-RocketSizer incorporates a full parametric life-cycle cost engine based on established aerospace cost estimation relationships (NASA PCEC, TRANSCOST, and commercial launch market regressions).
+RocketAutoDesigner incorporates a full parametric life-cycle cost engine based on established aerospace cost estimation relationships (NASA PCEC, TRANSCOST, and commercial launch market regressions).
 
 ### 8.1 Cost Decomposition
 The cost model outputs costs across four distinct tiers:
@@ -523,7 +523,7 @@ Where:
 
 ## 9. Optimization Architecture & Objective Formulations
 
-RocketSizer allows the user to solve architectures across multiple optimization regimes.
+RocketAutoDesigner allows the user to solve architectures across multiple optimization regimes.
 
 ### 9.1 Multi-Objective Function Formulation
 The solver optimizes a configurable scalar fitness score:
@@ -620,7 +620,7 @@ The interface presents five specialized workspaces accessible via a persistent t
 5. **Trade & Sensitivity Studio**: 2D/3D trade curves, Pareto frontiers, and multi-format report exports.
 
 ### 11.1 Header & Global Bar
-- **App Brand**: `RocketSizer` logo and active project title.
+- **App Brand**: `RocketAutoDesigner` logo and active project title.
 - **Unit Toggle Button**: Global switch between `Metric (SI)` and `Imperial (US)`. Changes all inputs, tables, tooltips, and plot axes instantly.
 - **Currency Year Picker**: Adjusts all historical cost comparisons (e.g. FY2026$ vs original dollar year).
 - **Active Vehicle Summary Pill**: Displays current GLOW, LEO Payload, Cost/Launch, and Feasibility Status (Green Check / Red Warning).
@@ -733,7 +733,7 @@ pub fn scale_rubber_engine(
 ## 13. File Tree & Workspace Structure
 
 ```
-RocketSizer/
+RocketAutoDesigner/
 ├── src-tauri/                       # Rust desktop application backend
 │   ├── Cargo.toml
 │   ├── tauri.conf.json
@@ -828,7 +828,7 @@ To ensure the sizing algorithms and cost models produce realistic, publication-g
 Development proceeds phase-by-phase. Each phase must be committed and verified before the next begins.
 
 - **Phase 1: Rust Core Numerical Engine & Provenance Schemas**
-  - Implement `rocket_sizer_core` crate with orbital mechanics, delta-V budget integrator, and multistage mass fraction solver.
+  - Implement `rocket-physics`, `rocket-catalog`, and `rocket-sizing` crates with orbital mechanics, delta-V budget integrator, and multistage mass fraction solver.
   - Implement flight event milestones: atmospheric fairing jettison mass step, Max-Q load relief bucket, and G-limit throttle clamping.
   - Implement multi-mode reusability allocator: RTLS boostback, downrange barge landing (ASDS), and parachute recovery burns.
   - Implement pressure vessel structural models (hoop stress, buckling) with Al-Li, CFRP, and 304L material presets.
@@ -859,7 +859,7 @@ Development proceeds phase-by-phase. Each phase must be committed and verified b
 - **Phase 5: Trade Study Studio, Export Engine & Final Integration**
   - Implement Recharts / Plotly.js trade curves (GLOW vs Payload, Cost vs Payload, Staging dV Split).
   - Implement multi-format export: standalone SVG drawings, high-res PNG, CSV tables, and Markdown/PDF design briefs.
-  - Complete git initialization, GitHub repository creation (`DontKwo/RocketSizer`), branch protection rulesets, and secret scanning setup.
+  - Complete git initialization, GitHub repository creation (`DontKwo/RocketAutoDesigner`), branch protection rulesets, and secret scanning setup.
 
 
 ## Related Documentation

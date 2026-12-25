@@ -1,14 +1,14 @@
 # Android APK Installation Guide
 
-Install `RocketSizer` directly on your Android phone or tablet (Android 8 through Android 15, including Pixel and Samsung Galaxy One UI).
+Install `RocketAutoDesigner` directly on your Android phone or tablet (Android 8 through Android 15, including Pixel and Samsung Galaxy One UI).
 
 ---
 
 ## Step 1: Download the Official APK
 
-1. Open [DontKwo/RocketSizer Releases](https://github.com/DontKwo/RocketSizer/releases/latest) on your phone browser.
-2. Tap `RocketSizer-Android.apk` to download it.
-3. If your browser asks *"File might be harmful. Download anyway?"*, confirm the URL shows `github.com/DontKwo/RocketSizer` and tap **Download anyway**.
+1. Open [DontKwo/RocketAutoDesigner Releases](https://github.com/DontKwo/RocketAutoDesigner/releases/latest) on your phone browser.
+2. Tap `RocketAutoDesigner-Android.apk` to download it.
+3. If your browser asks *"File might be harmful. Download anyway?"*, confirm the URL shows `github.com/DontKwo/RocketAutoDesigner` and tap **Download anyway**.
 
 ---
 
@@ -37,7 +37,7 @@ Android grants APK installation permission per opener app (**Chrome**, **Firefox
 
 ## Step 4: Install the APK
 
-1. Tap the completed `RocketSizer-Android.apk` download notification or open it in **Files** -> **Downloads**.
+1. Tap the completed `RocketAutoDesigner-Android.apk` download notification or open it in **Files** -> **Downloads**.
 2. Tap **Install**.
 3. If Play Protect prompts **More details**, tap **Install anyway** after confirming the repository URL above.
 4. Re-enable Samsung **Auto Blocker** (if disabled in Step 2) and revoke **Install unknown apps** if desired.
@@ -46,7 +46,7 @@ Android grants APK installation permission per opener app (**Chrome**, **Firefox
 
 ## Related Documentation
 
-- [RocketSizer Overview](../README.md)
+- [RocketAutoDesigner Overview](../README.md)
 - [Desktop Installation Guide](INSTALLATION.md)
 - [User Guide](USER_GUIDE.md)
 

@@ -1,4 +1,4 @@
-# Contributing to RocketSizer
+# Contributing to RocketAutoDesigner
 
 Thanks for taking the time. Bug reports, fixes, docs and translations are all welcome.
 

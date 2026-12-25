@@ -2359,7 +2359,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rocket_sizer_desktop"
+name = "rocket_auto_designer_desktop"
 version = "0.3.0"
 dependencies = [
  "adt-tauri-host",

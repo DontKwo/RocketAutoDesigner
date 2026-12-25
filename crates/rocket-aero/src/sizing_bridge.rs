@@ -2,7 +2,7 @@ use rocket_catalog::{FairingProfile, VehicleConfiguration, VehicleSizingResult};
 
 use crate::analytical::GeometryParams;
 
-/// Derive parametric RocketCFD vehicle dimensions directly from a sized launch vehicle.
+/// Derive parametric Aero & CFD vehicle dimensions directly from a sized launch vehicle.
 pub fn geometry_params_from_sized_vehicle(
     config: &VehicleConfiguration,
     sized: &VehicleSizingResult,

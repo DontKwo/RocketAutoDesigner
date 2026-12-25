@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-RocketSizer is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 DontKwo`). This document lists open-source libraries, frontend frameworks, and engineering reference sources used by the project.
+RocketAutoDesigner is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 DontKwo`). This document lists open-source libraries, frontend frameworks, and engineering reference sources used by the project.
 
 ## Rust Dependencies
 
