@@ -1,0 +1,513 @@
+{
+  "id": {
+    "value": "tq_12",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "TQ-12 (Tianque-12)",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "LandSpace",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "China",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "status": {
+    "value": "active",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propulsion_type": {
+    "value": "liquid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant": {
+    "value": "lox_ch4",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cycle": {
+    "value": "gas_generator",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "oxidizer_fuel_ratio": {
+    "value": 3.5,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_sl_n": {
+    "value": 657000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_vac_n": {
+    "value": 785000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_sl_s": {
+    "value": 284.5,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_vac_s": {
+    "value": 337.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_avg_s": {
+    "value": 310.8,
+    "canonical_unit": "s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Isp_avg = 0.5 * (Isp_sl + Isp_vac)",
+      "input_parameters": {
+        "isp_sl_s": "284.5",
+        "isp_vac_s": "337.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Arithmetic mean",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "mass_flow_rate_kg_s": {
+    "value": 237.53,
+    "canonical_unit": "kg/s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "mdot = F_vac / (Isp_vac * g0)",
+      "input_parameters": {
+        "F_vac_n": "785000",
+        "Isp_vac_s": "337.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "chamber_pressure_bar": {
+    "value": 101.0,
+    "canonical_unit": "bar",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "expansion_ratio": {
+    "value": 18.0,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "min_throttle_pct": {
+    "value": 50.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_throttle_pct": {
+    "value": 105.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "restarts_rated": {
+    "value": 1,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "dry_mass_kg": {
+    "value": 790.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "height_m": {
+    "value": 2.6,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "nozzle_diameter_m": {
+    "value": 1.1,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "gimbal_envelope_dia_m": {
+    "value": 1.64,
+    "canonical_unit": "m",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "D_env = D_noz + 2 * L_noz * sin(theta_gimbal)",
+      "input_parameters": {
+        "nozzle_dia_m": "1.1",
+        "gimbal_deg": "6.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Small-angle TVC sweep geometry",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "tvc_gimbal_range_deg": {
+    "value": 6.0,
+    "canonical_unit": "deg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_to_weight_vac": {
+    "value": 101.33,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "T/W_vac = F_vac / (m_dry * g0)",
+      "input_parameters": {
+        "F_vac_n": "785000",
+        "m_dry_kg": "790"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "unit_cost_usd": {
+    "value": 1900000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 240000000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
+      "author": "LandSpace Technology Corporation",
+      "publisher": "AIAA / Chinese Journal of Aeronautics",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "TQ-12 (Tianque-12) Propulsion Data",
+      "direct_url": "https://www.landspace.com/en/rocket.html",
+      "document_id": "landspace_zq2_tq12",
+      "excerpt": "Zhuque-2 orbital-first methalox gas-generator engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant_mass_kg": null,
+  "total_mass_kg": null,
+  "burn_time_s": null
+}

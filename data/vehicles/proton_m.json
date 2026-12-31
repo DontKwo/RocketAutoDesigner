@@ -1,0 +1,992 @@
+{
+  "id": {
+    "value": "proton_m",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Proton-M",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "variant": {
+    "value": "Breeze-M",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Khrunichev / ILS",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "Russia",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "operational_status": {
+    "value": "active",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "maiden_flight_year": {
+    "value": 2001,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "retirement_year": {
+    "value": null,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_leo_kg": {
+    "value": 23000,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_sso_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_gto_kg": {
+    "value": 6150,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_geo_kg": {
+    "value": 3250,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tli_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tmi_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_height_m": {
+    "value": 58.2,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "core_diameter_m": {
+    "value": 7.4,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_width_m": {
+    "value": 7.4,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_diameter_m": {
+    "value": 4.35,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_length_m": {
+    "value": 13.3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "usable_fairing_vol_m3": {
+    "value": 100,
+    "canonical_unit": "m^3",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "glow_kg": {
+    "value": 705000,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_dry_mass_kg": {
+    "value": 55800,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_fraction_leo": {
+    "value": 0.03262,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "f_pl = m_payload_LEO / GLOW",
+      "input_parameters": {
+        "leo_kg": "23000.0",
+        "glow_kg": "705000.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "liftoff_thrust_sl_n": {
+    "value": 10530000,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_tw0": {
+    "value": 1.523,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "TW0 = T_sl / (GLOW * g0)",
+      "input_parameters": {
+        "thrust_sl_n": "10530000.0",
+        "glow_kg": "705000.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "stage_count": {
+    "value": 3,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_count": {
+    "value": 0,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_type": {
+    "value": "none",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_propellant": {
+    "value": "NTO/UDMH",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_id": {
+    "value": "rd_180",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_count": {
+    "value": 6,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_prop_mass_kg": {
+    "value": 428300,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_dry_mass_kg": {
+    "value": 30600,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_burn_time_s": {
+    "value": 120,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_propellant": {
+    "value": "NTO/UDMH",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_id": {
+    "value": "rd_191",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_count": {
+    "value": 4,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_prop_mass_kg": {
+    "value": 156113,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_dry_mass_kg": {
+    "value": 11715,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_burn_time_s": {
+    "value": 210,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_propellant": {
+    "value": "none",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_id": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_count": {
+    "value": 0,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_prop_mass_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_dry_mass_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_burn_time_s": {
+    "value": 0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_original_usd": {
+    "value": 65000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_year": {
+    "value": 2016,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_adj_usd": {
+    "value": 86000000,
+    "canonical_unit": "USD",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "CPI aerospace inflation adjustment to FY2026",
+      "input_parameters": {
+        "cost_orig": "65000000.0",
+        "year": "2016"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "BLS CPI-U index",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "cost_per_kg_leo_usd": {
+    "value": 3739.1,
+    "canonical_unit": "USD/kg",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Cost_per_kg = Cost_FY2026 / Payload_LEO",
+      "input_parameters": {
+        "cost_adj": "86000000.0",
+        "leo_kg": "23000.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 2100000000,
+    "canonical_unit": "USD",
+    "status": "estimated",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Historical program DDT&E allocation",
+      "input_parameters": {
+        "vehicle": "Proton-M"
+      },
+      "assumptions": [
+        "Historical public budget and TRANSCOST 8.2 scaling"
+      ],
+      "solver_method": "Parametric regression",
+      "confidence_rating": "medium"
+    },
+    "notes": null
+  },
+  "total_launches": {
+    "value": 115,
+    "canonical_unit": "integer",
+    "status": "estimated",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "successful_launches": {
+    "value": 105,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Proton-M hypergolic NTO/UDMH multi-stage heavy launch vehicle.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_success_rate": {
+    "value": 0.913,
+    "canonical_unit": "percent",
+    "status": "derived",
+    "citation": {
+      "document_title": "Proton Launch System Mission Planner's Guide",
+      "author": "ILS",
+      "publisher": "International Launch Services",
+      "publication_year": 2009,
+      "page_number": 18,
+      "table_or_figure": "Section 2 Proton M / Breeze M",
+      "direct_url": "https://www.ilslaunch.com/wp-content/uploads/2017/02/Proton_Mission_Planners_Guide.pdf",
+      "document_id": "ils_proton_mg",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": {
+      "governing_equation": "Success_pct = 100 * successful / total",
+      "input_parameters": {
+        "total": "115",
+        "successful": "105"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  }
+}

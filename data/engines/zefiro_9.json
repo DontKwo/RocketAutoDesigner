@@ -1,0 +1,565 @@
+{
+  "id": {
+    "value": "zefiro_9",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Zefiro 9A",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Avio",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "Italy",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "status": {
+    "value": "active",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propulsion_type": {
+    "value": "solid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant": {
+    "value": "solid_htpb",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cycle": {
+    "value": "solid_motor",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "oxidizer_fuel_ratio": {
+    "value": 0.0,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_sl_n": {
+    "value": 210000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_vac_n": {
+    "value": 314000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_sl_s": {
+    "value": 235.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_vac_s": {
+    "value": 295.2,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_avg_s": {
+    "value": 265.1,
+    "canonical_unit": "s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Isp_avg = 0.5 * (Isp_sl + Isp_vac)",
+      "input_parameters": {
+        "isp_sl_s": "235.0",
+        "isp_vac_s": "295.2"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Arithmetic mean",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "mass_flow_rate_kg_s": {
+    "value": 108.47,
+    "canonical_unit": "kg/s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "mdot = F_vac / (Isp_vac * g0)",
+      "input_parameters": {
+        "F_vac_n": "314000",
+        "Isp_vac_s": "295.2"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "chamber_pressure_bar": {
+    "value": 75.0,
+    "canonical_unit": "bar",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "expansion_ratio": {
+    "value": 56.0,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "min_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "restarts_rated": {
+    "value": 0,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "dry_mass_kg": {
+    "value": 910.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "height_m": {
+    "value": 3.9,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "nozzle_diameter_m": {
+    "value": 1.9,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "gimbal_envelope_dia_m": {
+    "value": 2.72,
+    "canonical_unit": "m",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "D_env = D_noz + 2 * L_noz * sin(theta_gimbal)",
+      "input_parameters": {
+        "nozzle_dia_m": "1.9",
+        "gimbal_deg": "6.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Small-angle TVC sweep geometry",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "tvc_gimbal_range_deg": {
+    "value": 6.0,
+    "canonical_unit": "deg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_to_weight_vac": {
+    "value": 35.19,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "T/W_vac = F_vac / (m_dry * g0)",
+      "input_parameters": {
+        "F_vac_n": "314000",
+        "m_dry_kg": "910"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "unit_cost_usd": {
+    "value": 3500000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 170000000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant_mass_kg": {
+    "value": 10567.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_mass_kg": {
+    "value": 11477.0,
+    "canonical_unit": "kg",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "m_total = m_dry + m_propellant",
+      "input_parameters": {
+        "m_dry_kg": "910",
+        "m_prop_kg": "10567.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "burn_time_s": {
+    "value": 119.6,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega-C User's Manual Issue 0 Revision 0",
+      "author": "Arianespace / Avio",
+      "publisher": "Arianespace",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Zefiro 9A Propulsion Data",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2018/07/Vega-C-user-manual_Issue-0_Rev-0_20180705.pdf",
+      "document_id": "arianespace_vegac_um",
+      "excerpt": "Vega / Vega-C third-stage vacuum HTPB composite solid motor."
+    },
+    "derivation": null,
+    "notes": null
+  }
+}

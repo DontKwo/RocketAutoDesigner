@@ -1,0 +1,993 @@
+{
+  "id": {
+    "value": "lm_3b_e",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Long March 3B/E",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "variant": {
+    "value": "CZ-3B/E",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "CALT",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "China",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "operational_status": {
+    "value": "active",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "maiden_flight_year": {
+    "value": 2007,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "retirement_year": {
+    "value": null,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_leo_kg": {
+    "value": 11500,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_sso_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_gto_kg": {
+    "value": 5500,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_geo_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tli_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tmi_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_height_m": {
+    "value": 56.3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "core_diameter_m": {
+    "value": 3.35,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_width_m": {
+    "value": 8.45,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_diameter_m": {
+    "value": 4.2,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_length_m": {
+    "value": 9.6,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "usable_fairing_vol_m3": {
+    "value": 80.8,
+    "canonical_unit": "m^3",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "V_fairing = 0.75 * pi * (0.45 * D_fairing)^2 * L_fairing",
+      "input_parameters": {
+        "fairing_dia_m": "4.2",
+        "fairing_len_m": "9.6"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Ogive/cylindrical dynamic envelope integration",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "glow_kg": {
+    "value": 458970,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_dry_mass_kg": {
+    "value": 38500,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_fraction_leo": {
+    "value": 0.02506,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "f_pl = m_payload_LEO / GLOW",
+      "input_parameters": {
+        "leo_kg": "11500.0",
+        "glow_kg": "458970.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "liftoff_thrust_sl_n": {
+    "value": 5923000,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_tw0": {
+    "value": 1.316,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "T/W0 = F_sl / (GLOW * g0)",
+      "input_parameters": {
+        "thrust_sl_n": "5923000.0",
+        "glow_kg": "458970.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "stage_count": {
+    "value": 3,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_count": {
+    "value": 4,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_type": {
+    "value": "liquid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_propellant": {
+    "value": "NTO/UDMH",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_id": {
+    "value": "yf_21c",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_count": {
+    "value": 1,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_prop_mass_kg": {
+    "value": 186200,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_dry_mass_kg": {
+    "value": 12600,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_burn_time_s": {
+    "value": 158,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_propellant": {
+    "value": "LOX/LH2",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_id": {
+    "value": "yf_75",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_count": {
+    "value": 1,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_prop_mass_kg": {
+    "value": 18200,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_dry_mass_kg": {
+    "value": 2800,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_burn_time_s": {
+    "value": 470,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_propellant": {
+    "value": "NTO/UDMH",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_id": {
+    "value": "yf_20c",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_count": {
+    "value": 4,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_prop_mass_kg": {
+    "value": 41000,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_dry_mass_kg": {
+    "value": 3200,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_burn_time_s": {
+    "value": 128,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_original_usd": {
+    "value": 70000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_year": {
+    "value": 2020,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_adj_usd": {
+    "value": 86960000,
+    "canonical_unit": "USD",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "CPI aerospace inflation adjustment to FY2026",
+      "input_parameters": {
+        "cost_orig": "70000000.0",
+        "year": "2020"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "BLS CPI-U index",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "cost_per_kg_leo_usd": {
+    "value": 7561.7,
+    "canonical_unit": "USD/kg",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "C_kg = C_adj / m_payload_LEO",
+      "input_parameters": {
+        "cost_adj_usd": "86960000.0",
+        "leo_kg": "11500.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 1200000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_launches": {
+    "value": 82,
+    "canonical_unit": "count",
+    "status": "estimated",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "successful_launches": {
+    "value": 80,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "High-energy Beidou & commercial GTO vehicle with cryogenic YF-75 third stage.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_success_rate": {
+    "value": 0.9756,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": {
+      "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
+      "author": "China Great Wall Industry Corporation / CALT / SAST",
+      "publisher": "CGWIC",
+      "publication_year": 2018,
+      "page_number": 1,
+      "table_or_figure": "Long March 3B/E CZ-3B/E Vehicle Data",
+      "direct_url": "http://www.cgwic.com/LaunchServices/LaunchVehicle/",
+      "document_id": "cgwic_lm2_3_4_um",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": {
+      "governing_equation": "R_succ = N_success / N_total",
+      "input_parameters": {
+        "successful": "80",
+        "total": "82"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  }
+}

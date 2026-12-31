@@ -1,0 +1,993 @@
+{
+  "id": {
+    "value": "terran_1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Terran 1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "variant": {
+    "value": "Block 1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Relativity Space",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "USA",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "operational_status": {
+    "value": "retired",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "maiden_flight_year": {
+    "value": 2023,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "retirement_year": {
+    "value": 2023,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_leo_kg": {
+    "value": 1250,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_sso_kg": {
+    "value": 900,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_gto_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_geo_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tli_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tmi_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_height_m": {
+    "value": 33.5,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "core_diameter_m": {
+    "value": 2.28,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_width_m": {
+    "value": 3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_diameter_m": {
+    "value": 3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_length_m": {
+    "value": 6.8,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "usable_fairing_vol_m3": {
+    "value": 29.2,
+    "canonical_unit": "m^3",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "V_fairing = 0.75 * pi * (0.45 * D_fairing)^2 * L_fairing",
+      "input_parameters": {
+        "fairing_dia_m": "3.0",
+        "fairing_len_m": "6.8"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Ogive/cylindrical dynamic envelope integration",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "glow_kg": {
+    "value": 92800,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_dry_mass_kg": {
+    "value": 9500,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_fraction_leo": {
+    "value": 0.01347,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "f_pl = m_payload_LEO / GLOW",
+      "input_parameters": {
+        "leo_kg": "1250.0",
+        "glow_kg": "92800.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "liftoff_thrust_sl_n": {
+    "value": 900000,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_tw0": {
+    "value": 0.989,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "T/W0 = F_sl / (GLOW * g0)",
+      "input_parameters": {
+        "thrust_sl_n": "900000.0",
+        "glow_kg": "92800.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "stage_count": {
+    "value": 2,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_count": {
+    "value": 0,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_type": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_propellant": {
+    "value": "LOX/CH4",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_id": {
+    "value": "aeon_1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_count": {
+    "value": 9,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_prop_mass_kg": {
+    "value": 71000,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_dry_mass_kg": {
+    "value": 7200,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_burn_time_s": {
+    "value": 180,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_propellant": {
+    "value": "LOX/CH4",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_id": {
+    "value": "aeon_1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_count": {
+    "value": 1,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_prop_mass_kg": {
+    "value": 12000,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_dry_mass_kg": {
+    "value": 1800,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_burn_time_s": {
+    "value": 330,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_propellant": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_id": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_count": {
+    "value": 0,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_prop_mass_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_dry_mass_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_burn_time_s": {
+    "value": 0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_original_usd": {
+    "value": 12000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_year": {
+    "value": 2023,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_adj_usd": {
+    "value": 12660000,
+    "canonical_unit": "USD",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "CPI aerospace inflation adjustment to FY2026",
+      "input_parameters": {
+        "cost_orig": "12000000.0",
+        "year": "2023"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "BLS CPI-U index",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "cost_per_kg_leo_usd": {
+    "value": 10128,
+    "canonical_unit": "USD/kg",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "C_kg = C_adj / m_payload_LEO",
+      "input_parameters": {
+        "cost_adj_usd": "12660000.0",
+        "leo_kg": "1250.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 500000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_launches": {
+    "value": 1,
+    "canonical_unit": "count",
+    "status": "estimated",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "successful_launches": {
+    "value": 0,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "World first 3D-printed methalox orbital launch vehicle.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_success_rate": {
+    "value": 0,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": {
+      "document_title": "Terran 1 and Terran R Technical Specifications",
+      "author": "Relativity Space",
+      "publisher": "Relativity Space",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Terran 1 Block 1 Vehicle Data",
+      "direct_url": "https://www.relativityspace.com/terran-r",
+      "document_id": "relativity_terran_pug",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": {
+      "governing_equation": "R_succ = N_success / N_total",
+      "input_parameters": {
+        "successful": "0",
+        "total": "1"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  }
+}

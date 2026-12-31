@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and virtual environments
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+ENV/
+.ai-dev-tools/
+.toolchain/
+.ai_context_index.sqlite*
+.triage/
+.ai_checkpoints/
+.pi/
+artifacts/
+lint_report*.txt
+scripts/lint_report*.txt
+.lint_cache.json
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+**/target/
+
+# Node / Web dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+target/
+**/target/
+wasm-pkg/
+**/wasm-pkg/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/
+android/app/release-keystore.jks
+build/
+*.tsbuildinfo
+*.exe
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+.env
+.env.local
+*.local

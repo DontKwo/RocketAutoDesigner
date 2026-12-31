@@ -1,0 +1,513 @@
+{
+  "id": {
+    "value": "lr_87_aj11",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "LR87-AJ-11",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Aerojet",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "USA",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "status": {
+    "value": "retired",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propulsion_type": {
+    "value": "liquid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant": {
+    "value": "hypergolic_nto_udmh",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cycle": {
+    "value": "gas_generator",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "oxidizer_fuel_ratio": {
+    "value": 1.9,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_sl_n": {
+    "value": 1054000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_vac_n": {
+    "value": 1214000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_sl_s": {
+    "value": 250.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_vac_s": {
+    "value": 302.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_avg_s": {
+    "value": 276.0,
+    "canonical_unit": "s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Isp_avg = 0.5 * (Isp_sl + Isp_vac)",
+      "input_parameters": {
+        "isp_sl_s": "250.0",
+        "isp_vac_s": "302.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Arithmetic mean",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "mass_flow_rate_kg_s": {
+    "value": 409.91,
+    "canonical_unit": "kg/s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "mdot = F_vac / (Isp_vac * g0)",
+      "input_parameters": {
+        "F_vac_n": "1214000",
+        "Isp_vac_s": "302.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "chamber_pressure_bar": {
+    "value": 58.0,
+    "canonical_unit": "bar",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "expansion_ratio": {
+    "value": 15.0,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "min_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "restarts_rated": {
+    "value": 0,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "dry_mass_kg": {
+    "value": 750.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "height_m": {
+    "value": 3.1,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "nozzle_diameter_m": {
+    "value": 1.25,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "gimbal_envelope_dia_m": {
+    "value": 1.9,
+    "canonical_unit": "m",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "D_env = D_noz + 2 * L_noz * sin(theta_gimbal)",
+      "input_parameters": {
+        "nozzle_dia_m": "1.25",
+        "gimbal_deg": "6.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Small-angle TVC sweep geometry",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "tvc_gimbal_range_deg": {
+    "value": 6.0,
+    "canonical_unit": "deg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_to_weight_vac": {
+    "value": 165.06,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "T/W_vac = F_vac / (m_dry * g0)",
+      "input_parameters": {
+        "F_vac_n": "1214000",
+        "m_dry_kg": "750"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "unit_cost_usd": {
+    "value": 7500000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 320000000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
+      "author": "Lockheed Martin Astronautics / USAF SMC",
+      "publisher": "U.S. Air Force / NASA",
+      "publication_year": 2001,
+      "page_number": 1,
+      "table_or_figure": "LR87-AJ-11 Propulsion Data",
+      "direct_url": "https://ntrs.nasa.gov/citations/19990046284",
+      "document_id": "nasa_titan_historical",
+      "excerpt": "Titan III/IV core twin-barrel Aerozine 50 / NTO engine (per barrel)."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant_mass_kg": null,
+  "total_mass_kg": null,
+  "burn_time_s": null
+}

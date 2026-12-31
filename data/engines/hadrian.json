@@ -1,0 +1,509 @@
+{
+  "id": {
+    "value": "hadrian",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Hadrian",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Ursa Major",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "United States",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "status": {
+    "value": "flight_proven",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propulsion_type": {
+    "value": "liquid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant": {
+    "value": "lox_rp1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cycle": {
+    "value": "staged_combustion",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "oxidizer_fuel_ratio": {
+    "value": 2.55,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_sl_n": {
+    "value": 22240.0,
+    "canonical_unit": "newton",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_vac_n": {
+    "value": 24500.0,
+    "canonical_unit": "newton",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_sl_s": {
+    "value": 280.0,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_vac_s": {
+    "value": 315.0,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_avg_s": {
+    "value": 305.0,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "mass_flow_rate_kg_s": {
+    "value": 7.93,
+    "canonical_unit": "kg_per_s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "chamber_pressure_bar": {
+    "value": 95.0,
+    "canonical_unit": "bar",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "expansion_ratio": {
+    "value": 35.0,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "min_throttle_pct": {
+    "value": 60.0,
+    "canonical_unit": "percentage",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percentage",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "restarts_rated": {
+    "value": 5,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "dry_mass_kg": {
+    "value": 48.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "height_m": {
+    "value": 0.85,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "nozzle_diameter_m": {
+    "value": 0.42,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "gimbal_envelope_dia_m": {
+    "value": 0.52,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "tvc_gimbal_range_deg": {
+    "value": 4.5,
+    "canonical_unit": "degree",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_to_weight_vac": {
+    "value": 52.048015037415084,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "unit_cost_usd": {
+    "value": 280000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 18000000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Hadrian Liquid Rocket Engine Technical Overview",
+      "author": "Ursa Major Technologies",
+      "publisher": "Ursa Major",
+      "publication_year": 2023,
+      "page_number": 1,
+      "table_or_figure": "Hadrian Performance Envelope",
+      "direct_url": "https://www.ursamajor.com/hadrian",
+      "document_id": "ursa_major_hadrian_spec_2023",
+      "excerpt": "High-pressure staged combustion LOX/kerosene rocket engine producing 5,000 lbf."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant_mass_kg": null,
+  "total_mass_kg": null,
+  "burn_time_s": null
+}

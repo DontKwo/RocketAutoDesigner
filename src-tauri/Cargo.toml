@@ -1,0 +1,27 @@
+[package]
+name = "rocket_auto_designer_desktop"
+version = "0.3.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/DontKwo/RocketAutoDesigner"
+description = "RocketAutoDesigner native Tauri v2 desktop application for launch vehicle sizing, aerodynamic analysis, and OpenFOAM CFD."
+
+[[bin]]
+name = "rocket_auto_designer_desktop"
+path = "src/main.rs"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+adt-tauri-host = { git = "https://github.com/DontKwo/ai-dev-tools.git", tag = "v0.5.0" }
+rocket-aero = { path = "../crates/rocket-aero" }
+rocket-catalog = { path = "../crates/rocket-catalog" }
+rocket-cfd = { path = "../crates/rocket-cfd" }
+rocket-sizing = { path = "../crates/rocket-sizing" }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

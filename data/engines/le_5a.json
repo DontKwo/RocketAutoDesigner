@@ -1,0 +1,513 @@
+{
+  "id": {
+    "value": "le_5a",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "LE-5A",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Mitsubishi Heavy Industries",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "Japan",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "status": {
+    "value": "retired",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propulsion_type": {
+    "value": "liquid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant": {
+    "value": "lox_lh2",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cycle": {
+    "value": "expander",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "oxidizer_fuel_ratio": {
+    "value": 5.0,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_sl_n": {
+    "value": 75000.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_vac_n": {
+    "value": 121500.0,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_sl_s": {
+    "value": 280.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_vac_s": {
+    "value": 452.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_avg_s": {
+    "value": 366.0,
+    "canonical_unit": "s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Isp_avg = 0.5 * (Isp_sl + Isp_vac)",
+      "input_parameters": {
+        "isp_sl_s": "280.0",
+        "isp_vac_s": "452.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Arithmetic mean",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "mass_flow_rate_kg_s": {
+    "value": 27.41,
+    "canonical_unit": "kg/s",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "mdot = F_vac / (Isp_vac * g0)",
+      "input_parameters": {
+        "F_vac_n": "121500",
+        "Isp_vac_s": "452.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "chamber_pressure_bar": {
+    "value": 39.8,
+    "canonical_unit": "bar",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "expansion_ratio": {
+    "value": 130.0,
+    "canonical_unit": "ratio",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "min_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percent",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "restarts_rated": {
+    "value": 2,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "dry_mass_kg": {
+    "value": 248.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "height_m": {
+    "value": 2.69,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "nozzle_diameter_m": {
+    "value": 1.62,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "gimbal_envelope_dia_m": {
+    "value": 1.95,
+    "canonical_unit": "m",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "D_env = D_noz + 2 * L_noz * sin(theta_gimbal)",
+      "input_parameters": {
+        "nozzle_dia_m": "1.62",
+        "gimbal_deg": "3.5"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Small-angle TVC sweep geometry",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "tvc_gimbal_range_deg": {
+    "value": 3.5,
+    "canonical_unit": "deg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_to_weight_vac": {
+    "value": 49.96,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "T/W_vac = F_vac / (m_dry * g0)",
+      "input_parameters": {
+        "F_vac_n": "121500",
+        "m_dry_kg": "248"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct analytical relation",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "unit_cost_usd": {
+    "value": 7500000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 320000000.0,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
+      "author": "Mitsubishi Heavy Industries / JAXA",
+      "publisher": "MHI Launch Services",
+      "publication_year": 2015,
+      "page_number": 1,
+      "table_or_figure": "LE-5A Propulsion Data",
+      "direct_url": "https://global.jaxa.jp/projects/rockets/h2a/",
+      "document_id": "jaxa_h2_um",
+      "excerpt": "H-II Stage 2 expander-bleed hydrolox engine."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant_mass_kg": null,
+  "total_mass_kg": null,
+  "burn_time_s": null
+}

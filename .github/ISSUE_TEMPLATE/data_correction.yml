@@ -1,0 +1,42 @@
+name: Data correction
+description: Fix a vehicle or engine catalog value or add a verified primary source citation
+labels: ["data", "needs-triage"]
+body:
+  - type: input
+    id: record_id
+    attributes:
+      label: Record ID
+      placeholder: "e.g. falcon_9 or merlin_1d"
+    validations:
+      required: true
+  - type: input
+    id: field_name
+    attributes:
+      label: Field name
+      placeholder: "e.g. glow_kg or isp_vac_s"
+    validations:
+      required: true
+  - type: input
+    id: current_value
+    attributes:
+      label: Current value
+  - type: input
+    id: correct_value
+    attributes:
+      label: Correct value
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Public source with page and URL
+      description: Give document title, publisher, year, exact page number, and public URL.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_confirm
+    attributes:
+      label: Data policy confirmation
+      options:
+        - label: This source is public and not export controlled.
+          required: true

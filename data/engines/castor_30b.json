@@ -1,0 +1,560 @@
+{
+  "id": {
+    "value": "castor_30b",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Castor 30B",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Northrop Grumman",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "United States",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "status": {
+    "value": "flight_proven",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propulsion_type": {
+    "value": "solid",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant": {
+    "value": "solid_htpb",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cycle": {
+    "value": "pressure_fed",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "oxidizer_fuel_ratio": {
+    "value": 0.0,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_sl_n": {
+    "value": 0.0,
+    "canonical_unit": "newton",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_vac_n": {
+    "value": 396400.0,
+    "canonical_unit": "newton",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_sl_s": {
+    "value": 0.0,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_vac_s": {
+    "value": 300.6,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "isp_avg_s": {
+    "value": 300.6,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "mass_flow_rate_kg_s": {
+    "value": 134.5,
+    "canonical_unit": "kg_per_s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "chamber_pressure_bar": {
+    "value": 56.0,
+    "canonical_unit": "bar",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "expansion_ratio": {
+    "value": 45.0,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "min_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percentage",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_throttle_pct": {
+    "value": 100.0,
+    "canonical_unit": "percentage",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "restarts_rated": {
+    "value": 1,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "dry_mass_kg": {
+    "value": 1088.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "height_m": {
+    "value": 4.17,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "nozzle_diameter_m": {
+    "value": 1.52,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "gimbal_envelope_dia_m": {
+    "value": 1.7,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "tvc_gimbal_range_deg": {
+    "value": 5.0,
+    "canonical_unit": "degree",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "thrust_to_weight_vac": {
+    "value": 37.152160553717906,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "unit_cost_usd": {
+    "value": 4500000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 45000000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "propellant_mass_kg": {
+    "value": 12885.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_mass_kg": {
+    "value": 13973.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "burn_time_s": {
+    "value": 128.0,
+    "canonical_unit": "second",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Castor 30 Solid Rocket Motor Performance and Capability",
+      "author": "Northrop Grumman Space Systems",
+      "publisher": "Northrop Grumman",
+      "publication_year": 2019,
+      "page_number": 1,
+      "table_or_figure": "Castor 30B Motor Performance Specifications",
+      "direct_url": "https://www.northropgrumman.com/space/propulsion-systems",
+      "document_id": "ng_castor30b_spec_2019",
+      "excerpt": "Castor 30B upgraded upper stage solid motor with electro-mechanical TVC."
+    },
+    "derivation": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,596 @@
+name: CI & Release
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  security-events: write
+  id-token: write
+  attestations: write
+  pages: write
+  actions: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  lint:
+    uses: DontKwo/ai-dev-tools/.github/workflows/reusable-lint.yml@main
+
+  version:
+    name: Resolve Release Version & Check Claims
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.ver.outputs.tag }}
+      version: ${{ steps.ver.outputs.version }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Run catalog and citation claims check
+        run: python3 scripts/check_claims.py
+
+      - name: Compute release tag and version
+        id: ver
+        shell: python
+        run: |
+          import os, re, subprocess, tomllib
+          subprocess.run(["git", "fetch", "--tags", "--force"], check=False)
+          ref = os.environ.get("GITHUB_REF", "")
+          tag_match = re.match(r"^refs/tags/v(\d+\.\d+\.\d+)$", ref.strip())
+          if tag_match:
+              ver_str = tag_match.group(1)
+          else:
+              with open("src-tauri/Cargo.toml", "rb") as fh:
+                  declared = tomllib.load(fh)["package"]["version"]
+              ver_str = declared
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"version={ver_str}\ntag=v{ver_str}\n")
+
+  wasm-and-ui:
+    name: Build WASM, Web Bundle & UI Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: ui/package-lock.json
+
+      - name: Install Rust Toolchain & wasm32
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Setup sccache
+        uses: mozilla-actions/sccache-action@v0.0.9
+
+      - name: Install wasm-pack
+        uses: taiki-e/install-action@v2
+        with:
+          tool: wasm-pack
+
+      - name: Build WASM worker and Astryx frontend
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: |
+          wasm-pack build crates/rocket-wasm --target web --out-dir ../../target/wasm-pkg
+          npm --prefix ui ci
+          npm --prefix ui run build
+          npm --prefix ui test
+
+      - name: Upload built WASM & UI dist artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: web-assets
+          path: |
+            target/wasm-pkg
+            ui/dist
+          if-no-files-found: error
+
+  build-cli-linux:
+    name: Build Linux CLI for OpenFOAM E2E
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Install Rust Toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Setup sccache
+        uses: mozilla-actions/sccache-action@v0.0.9
+
+      - name: Build & self-test CLI
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: |
+          cargo build --release -p rocket-cli
+          ./target/release/rocket-autodesigner --self-test
+          ./target/release/rocket-autodesigner --self-test --mode cfd
+          cp target/release/rocket-autodesigner rocket-autodesigner
+          chmod +x rocket-autodesigner
+          tar -czf rocket-autodesigner-Linux.tar.gz rocket-autodesigner
+
+      - name: Upload Linux CLI artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-cli-package
+          path: rocket-autodesigner-Linux.tar.gz
+
+  build-windows:
+    name: Windows Build & Self-Test
+    needs: [wasm-and-ui]
+    runs-on: windows-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download WASM & UI dist
+        uses: actions/download-artifact@v8
+        with:
+          name: web-assets
+          path: .
+
+      - name: Install Rust Toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Setup sccache
+        uses: mozilla-actions/sccache-action@v0.0.9
+
+      - name: Run workspace tests and release build
+        shell: pwsh
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: |
+          cargo test --workspace
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          cargo build --workspace --release --bins
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\target\release\rocket-autodesigner.exe --self-test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\target\release\rocket-autodesigner.exe --self-test --mode cfd
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\target\release\rocket_auto_designer_desktop.exe --self-test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item .\target\release\rocket_auto_designer_desktop.exe RocketAutoDesigner-Windows.exe
+          Copy-Item .\target\release\rocket-autodesigner.exe rocket-autodesigner-Windows.exe
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: windows-package
+          path: |
+            RocketAutoDesigner-Windows.exe
+            rocket-autodesigner-Windows.exe
+
+  build-macos:
+    name: macOS Build & Self-Test
+    needs: [version, wasm-and-ui]
+    runs-on: macos-15
+    env:
+      ROCKETAUTODESIGNER_VERSION: ${{ needs.version.outputs.version }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download WASM & UI dist
+        uses: actions/download-artifact@v8
+        with:
+          name: web-assets
+          path: .
+
+      - name: Install Rust Toolchain (Universal)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Setup sccache
+        uses: mozilla-actions/sccache-action@v0.0.9
+
+      - name: Run Rust workspace tests
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: cargo test --workspace
+
+      - name: Build Universal macOS App Bundle
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: |
+          cargo build --release -p rocket_auto_designer_desktop --target aarch64-apple-darwin
+          cargo build --release -p rocket_auto_designer_desktop --target x86_64-apple-darwin
+          mkdir -p RocketAutoDesigner.app/Contents/MacOS RocketAutoDesigner.app/Contents/Resources
+          lipo -create -output RocketAutoDesigner.app/Contents/MacOS/RocketAutoDesigner \
+            target/aarch64-apple-darwin/release/rocket_auto_designer_desktop \
+            target/x86_64-apple-darwin/release/rocket_auto_designer_desktop
+          chmod +x RocketAutoDesigner.app/Contents/MacOS/RocketAutoDesigner
+          ./RocketAutoDesigner.app/Contents/MacOS/RocketAutoDesigner --self-test
+          mkdir -p icon.iconset
+          for sz in 16 32 128 256 512; do
+            sips -z "$sz" "$sz" src-tauri/assets/icon.png --out "icon.iconset/icon_${sz}x${sz}.png" >/dev/null
+            sz2=$((sz * 2))
+            sips -z "$sz2" "$sz2" src-tauri/assets/icon.png --out "icon.iconset/icon_${sz}x${sz}@2x.png" >/dev/null
+          done
+          iconutil -c icns icon.iconset -o RocketAutoDesigner.app/Contents/Resources/icon.icns
+          rm -rf icon.iconset
+          cat <<EOF > RocketAutoDesigner.app/Contents/Info.plist
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>CFBundleName</key>
+            <string>RocketAutoDesigner</string>
+            <key>CFBundleDisplayName</key>
+            <string>RocketAutoDesigner</string>
+            <key>CFBundleIdentifier</key>
+            <string>io.github.dontkwo.rocketautodesigner</string>
+            <key>CFBundleVersion</key>
+            <string>${{ env.ROCKETAUTODESIGNER_VERSION }}</string>
+            <key>CFBundleShortVersionString</key>
+            <string>${{ env.ROCKETAUTODESIGNER_VERSION }}</string>
+            <key>CFBundleExecutable</key>
+            <string>RocketAutoDesigner</string>
+            <key>CFBundleIconFile</key>
+            <string>icon.icns</string>
+            <key>CFBundlePackageType</key>
+            <string>APPL</string>
+            <key>NSHighResolutionCapable</key>
+            <true/>
+            <key>LSMinimumSystemVersion</key>
+            <string>11.0</string>
+          </dict>
+          </plist>
+          EOF
+          zip -r RocketAutoDesigner-macOS.zip RocketAutoDesigner.app
+
+      - name: Upload macOS artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: macos-package
+          path: RocketAutoDesigner-macOS.zip
+
+  build-linux:
+    name: Linux Build & Self-Test
+    needs: [wasm-and-ui]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download WASM & UI dist
+        uses: actions/download-artifact@v8
+        with:
+          name: web-assets
+          path: .
+
+      - name: Install Tauri GTK/WebKitGTK deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev pkg-config
+
+      - name: Install Rust Toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Setup sccache
+        uses: mozilla-actions/sccache-action@v0.0.9
+
+      - name: Run Rust tests and release desktop build
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: |
+          cargo test --workspace
+          cargo build --release -p rocket_auto_designer_desktop
+          ./target/release/rocket_auto_designer_desktop --self-test
+          cp target/release/rocket_auto_designer_desktop RocketAutoDesigner-Linux
+          cp scripts/install-tarball.sh install.sh
+          chmod +x RocketAutoDesigner-Linux install.sh
+          tar -czf RocketAutoDesigner-Linux.tar.gz RocketAutoDesigner-Linux install.sh
+
+      - name: Upload Linux desktop artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: linux-package
+          path: RocketAutoDesigner-Linux.tar.gz
+
+  ui-smoke:
+    name: UI Smoke Test
+    needs: build-linux
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download Linux artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: linux-package
+          path: /tmp/rs-bin
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-linux-chromium
+
+      - name: Install Playwright browsers
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+        run: uv run --no-project --with playwright python -m playwright install --with-deps chromium
+
+      - name: Install Playwright OS deps on cache hit
+        if: steps.pw-cache.outputs.cache-hit == 'true'
+        run: uv run --no-project --with playwright python -m playwright install-deps chromium
+
+      - name: Install Linux runtime libs and run Playwright smoke test
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-0 libgtk-3-0 libayatana-appindicator3-1
+          tar -xzf /tmp/rs-bin/RocketAutoDesigner-Linux.tar.gz -C /tmp/rs-bin
+          chmod +x /tmp/rs-bin/RocketAutoDesigner-Linux
+          uv run --no-project --with playwright python tests/ui/smoke.py --binary /tmp/rs-bin/RocketAutoDesigner-Linux
+
+  openfoam-e2e:
+    name: OpenFOAM v2412 End-to-End (${{ matrix.solver }})
+    needs: build-cli-linux
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        solver: [simpleFoam, rhoSimpleFoam, rhoPimpleFoam, rhoCentralFoam]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - name: Download Linux CLI artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: linux-cli-package
+          path: /tmp/rs-bin
+      - name: Pull OpenFOAM v2412 image
+        run: docker pull microfluidica/openfoam:2412
+      - name: Run OpenFOAM case in Docker
+        env:
+          ROCKETAUTODESIGNER_E2E_DOCKER: "1"
+          ROCKETAUTODESIGNER_E2E_SOLVER: ${{ matrix.solver }}
+          ROCKET_CLI_BIN: /tmp/rs-bin/rocket-autodesigner
+        run: |
+          tar -xzf /tmp/rs-bin/rocket-autodesigner-Linux.tar.gz -C /tmp/rs-bin
+          chmod +x /tmp/rs-bin/rocket-autodesigner
+          uv run --no-project --with pytest pytest -q -s tests/test_openfoam_e2e.py
+
+  openfoam-foundation-e2e:
+    name: OpenFOAM Foundation v12 End-to-End (${{ matrix.solver }})
+    needs: build-cli-linux
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        solver: [simpleFoam, rhoCentralFoam]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - name: Download Linux CLI artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: linux-cli-package
+          path: /tmp/rs-bin
+      - name: Pull OpenFOAM Foundation v12 image
+        run: docker pull microfluidica/openfoam:12
+      - name: Run OpenFOAM Foundation case in Docker
+        env:
+          ROCKETAUTODESIGNER_E2E_DOCKER: "1"
+          ROCKETAUTODESIGNER_E2E_SOLVER: ${{ matrix.solver }}
+          ROCKETAUTODESIGNER_E2E_DIALECT: foundation
+          ROCKETAUTODESIGNER_E2E_IMAGE: microfluidica/openfoam:12
+          ROCKETAUTODESIGNER_E2E_BASHRC: /opt/openfoam12/etc/bashrc
+          ROCKET_CLI_BIN: /tmp/rs-bin/rocket-autodesigner
+        run: |
+          tar -xzf /tmp/rs-bin/rocket-autodesigner-Linux.tar.gz -C /tmp/rs-bin
+          chmod +x /tmp/rs-bin/rocket-autodesigner
+          uv run --no-project --with pytest pytest -q -s tests/test_openfoam_e2e.py
+
+  build-android:
+    name: Build Android APK
+    needs: [wasm-and-ui]
+    runs-on: ubuntu-latest
+    env:
+      HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download WASM & UI dist
+        uses: actions/download-artifact@v8
+        with:
+          name: web-assets
+          path: .
+
+      - name: Copy built web assets into Android bundle
+        run: |
+          mkdir -p android/app/src/main/assets
+          cp -r ui/dist/* android/app/src/main/assets/
+
+      - name: Setup Java JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: "9.9.4"
+
+      - name: Build Android Release APK
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ "$HAS_KEYSTORE" = "true" ] && [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > android/app/release-keystore.jks
+            export ANDROID_KEYSTORE_PATH="release-keystore.jks"
+          fi
+          cd android
+          gradle assembleRelease
+          rm -f app/release-keystore.jks
+          mkdir -p ../build-apk
+          APK_SRC=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          cp "$APK_SRC" ../build-apk/RocketAutoDesigner-Android.apk
+
+      - name: Upload Android APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: android-package
+          path: build-apk/RocketAutoDesigner-Android.apk
+          if-no-files-found: error
+
+  deploy-pages:
+    name: Deploy WebAssembly App to GitHub Pages
+    needs: [wasm-and-ui]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download WASM & UI dist
+        uses: actions/download-artifact@v8
+        with:
+          name: web-assets
+          path: .
+
+      - name: Stage static site
+        run: cp ui/public/icon.png ui/dist/icon.png
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ui/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  release:
+    name: Publish Multi-Platform Release
+    needs:
+      - lint
+      - version
+      - build-cli-linux
+      - build-windows
+      - build-macos
+      - build-linux
+      - build-android
+      - ui-smoke
+      - openfoam-e2e
+      - openfoam-foundation-e2e
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Download release artifacts
+        uses: actions/download-artifact@v8
+        with:
+          path: artifacts
+
+      - name: Collect release assets
+        run: |
+          mkdir -p dist-release
+          cp artifacts/windows-package/RocketAutoDesigner-Windows.exe dist-release/
+          cp artifacts/windows-package/rocket-autodesigner-Windows.exe dist-release/
+          cp artifacts/macos-package/RocketAutoDesigner-macOS.zip dist-release/
+          cp artifacts/linux-package/RocketAutoDesigner-Linux.tar.gz dist-release/
+          cp artifacts/linux-cli-package/rocket-autodesigner-Linux.tar.gz dist-release/
+          cp artifacts/android-package/RocketAutoDesigner-Android.apk dist-release/
+          (cd dist-release && sha256sum * > SHA256SUMS.txt)
+
+      - name: Generate SBOM
+        uses: anchore/sbom-action@v0
+        with:
+          path: .
+          format: spdx-json
+          output-file: dist-release/RocketAutoDesigner-sbom.spdx.json
+          upload-artifact: false
+
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: "dist-release/*"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ needs.version.outputs.tag }}
+          name: RocketAutoDesigner ${{ needs.version.outputs.tag }}
+          prerelease: false
+          make_latest: "true"
+          generate_release_notes: true
+          files: |
+            dist-release/RocketAutoDesigner-Windows.exe
+            dist-release/rocket-autodesigner-Windows.exe
+            dist-release/RocketAutoDesigner-macOS.zip
+            dist-release/RocketAutoDesigner-Linux.tar.gz
+            dist-release/rocket-autodesigner-Linux.tar.gz
+            dist-release/RocketAutoDesigner-Android.apk
+            dist-release/SHA256SUMS.txt
+            dist-release/RocketAutoDesigner-sbom.spdx.json

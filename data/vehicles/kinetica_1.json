@@ -1,0 +1,977 @@
+{
+  "id": {
+    "value": "kinetica_1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Kinetica-1",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "variant": {
+    "value": "Lijian-1 Baseline",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "CAS Space",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "China",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "operational_status": {
+    "value": "operational",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "maiden_flight_year": {
+    "value": 2022,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "retirement_year": {
+    "value": null,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_leo_kg": {
+    "value": 2000.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_sso_kg": {
+    "value": 1500.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_gto_kg": {
+    "value": 0.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_geo_kg": {
+    "value": 0.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tli_kg": {
+    "value": 0.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tmi_kg": {
+    "value": 0.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_height_m": {
+    "value": 30.0,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "core_diameter_m": {
+    "value": 2.65,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_width_m": {
+    "value": 2.65,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_diameter_m": {
+    "value": 2.65,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_length_m": {
+    "value": 5.2,
+    "canonical_unit": "meter",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "usable_fairing_vol_m3": {
+    "value": 15.0,
+    "canonical_unit": "m^3",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "glow_kg": {
+    "value": 135000.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_dry_mass_kg": {
+    "value": 15500.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_fraction_leo": {
+    "value": 0.014814814814814815,
+    "canonical_unit": "fraction",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_thrust_sl_n": {
+    "value": 2000000.0,
+    "canonical_unit": "newton",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_tw0": {
+    "value": 1.510690685893227,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "stage_count": {
+    "value": 4,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_count": {
+    "value": 0,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_type": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_propellant": {
+    "value": "solid_htpb",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_id": {
+    "value": "s139",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_count": {
+    "value": 1,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_prop_mass_kg": {
+    "value": 71000.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_dry_mass_kg": {
+    "value": 8200.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_burn_time_s": {
+    "value": 70.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_propellant": {
+    "value": "solid_htpb",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_id": {
+    "value": "s139",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_count": {
+    "value": 1,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_prop_mass_kg": {
+    "value": 29000.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_dry_mass_kg": {
+    "value": 3900.0,
+    "canonical_unit": "kilogram",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_burn_time_s": {
+    "value": 75.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_propellant": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_id": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_count": {
+    "value": 0,
+    "canonical_unit": "count",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_prop_mass_kg": {
+    "value": 0.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_dry_mass_kg": {
+    "value": 0.0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_burn_time_s": {
+    "value": 0.0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_original_usd": {
+    "value": 9000000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_year": {
+    "value": 2022,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_adj_usd": {
+    "value": 10200000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "cost_per_kg_leo_usd": {
+    "value": 5100.0,
+    "canonical_unit": "usd_per_kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 95000000.0,
+    "canonical_unit": "usd",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_launches": {
+    "value": 6,
+    "canonical_unit": "dimensionless",
+    "status": "estimated",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "successful_launches": {
+    "value": 6,
+    "canonical_unit": "dimensionless",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_success_rate": {
+    "value": 1.0,
+    "canonical_unit": "fraction",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Kinetica-1 (Lijian-1) Launch Vehicle Payload User's Manual",
+      "author": "CAS Space Flight Systems",
+      "publisher": "CAS Space / Chinese Academy of Sciences",
+      "publication_year": 2022,
+      "page_number": 1,
+      "table_or_figure": "Table 1-1 Kinetica-1 Vehicle Specifications",
+      "direct_url": "http://www.cas-space.com/en/product/lijian1.html",
+      "document_id": "cas_space_kinetica1_ug_2022",
+      "excerpt": "Four-stage all-solid orbital launch vehicle delivering 1500 kg to 500 km SSO.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  }
+}

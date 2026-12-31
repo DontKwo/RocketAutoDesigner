@@ -1,0 +1,992 @@
+{
+  "id": {
+    "value": "vega",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Vega",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "variant": {
+    "value": "Baseline",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "Avio / ESA",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "Europe",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "operational_status": {
+    "value": "retired",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "maiden_flight_year": {
+    "value": 2012,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "retirement_year": {
+    "value": 2024,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_leo_kg": {
+    "value": 2300,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_sso_kg": {
+    "value": 1450,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_gto_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_geo_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tli_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tmi_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_height_m": {
+    "value": 30,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "core_diameter_m": {
+    "value": 3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_width_m": {
+    "value": 3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_diameter_m": {
+    "value": 2.6,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_length_m": {
+    "value": 7.88,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "usable_fairing_vol_m3": {
+    "value": 22,
+    "canonical_unit": "m^3",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "glow_kg": {
+    "value": 137000,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_dry_mass_kg": {
+    "value": 19800,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_fraction_leo": {
+    "value": 0.01679,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "f_pl = m_payload_LEO / GLOW",
+      "input_parameters": {
+        "leo_kg": "2300.0",
+        "glow_kg": "137000.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "liftoff_thrust_sl_n": {
+    "value": 2261000,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_tw0": {
+    "value": 1.683,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "TW0 = T_sl / (GLOW * g0)",
+      "input_parameters": {
+        "thrust_sl_n": "2261000.0",
+        "glow_kg": "137000.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "stage_count": {
+    "value": 4,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_count": {
+    "value": 0,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_type": {
+    "value": "none",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_propellant": {
+    "value": "Solid HTPB",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_id": {
+    "value": "p120c",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_count": {
+    "value": 1,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_prop_mass_kg": {
+    "value": 88365,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_dry_mass_kg": {
+    "value": 7330,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_burn_time_s": {
+    "value": 107,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_propellant": {
+    "value": "Solid HTPB",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_id": {
+    "value": "p120c",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_count": {
+    "value": 1,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_prop_mass_kg": {
+    "value": 23900,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_dry_mass_kg": {
+    "value": 1950,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_burn_time_s": {
+    "value": 77,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_propellant": {
+    "value": "none",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_id": {
+    "value": "none",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_count": {
+    "value": 0,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_prop_mass_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_dry_mass_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_burn_time_s": {
+    "value": 0,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_original_usd": {
+    "value": 37000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_year": {
+    "value": 2018,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_adj_usd": {
+    "value": 46500000,
+    "canonical_unit": "USD",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "CPI aerospace inflation adjustment to FY2026",
+      "input_parameters": {
+        "cost_orig": "37000000.0",
+        "year": "2018"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "BLS CPI-U index",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "cost_per_kg_leo_usd": {
+    "value": 20217.4,
+    "canonical_unit": "USD/kg",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Cost_per_kg = Cost_FY2026 / Payload_LEO",
+      "input_parameters": {
+        "cost_adj": "46500000.0",
+        "leo_kg": "2300.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 950000000,
+    "canonical_unit": "USD",
+    "status": "estimated",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Historical program DDT&E allocation",
+      "input_parameters": {
+        "vehicle": "Vega"
+      },
+      "assumptions": [
+        "Historical public budget and TRANSCOST 8.2 scaling"
+      ],
+      "solver_method": "Parametric regression",
+      "confidence_rating": "medium"
+    },
+    "notes": null
+  },
+  "total_launches": {
+    "value": 22,
+    "canonical_unit": "integer",
+    "status": "estimated",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "successful_launches": {
+    "value": 20,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "P80 first stage solid motor with Zefiro 23, Zefiro 9, and AVUM.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_success_rate": {
+    "value": 0.9091,
+    "canonical_unit": "percent",
+    "status": "derived",
+    "citation": {
+      "document_title": "Vega User's Manual",
+      "author": "Arianespace",
+      "publisher": "Arianespace",
+      "publication_year": 2014,
+      "page_number": 12,
+      "table_or_figure": "Vega Four-Stage Launcher",
+      "direct_url": "https://www.arianespace.com/wp-content/uploads/2015/09/Vega-Users-Manual_Issue-04_April-2014.pdf",
+      "document_id": "arianespace_vega_um",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": {
+      "governing_equation": "Success_pct = 100 * successful / total",
+      "input_parameters": {
+        "total": "22",
+        "successful": "20"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  }
+}

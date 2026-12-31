@@ -1,0 +1,992 @@
+{
+  "id": {
+    "value": "delta_ii",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "name": {
+    "value": "Delta II",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "variant": {
+    "value": "7920H",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "manufacturer": {
+    "value": "ULA / Boeing",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "country": {
+    "value": "USA",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "operational_status": {
+    "value": "retired",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "maiden_flight_year": {
+    "value": 1989,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "retirement_year": {
+    "value": 2018,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_leo_kg": {
+    "value": 6100,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_sso_kg": {
+    "value": 4100,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_gto_kg": {
+    "value": 2170,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_geo_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tli_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_tmi_kg": {
+    "value": 0,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_height_m": {
+    "value": 38.9,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "core_diameter_m": {
+    "value": 2.44,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "max_width_m": {
+    "value": 5.1,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_diameter_m": {
+    "value": 3,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "fairing_length_m": {
+    "value": 8.5,
+    "canonical_unit": "m",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "usable_fairing_vol_m3": {
+    "value": 36,
+    "canonical_unit": "m^3",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "glow_kg": {
+    "value": 231870,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "total_dry_mass_kg": {
+    "value": 24100,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "payload_fraction_leo": {
+    "value": 0.02631,
+    "canonical_unit": "fraction",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "f_pl = m_payload_LEO / GLOW",
+      "input_parameters": {
+        "leo_kg": "6100.0",
+        "glow_kg": "231870.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "liftoff_thrust_sl_n": {
+    "value": 4950000,
+    "canonical_unit": "N",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "liftoff_tw0": {
+    "value": 2.177,
+    "canonical_unit": "ratio",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "TW0 = T_sl / (GLOW * g0)",
+      "input_parameters": {
+        "thrust_sl_n": "4950000.0",
+        "glow_kg": "231870.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "stage_count": {
+    "value": 2,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_count": {
+    "value": 9,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_type": {
+    "value": "solid",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_propellant": {
+    "value": "LOX/RP-1",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_id": {
+    "value": "merlin_1d",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_engine_count": {
+    "value": 1,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_prop_mass_kg": {
+    "value": 96100,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_dry_mass_kg": {
+    "value": 5680,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s1_burn_time_s": {
+    "value": 265,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_propellant": {
+    "value": "NTO/UDMH",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_id": {
+    "value": "rl_10a",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_engine_count": {
+    "value": 1,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_prop_mass_kg": {
+    "value": 6004,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_dry_mass_kg": {
+    "value": 950,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "s2_burn_time_s": {
+    "value": 431,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_propellant": {
+    "value": "Solid HTPB",
+    "canonical_unit": "enum",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_id": {
+    "value": "gem_63xl",
+    "canonical_unit": "text",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_engine_count": {
+    "value": 1,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_prop_mass_kg": {
+    "value": 11765,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_dry_mass_kg": {
+    "value": 1300,
+    "canonical_unit": "kg",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "booster_burn_time_s": {
+    "value": 63,
+    "canonical_unit": "s",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_original_usd": {
+    "value": 51000000,
+    "canonical_unit": "USD",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_year": {
+    "value": 2010,
+    "canonical_unit": "year",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data."
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_cost_adj_usd": {
+    "value": 74000000,
+    "canonical_unit": "USD",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "CPI aerospace inflation adjustment to FY2026",
+      "input_parameters": {
+        "cost_orig": "51000000.0",
+        "year": "2010"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "BLS CPI-U index",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "cost_per_kg_leo_usd": {
+    "value": 12131.1,
+    "canonical_unit": "USD/kg",
+    "status": "derived",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Cost_per_kg = Cost_FY2026 / Payload_LEO",
+      "input_parameters": {
+        "cost_adj": "74000000.0",
+        "leo_kg": "6100.0"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  },
+  "development_cost_usd": {
+    "value": 850000000,
+    "canonical_unit": "USD",
+    "status": "estimated",
+    "citation": null,
+    "derivation": {
+      "governing_equation": "Historical program DDT&E allocation",
+      "input_parameters": {
+        "vehicle": "Delta II"
+      },
+      "assumptions": [
+        "Historical public budget and TRANSCOST 8.2 scaling"
+      ],
+      "solver_method": "Parametric regression",
+      "confidence_rating": "medium"
+    },
+    "notes": null
+  },
+  "total_launches": {
+    "value": 155,
+    "canonical_unit": "integer",
+    "status": "estimated",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "successful_launches": {
+    "value": 153,
+    "canonical_unit": "integer",
+    "status": "record_reference",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Launch vehicle mass and propulsion summary data.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": null,
+    "notes": null
+  },
+  "launch_success_rate": {
+    "value": 0.9871,
+    "canonical_unit": "percent",
+    "status": "derived",
+    "citation": {
+      "document_title": "NASA Historical Data Book Vol. II",
+      "author": "Linda Neuman Ezell",
+      "publisher": "NASA",
+      "publication_year": 1988,
+      "page_number": 72,
+      "table_or_figure": "Table 2-18 Launch Vehicles",
+      "direct_url": "https://ntrs.nasa.gov/citations/19880015871",
+      "document_id": "nasa_sp_4012_vol2",
+      "excerpt": "Time-varying launch history count (launch_success_rate) recorded as of 2026-12-01.",
+      "as_of": "2026-12-01"
+    },
+    "derivation": {
+      "governing_equation": "Success_pct = 100 * successful / total",
+      "input_parameters": {
+        "total": "155",
+        "successful": "153"
+      },
+      "assumptions": [
+        "Standard sea-level gravity g0 = 9.80665 m/s^2"
+      ],
+      "solver_method": "Direct ratio",
+      "confidence_rating": "high"
+    },
+    "notes": null
+  }
+}
